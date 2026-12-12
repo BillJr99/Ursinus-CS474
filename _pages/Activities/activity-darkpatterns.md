@@ -16,7 +16,7 @@ info:
       title: "Fresh Cambridge Analytica leak 'shows global manipulation is out of control'"      
     - link: "https://www.theguardian.com/uk-news/2020/jan/04/cambridge-analytica-data-leak-global-election-manipulation"
       title: "Dark Patterns - the Worst Counterexamples of User Experience Design"
-    - link: "https://www.darkpatterns.org/types-of-dark-pattern"
+    - link: "https://web.archive.org/web/20220321120422/https://www.darkpatterns.org/types-of-dark-pattern"
       title: "Types of Dark Patterns"
       
   models:
@@ -41,7 +41,7 @@ info:
       questions:
         - "How do people exploit human behaviors and needs?"
     - model: |
-        <a href="https://www.darkpatterns.org/types-of-dark-pattern">Types of Dark Patterns</a>
+        <a href="https://web.archive.org/web/20220321120422/https://www.darkpatterns.org/types-of-dark-pattern">Types of Dark Patterns</a>
         <br>
         <img src="../images/usps-dark-pattern/USPS-foia-portal-404.gif" alt="Screencast of the USPS FOIA portal with links to required documents that lead to 404 not found pages">
       title: Dark Patterns
@@ -64,5 +64,5 @@ These curated resources go deeper into recognizing, cataloging, and regulating d
 
 - [Deceptive Design (formerly darkpatterns.org)](https://www.deceptive.design/) — Harry Brignull's original pattern library, with a taxonomy of deceptive patterns and a "hall of shame" of real examples.  Browse a few patterns and notice how each one exploits a specific cognitive habit (skimming, default acceptance, loss aversion).
 - [Mathur et al. - Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites (CSCW 2019)](https://arxiv.org/abs/1907.07032) — researchers automated the detection of dark patterns across the web and found them on more than 11% of shopping sites.  Skim the taxonomy in Section 5; it is more rigorous than most popular articles.
-- [FTC Report - Bringing Dark Patterns to Light (2022)](https://www.ftc.gov/reports/bringing-dark-patterns-light) — the U.S. Federal Trade Commission's staff report on deceptive design, showing that dark patterns are now a legal and regulatory issue, not just a UX ethics debate.
+- [FTC Report - Bringing Dark Patterns to Light (2022)](https://web.archive.org/web/20261210183512/https://www.ftc.gov/reports/bringing-dark-patterns-light) — the U.S. Federal Trade Commission's staff report on deceptive design, showing that dark patterns are now a legal and regulatory issue, not just a UX ethics debate.
 - [Nielsen Norman Group - Deceptive Patterns](https://www.nngroup.com/articles/deceptive-patterns/) — a practitioner-oriented overview connecting deceptive patterns to the usability heuristics they violate, with guidance on how honest designs handle the same flows.

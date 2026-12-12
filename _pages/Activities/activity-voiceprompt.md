@@ -12,15 +12,15 @@ info:
   models:
     - model: |
         <script type="syntaxhighlighter" class="brush: python"><![CDATA[
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
+        # hw1 voiceui (link no longer available)
+        # recognize_speech.py (link no longer available)
         # on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
         # on mac: brew install portaudio
         # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
         # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
         # pip3 install pyaudio speechrecognition disutils setuptools
         # alternatively: pip3 install pipwin pypiwin32 && python -m pipwin install pyaudio
-        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/visual-cpp-build-tools/
+        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/downloads/
           
         import speech_recognition as sr
         import pyttsx3
@@ -70,15 +70,15 @@ info:
         ]]></script>   
         <br>
         <script type="syntaxhighlighter" class="brush: python"><![CDATA[
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
+        # hw1 voiceui (link no longer available)
+        # recognize_speech.py (link no longer available)
         # on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
         # on mac: brew install portaudio
         # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
         # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
         # pip3 install pyaudio speechrecognition disutils setuptools
         # alternatively: pip3 install pipwin pypiwin32 && python -m pipwin install pyaudio
-        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/visual-cpp-build-tools/
+        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/downloads/
 
         import speech_recognition as sr
         import pyttsx3
@@ -157,7 +157,7 @@ Before a voice assistant can recognize words, it must decide whether anyone is s
 
 [Visualize this notebook's examples](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-voice-audio-features-2): [cell 2](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-voice-audio-features-2) [cell 3](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-voice-audio-features-3) [cell 4](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-voice-audio-features-4) [cell 5](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-voice-audio-features-5) <!-- code-viz link -->
 
-Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474-Spring2024/files/notebooks/voice_audio_features.ipynb) to run it locally with Jupyter.
+Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474/files/notebooks/voice_audio_features.ipynb) to run it locally with Jupyter.
 
 ## Explore Further
 

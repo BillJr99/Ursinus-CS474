@@ -73,7 +73,7 @@ Affordances invite an action; Fitts's law predicts how *fast* that action can ph
 
 [Visualize this notebook's examples](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-fitts-law-pointing-2): [cell 2](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-fitts-law-pointing-2) [cell 3](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-fitts-law-pointing-3) [cell 4](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-fitts-law-pointing-4) <!-- code-viz link -->
 
-Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474-Spring2024/files/notebooks/fitts_law_pointing.ipynb) to run it locally with Jupyter.
+Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474/files/notebooks/fitts_law_pointing.ipynb) to run it locally with Jupyter.
 
 ## Explore Further
 

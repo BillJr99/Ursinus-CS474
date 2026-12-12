@@ -8,11 +8,11 @@ info:
   goals: 
     - To design experiments to obtain informative feedback from diverse stakeholders to improve the user experience
   additional_reading:
-    - link: "http://manoa.hawaii.edu/hci/readings/interactions2010_norman_nielsen.pdf"
+    - link: "https://web.archive.org/web/20240607035239/http://manoa.hawaii.edu/hci/readings/interactions2010_norman_nielsen.pdf"
       title: "Norman and Nielson - Gestural Interfaces: A Step Backward In Usability"   
     - link: "https://en.wikipedia.org/wiki/A/B_testing#Email_marketing"
       title: "A/B Testing Example"
-    - link: "https://www.uxbooth.com/articles/complete-beginners-guide-to-design-research/"
+    - link: "https://web.archive.org/web/20250707012637/https://uxbooth.com/articles/complete-beginners-guide-to-design-research/"
       title: "Complete Beginner's Guide to Design Research"
     - link: false
       title: "Norman Chapter 5"    
@@ -57,7 +57,7 @@ Observation tells you *what* goes wrong; experiments tell you whether your fix *
 
 [Visualize this notebook's examples](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-ab-test-analysis-2): [cell 2](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-ab-test-analysis-2) [cell 3](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-ab-test-analysis-3) [cell 4](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-ab-test-analysis-4) [cell 5](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-ab-test-analysis-5) [cell 6](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-ab-test-analysis-6) <!-- code-viz link -->
 
-Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474-Spring2024/files/notebooks/ab_test_analysis.ipynb) to run it locally with Jupyter.
+Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474/files/notebooks/ab_test_analysis.ipynb) to run it locally with Jupyter.
 
 ## Explore Further
 

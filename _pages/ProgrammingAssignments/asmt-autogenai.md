@@ -59,13 +59,13 @@ info:
       rlink: "https://github.com/microsoft/autogen/tree/main/python/packages/autogen-studio"
     - rlink: "https://microsoft.github.io/autogen/docs/Use-Cases/agent_chat/#diverse-applications-implemented-with-autogen"
       rtitle: "Multi-agent Conversation Framework"
-    - rlink: "https://www.mlq.ai/building-ai-agents-autogen/"
+    - rlink: "https://web.archive.org/web/20240527213708/https://www.mlq.ai/building-ai-agents-autogen/"
       rtitle: "Building AI Agents with AutoGen"
     - rlink: "https://microsoft.github.io/autogen/blog/2023/10/18/RetrieveChat/"
       rtitle: "Retrieval-Augmented Generation (RAG) Applications with AutoGen"
-    - rlink: "https://github.com/microsoft/autogen/blob/main/notebook/agentchat_groupchat.ipynb"
+    - rlink: "https://web.archive.org/web/20240918081905/https://github.com/microsoft/autogen/blob/main/notebook/agentchat_groupchat.ipynb"
       rtitle: "Auto Generated Agent Chat: Group Chat"
-    - rlink: "https://github.com/microsoft/autogen/blob/main/notebook/agentchat_langchain.ipynb"
+    - rlink: "https://web.archive.org/web/20231212085424/https://github.com/microsoft/autogen/blob/main/notebook/agentchat_langchain.ipynb"
       rtitle: "Auto Generated Agent Chat: Task Solving with Langchain Provided Tools as Functions"
       
 tags:
@@ -91,7 +91,7 @@ In recent years, AI has transformed from an estimator/predictor to a creator wit
 
 ### Part 1.1 - AutoGen Studio - A No-Code Solution
 
-You can specify AutoGen agent behaviors, and invoke those behaviors, in Python.  However, there is also a no-code solution called [AutoGen Studio](https://github.com/microsoft/autogen/tree/main/samples/apps/autogen-studio) in which you can add skills, define agents, and chat with the resulting system using a web interface.  You can install this web interface directly within your local environment.  To do this, run:
+You can specify AutoGen agent behaviors, and invoke those behaviors, in Python.  However, there is also a no-code solution called [AutoGen Studio](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-studio) in which you can add skills, define agents, and chat with the resulting system using a web interface.  You can install this web interface directly within your local environment.  To do this, run:
 
 ```
 export HISTIGNORE='*' # skip on Windows
@@ -116,7 +116,7 @@ In the **Workflows** menu, you can connect an agent to skills by selecting each 
 
 #### Part 1.1.1 - Creating a Session
 
-Click on the **Playground** Tab, and click **New** under **Sessions** on the left menu.  Choose the **Visualization Workflow**, and ask it the following query (from the [Microsoft autogen GitHub repository tutorial page](https://github.com/microsoft/autogen/tree/main/samples/apps/autogen-studio)):
+Click on the **Playground** Tab, and click **New** under **Sessions** on the left menu.  Choose the **Visualization Workflow**, and ask it the following query (from the [Microsoft autogen GitHub repository tutorial page](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-studio)):
 
 ```
 Plot a chart of NVDA and TESLA stock price YTD from January 1 of this year to the current date. Save the result to a file named nvda_tesla.png
@@ -343,7 +343,7 @@ Since the catalog knows when courses are generally offered, and what prerequisit
 
 ### Part 1.5 - Multi-Agent Collaborations
 
-You can create multiple agents by providing custom personas via the agent `system_message` (from the [Microsoft autogen GroupChat Documentation](https://github.com/microsoft/autogen/blob/main/notebook/agentchat_groupchat.ipynb)):
+You can create multiple agents by providing custom personas via the agent `system_message` (from the [Microsoft autogen GroupChat Documentation](https://web.archive.org/web/20240918081905/https://github.com/microsoft/autogen/blob/main/notebook/agentchat_groupchat.ipynb)):
 
 ```python
 import autogen

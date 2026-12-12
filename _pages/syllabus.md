@@ -234,7 +234,7 @@ schedule:
     link: "Activities/HumanFactors"
     readings:
       - rtitle: "Types of Dark Patterns"
-        rlink: "https://www.darkpatterns.org/types-of-dark-pattern"
+        rlink: "https://web.archive.org/web/20220321120422/https://www.darkpatterns.org/types-of-dark-pattern"
       - rtitle: "Dark Patterns - the Worst Counterexamples of User Experience Design"
         rlink: "https://medium.com/@maud.im.marechal/darkpatterns-c938502cee49"
       - rtitle: "A cartoon Mark Zuckerberg toured hurricane-struck Puerto Rico in virtual reality"
@@ -433,7 +433,7 @@ schedule:
       - rtitle: "Norman Ch. 5"
         rlink: false
       - rtitle: "Norman and Nielson - Gestural Interfaces: A Step Backward In Usability"
-        rlink: "http://manoa.hawaii.edu/hci/readings/interactions2010_norman_nielsen.pdf"
+        rlink: "https://web.archive.org/web/20240607035239/http://manoa.hawaii.edu/hci/readings/interactions2010_norman_nielsen.pdf"
   - week: "10"
     date: "1"
     title: "Ethical Considerations"

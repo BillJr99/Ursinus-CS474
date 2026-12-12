@@ -22,7 +22,7 @@ info:
       title: "CMake dependency download"
   models:
     - model: |
-        Download the <a href="https://visualstudio.microsoft.com/visual-cpp-build-tools/">Visual Studio installer</a> and install the "Desktop Development for C++" module.
+        Download the <a href="https://visualstudio.microsoft.com/downloads/">Visual Studio installer</a> and install the "Desktop Development for C++" module.
         <br>
         <code>pip install cmake wheel dlib opencv-python face_recognition numpy</code>
         <br>
@@ -50,7 +50,7 @@ Eye trackers produce a stream of `(x, y)` gaze positions; the interesting part i
 
 [Visualize this notebook's examples](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-eyetracking-gaze-analysis-2): [cell 2](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-eyetracking-gaze-analysis-2) [cell 3](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-eyetracking-gaze-analysis-3) [cell 4](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-eyetracking-gaze-analysis-4) [cell 5](https://billjr99.github.io/Ursinus-CS474/viz/#cs474-nb-eyetracking-gaze-analysis-5) <!-- code-viz link -->
 
-Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474-Spring2024/files/notebooks/eyetracking_gaze_analysis.ipynb) to run it locally with Jupyter.
+Click the badge to run the notebook in your browser with Google Colab (no installation required), or [download the notebook](https://www.billmongan.com/Ursinus-CS474/files/notebooks/eyetracking_gaze_analysis.ipynb) to run it locally with Jupyter.
 
 ## Explore Further
 
