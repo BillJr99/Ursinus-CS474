@@ -14,49 +14,139 @@ info:
   first_draft:
     description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
     rubric:
-      - description: "Plan"
-        one: "No plan yet."
-        two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "Plan: conversation flowchart"
+        one: "No flowchart or plan yet."
+        two: "A flowchart with prompts but without the error paths, or a plan with no tests described."
+        three: "A flowchart with every prompt, expected answer and recovery path, and the problem you chose."
+      - description: "Working start: pipeline"
+        one: "The class example does not run on your machine."
+        two: "The class example runs, or your logic runs with the keyboard stub, but not both."
+        three: "The unmodified class example hears and repeats you, and your core logic runs on a simple case."
       - description: "Questions for feedback"
         one: "No questions or notes."
-        two: "A question or a blocker is described, but not what you tried."
+        two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted after the draft deadline closed, or not submitted."
+        two: "Submitted 1 or more days late, so the late penalty applies."
+        three: "Submitted on or before the due date and time."
+      - description: "Documentation and submission logistics"
+        one: "No README or notes, or the draft is not where the directions say to put it."
+        two: "Notes are included but do not say how to run what exists so far, or one link or file does not open."
+        three: "A README or note says how to run what exists so far; the draft is submitted once, in the right place, and opens."
+      - description: "Files, organization and naming"
+        one: "Files are missing or unlabeled, or the folder holds build output, caches or secrets."
+        two: "Files are present but some are extra, hard to find, or named such as test2 or final_final."
+        three: "Only the needed files are included, in a clear layout, with descriptive names."
   rubric:
-    - weight: 18 
-      description: Human-Centric Design
-      preemerging: A trivial application of the modality is provided without regard to proper signifiers or affordances to facilitate human interaction
-      beginning: Some consideration is given to the manner by which a voice modality is incorporated into the program, but it is not clear at all times to the user what to do and how to interact
-      progressing: The user is able to interact with the program using the voice modality in most cases, with a few minor ambiguities that could be identified through additional testing
-      proficient: A first-time user can complete the primary task end-to-end using speech alone; every prompt makes clear when to speak and what kinds of responses are expected, recognition errors are detected and re-prompted rather than crashing or silently misfiring, and at least one outside tester's session is documented in the writeup
-    - weight: 18
-      description: Design Report      
-      preemerging: No design report is included
-      beginning: A design report is included that describes the approach taken to solving the problem and incorporating the voice modality in a trivial way
-      progressing: A design report is included that describes the approach taken to solving the problem and incorporating the voice modality in a manner that carefully considers the problem from the perspective of one stakeholder
-      proficient: A design report is included that describes the approach taken to solving the problem and incorporating the voice modality through documented discussions and test cases with a variety of stakeholders
-    - weight: 27
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 18
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+    - weight: 6
+      description: "Voice-only interaction"
+      preemerging: "The program requires the keyboard, mouse or screen to operate, or it does not run."
+      beginning: "The program mostly works by voice, but the user must read the screen or type at one or more steps."
+      progressing: "The task can be finished by voice, but the user is helped by on-screen text at one step."
+      proficient: "The full task is finished by speech alone: no text on screen is needed to operate the program, and the finished program does not use the keyboard stub."
+    - weight: 6
+      description: "Ready cues and concise prompts"
+      preemerging: "The user cannot tell when to speak or what to say."
+      beginning: "Some prompts exist, but they are long, unclear, or do not say when the program is listening."
+      progressing: "Most prompts say when to speak and what kind of answer is expected; one or two are unclear."
+      proficient: "Every prompt is short, says what kind of answer is expected, and a clear cue tells the user when the program is ready for a response."
+    - weight: 7
+      description: "Recognition errors and confirmation"
+      preemerging: "A recognition failure crashes the program or is silently ignored."
+      beginning: "Some of the three recognition exceptions are caught, but the program does not re-prompt or confirm."
+      progressing: "Unrecognized speech is caught and re-prompted; confirmation of what was heard is missing at one or more steps."
+      proficient: "Unknown speech, request errors and silence are each caught and re-prompted, and the program confirms what it heard (especially at low confidence) before acting."
+    - weight: 5
+      description: "Self-prompt pickup and listening delays"
+      preemerging: "The program hears its own prompts as user input and no listening settings are chosen."
+      beginning: "A delay or setting is used, but it is not explained and the program still misfires on its own speech."
+      progressing: "The program avoids hearing its own prompts and sets listening thresholds, with limited explanation of the chosen values."
+      proficient: "The program does not respond to its own prompts, the pause threshold and timeout fit the expected answer length, and the report explains how you chose them."
+    - weight: 14
+      description: "Algorithm implementation: chosen problem"
+      preemerging: "The common-time finder or the room maze fails on the test inputs, or the program does not run."
+      beginning: "The chosen problem works for some test inputs but fails on one or more minor cases (for example, no common time, a dead-end room)."
+      progressing: "The chosen problem is solved on the given test inputs, but would fail in a general case (for example, a larger group or a longer maze)."
+      proficient: "The scheduling solution reads the availabilities file and finds a common time (or reports that none exists), or the maze uses a dictionary of connected rooms with conflicts and treasure, and it works on the test inputs and general cases."
+    - weight: 4
+      description: "Reusable ask and confirm helpers"
+      preemerging: "The recognizer is called directly throughout the application logic."
+      beginning: "A helper exists, but some parts of the program still call the recognizer directly."
+      progressing: "An ask helper wraps speaking, listening and error handling; confirmation is repeated by hand in places."
+      proficient: "Application logic calls only an ask helper and a confirm helper, which wrap speaking, listening, error handling and re-prompting."
+    - weight: 4
+      description: "Conversation flowchart"
+      preemerging: "No flowchart is included."
+      beginning: "A flowchart is included, but it lacks the prompts or the misrecognition paths."
+      progressing: "A flowchart shows the prompts and expected answers, but not what happens on a misrecognition at each step."
+      proficient: "A flowchart in the report shows every prompt, each expected response class and what happens on a misrecognition at each step."
+    - weight: 5
+      description: "Design report: initial design and rationale"
+      preemerging: "No design report is included."
+      beginning: "A design report exists but describes the program only, with no reasons for the design choices."
+      progressing: "The report describes the initial design and gives a reason for most choices, but is not in academic journal format or is missing the flowchart or figures."
+      proficient: "A LaTeX report in academic journal format describes the initial design and the rationale for each major choice, with the flowchart or figures the assignment calls for."
+    - weight: 5
+      description: "Design report: stakeholder evaluation"
+      preemerging: "No stakeholder testing is reported."
+      beginning: "One tester is mentioned, but what they did and said is not recorded."
+      progressing: "At least one outside tester's session is documented, including what they did, where they struggled and what they said."
+      proficient: "Sessions with several stakeholders are documented, with what each did, where they struggled, what they said afterward, and what you concluded."
+    - weight: 4
+      description: "Design report: revisions from feedback"
+      preemerging: "No revisions are described."
+      beginning: "A change is mentioned but is not tied to any tester feedback."
+      progressing: "At least one revision is described and tied to a specific observation or comment from a tester."
+      proficient: "Each revision is tied to a specific observation or comment, with before and after descriptions and what you would still change."
+    - weight: 6
+      description: "Code quality and style guide"
+      preemerging: "Code structure is absent or departs significantly from the style guide, with no functions or one long block."
+      beginning: "Code is split into some functions, but with minor departures from the style guide or repeated code that hurts readability."
+      progressing: "Code is organized into well-named functions and mostly follows the style guide, with a few lapses."
+      proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
+      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
+      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      proficient: "Submitted on or before the due date and time."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
+      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
+      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together; every link opens without a login request; the author (or every team member) is named."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README and few or no comments in the code."
+      beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
+      progressing: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks with one gap, and comments or explanations are present at most non-obvious points."
+      proficient: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Two or more required items are missing, or they cannot be opened."
+      beginning: "One required item is missing, or an item opens but is empty or unfinished."
+      progressing: "Every required item is present, but one is hard to find or needs extra steps to open."
+      proficient: "Every required item is present and opens: the program source, the README, the LaTeX design report as a PDF with its source, and any data or model files the program needs."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission includes build output, caches or virtual environments, large downloaded data, API keys or other credentials, or several old copies."
+      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
+      proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
+      beginning: "Some structure, but source code, data, report and README are mixed together, or the layout and formatting change from file to file."
+      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
+      proficient: "A clear layout (source code, data, report and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
+      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
+      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
+      proficient: "Names follow the instructions and the course style guide and say what each item is (files such as ask_user.py or design_report.pdf, functions such as find_common_time, and descriptive commit messages), consistently throughout."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

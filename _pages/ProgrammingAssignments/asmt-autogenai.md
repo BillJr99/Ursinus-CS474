@@ -17,55 +17,169 @@ info:
   first_draft:
     description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
     rubric:
-      - description: "Plan"
+      - description: "Plan: chosen application and Part 1 features"
         one: "No plan yet."
-        two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+        two: "A chosen application but no Part 1 features or test plan."
+        three: "A chosen application, the Part 1 features you need and why, and how you will check it works."
+      - description: "Working start: Studio and agent"
+        one: "Studio or a programmatic agent does not run on your machine."
+        two: "Studio or the programmatic agent runs, but not both."
+        three: "A Studio session runs and your agent demonstrably calls one custom skill."
       - description: "Questions for feedback"
         one: "No questions or notes."
-        two: "A question or a blocker is described, but not what you tried."
+        two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted after the draft deadline closed, or not submitted."
+        two: "Submitted 1 or more days late, so the late penalty applies."
+        three: "Submitted on or before the due date and time."
+      - description: "Documentation and submission logistics"
+        one: "No README or notes, or the draft is not where the directions say to put it."
+        two: "Notes are included but do not say how to run what exists so far, or one link or file does not open."
+        three: "A README or note says how to run what exists so far; the draft is submitted once, in the right place, and opens."
+      - description: "Files, organization and naming"
+        one: "Files are missing or unlabeled, or the folder holds build output, caches or secrets."
+        two: "Files are present but some are extra, hard to find, or named such as test2 or final_final."
+        three: "Only the needed files are included, in a clear layout, with descriptive names."
   rubric:
-    - weight: 13.5
-      description: Implementation and Functionality of Code Solution
-      preemerging: The code solution does not run, or the agent workflow cannot complete a single end-to-end session.
-      beginning: A session runs end-to-end, but only with stock agents and skills; no custom skill, persona, or workflow beyond the tutorial examples is demonstrated.
-      progressing: A session runs end-to-end using at least one custom skill or custom agent persona that the solution actually invokes; minor failure cases (bad input, an unanswerable query) are unhandled.
-      proficient: A session runs end-to-end using multiple custom skills and/or agents composed toward the chosen application; the demo transcript shows the custom components being invoked, and foreseeable failure cases are handled or documented.
-    - weight: 18 
-      description: Human-Centric Design
-      preemerging: A trivial application of the modality is provided without regard to proper signifiers or affordances to facilitate human interaction
-      beginning: Some consideration is given to the manner by which the modality is incorporated into the program, but it is not clear at all times to the user what to do and how to interact
-      progressing: The user is able to interact with the program using the modality in most cases, with a few minor ambiguities that could be identified through additional testing
-      proficient: A first-time user can accomplish a real task through the agent without verbal coaching; prompts make clear what the system can and cannot do, and a documented outside-tester session shows the conversation staying on track (with timing noted, per Part 2)
-    - weight: 18
-      description: Design Report      
-      preemerging: No design report is included
-      beginning: A design report is included that describes the approach taken to solving the problem and incorporating the modality in a trivial way
-      progressing: A design report is included that describes the approach taken to solving the problem and incorporating the modality in a manner that carefully considers the problem from the perspective of one stakeholder
-      proficient: A design report is included that describes the approach taken to solving the problem and incorporating the modality through documented discussions and test cases with a variety of stakeholders      
-    - weight: 13.5
-      description: Reflective Write-Up on Personalization and Usability
-      preemerging: Reflective write-up lacks insight into personalization and usability aspects of the solution.
-      beginning: Basic reflection on personalization and usability, but lacks depth and critical analysis.
-      progressing: Good reflection, providing insights into personalization and usability with relevant examples.
-      proficient: In-depth and insightful reflection on personalization and usability, demonstrating comprehensive understanding.
-    - weight: 9
-      description: Reflection on Ethical Considerations of Automated Systems
-      preemerging: Minimal or no reflection on the ethical implications of using automated systems.
-      beginning: Basic understanding of ethical considerations, but lacks depth and practical insights.
-      progressing: Good reflection on ethical considerations, showing understanding of implications and responsibilities.
-      proficient: In-depth reflection on ethical considerations, demonstrating a comprehensive and responsible approach to automated systems.
-    - weight: 18
-      description: Creation and Customization of Agents and Skills
-      preemerging: No working custom agent or skill is submitted.
-      beginning: A custom skill or agent is created following the tutorial steps, with only cosmetic changes (name, message text) from the examples.
-      progressing: At least one custom skill implements new functionality (an API call, a computation, a data source) and at least one agent persona is tailored to the application via its system message.
-      proficient: Multiple custom skills and tailored agents work together (for example, in a group chat or RAG workflow) to serve the chosen application, and the writeup explains why each agent and skill exists.
+    - weight: 4
+      description: "Part 1.1: AutoGen Studio session and custom skill"
+      preemerging: "No Studio session or skill is shown."
+      beginning: "The stock visualization session runs, but no custom skill was added."
+      progressing: "The stock session runs and a sample skill was added, but the agent's use of it is not shown."
+      proficient: "A Studio session ran the stock visualization workflow and a session used your new skill, with screenshots or a transcript of both."
+    - weight: 4
+      description: "Parts 1.2 and 1.3: programmatic agent with a custom function"
+      preemerging: "No programmatic agent runs."
+      beginning: "An assistant and user proxy agent run, but without a custom function."
+      progressing: "A custom function is registered, but the transcript does not show the agent calling it."
+      proficient: "The assistant and user proxy agents run from your OAI_CONFIG_LIST-based config and the transcript shows the agent calling a registered function."
+    - weight: 4
+      description: "Part 1.4: retrieval-augmented agent"
+      preemerging: "No RAG agent is shown."
+      beginning: "A RAG agent is set up but cannot answer questions from the documents."
+      progressing: "A RAG agent answers questions from documents in docs, with at least one wrong or unsupported answer left unexplained."
+      proficient: "A RAG agent reads documents from docs and answers questions from them, with at least one example that shows its capabilities and one that shows a limitation."
+    - weight: 3
+      description: "Part 1.5: multi-agent group chat"
+      preemerging: "No group chat is shown."
+      beginning: "Several agents are defined but do not converse."
+      progressing: "A group chat runs with distinct personas, but the roles overlap."
+      proficient: "A GroupChat with agents of distinct personas completes a task, and the transcript shows each agent contributing."
+    - weight: 3
+      description: "Part 1.6: LangChain tool as a custom function"
+      preemerging: "No LangChain tool is shown."
+      beginning: "A tool is installed but not called by an agent."
+      progressing: "An agent calls a LangChain tool, with errors in the result."
+      proficient: "An agent calls a LangChain tool (such as StackExchange) as a custom function and the transcript shows the result used."
+    - weight: 7
+      description: "Part 2: solution runs end to end"
+      preemerging: "The solution does not run, or cannot finish a session."
+      beginning: "A session runs end to end, but only with stock agents and skills."
+      progressing: "A session runs end to end using at least one custom skill or persona; bad input or an unanswerable query is not handled."
+      proficient: "A session runs end to end using several custom skills or agents; the transcript shows them invoked, and foreseeable failures are handled or documented."
+    - weight: 7
+      description: "Custom agents and skills for the application"
+      preemerging: "No working custom agent or skill is submitted."
+      beginning: "A custom skill or agent follows the tutorial with only cosmetic changes."
+      progressing: "At least one skill adds new functionality and one persona is tailored by its system message."
+      proficient: "Several skills and tailored agents work together, and the write-up explains why each agent and skill exists and which Part 1 features were chosen and why."
+    - weight: 5
+      description: "Human-centric design of the conversation"
+      preemerging: "A trivial chat with no regard for what the user should say or expect."
+      beginning: "Some guidance is given, but the user is unsure what to do or what the agent can do."
+      progressing: "The user can complete a task in most cases, with a few ambiguities."
+      proficient: "A first-time user can complete a real task without coaching; prompts say what the system can and cannot do."
+    - weight: 4
+      description: "Hooked framework and engagement timing"
+      preemerging: "The Hooked model is not used."
+      beginning: "The Hooked model is named but not tied to features."
+      progressing: "Triggers, action, variable reward or investment are tied to features, with no timed test."
+      proficient: "Each part of the Hooked model is tied to a feature, and testers' time in the system is recorded."
+    - weight: 4
+      description: "Design report: initial design and rationale"
+      preemerging: "No design report is included."
+      beginning: "A design report exists but describes the program only, with no reasons for the design choices."
+      progressing: "The report describes the initial design and gives a reason for most choices, but is not in academic journal format or is missing the flowchart or figures."
+      proficient: "A LaTeX report in academic journal format describes the initial design and the rationale for each major choice, with the flowchart or figures the assignment calls for."
+    - weight: 3
+      description: "Design report: stakeholder evaluation"
+      preemerging: "No stakeholder testing is reported."
+      beginning: "One tester is mentioned, but what they did and said is not recorded."
+      progressing: "At least one outside tester's session is documented, including what they did, where they struggled and what they said."
+      proficient: "Sessions with several stakeholders are documented, with what each did, where they struggled, what they said afterward, and what you concluded."
+    - weight: 3
+      description: "Design report: revisions from feedback"
+      preemerging: "No revisions are described."
+      beginning: "A change is mentioned but is not tied to any tester feedback."
+      progressing: "At least one revision is described and tied to a specific observation or comment from a tester."
+      proficient: "Each revision is tied to a specific observation or comment, with before and after descriptions and what you would still change."
+    - weight: 3
+      description: "Personalization discussion and recorded queries"
+      preemerging: "No tester queries or personalization ideas are recorded."
+      beginning: "Queries are listed, but the agent's responses are not."
+      progressing: "Another student's queries and the responses are recorded, with a short discussion of personalization."
+      proficient: "Another student's queries and your responses are recorded, with specific ways you could add personalization."
+    - weight: 4
+      description: "Re-creation tutorial"
+      preemerging: "No tutorial is included."
+      beginning: "A tutorial exists but a reader could not rebuild the solution from it."
+      progressing: "A tutorial lists the main steps, but leaves out configuration or dependencies."
+      proficient: "A tutorial lets a reader re-create the solution: dependencies, configuration (without keys), skills, agents and run commands in order."
+    - weight: 4
+      description: "Ethics reflection"
+      preemerging: "No reflection on the ethics of the solution is included."
+      beginning: "A reflection mentions ethics in general terms."
+      progressing: "A reflection names specific risks (for example, replacing a faculty advisor with a virtual one)."
+      proficient: "A reflection names specific risks, weighs whether the solution should be used at all, and states what safeguards you would add."
+    - weight: 4
+      description: "Code quality and style guide"
+      preemerging: "Code structure is absent or departs significantly from the style guide, with no functions or one long block."
+      beginning: "Code is split into some functions, but with minor departures from the style guide or repeated code that hurts readability."
+      progressing: "Code is organized into well-named functions and mostly follows the style guide, with a few lapses."
+      proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
+      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
+      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      proficient: "Submitted on or before the due date and time."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
+      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
+      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together; every link opens without a login request; the author (or every team member) is named."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README and few or no comments in the code."
+      beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
+      progressing: "The documentation covers how to install AutoGen and Studio, the config file layout (without the key), the exact command to run each part, and answers to every question the assignment asks with one gap, and comments or explanations are present at most non-obvious points."
+      proficient: "The documentation covers how to install AutoGen and Studio, the config file layout (without the key), the exact command to run each part, and answers to every question the assignment asks; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Two or more required items are missing, or they cannot be opened."
+      beginning: "One required item is missing, or an item opens but is empty or unfinished."
+      progressing: "Every required item is present, but one is hard to find or needs extra steps to open."
+      proficient: "Every required item is present and opens: the Part 1 scripts, your Part 2 solution and skills, the docs folder or its source, saved transcripts, the design report PDF with its source, the re-creation tutorial and the ethics reflection."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission includes the work and groupchat output folders, an OAI_CONFIG_LIST or other file containing the class API key, build output, large downloaded data, API keys or other credentials, or several old copies."
+      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
+      proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
+      beginning: "Some structure, but source code, data, report and README are mixed together, or the layout and formatting change from file to file."
+      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
+      proficient: "A clear layout (source code, data, report and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
+      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
+      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
+      proficient: "Names follow the instructions and the course style guide and say what each item is (files such as ask_user.py or design_report.pdf, functions such as find_common_time, and descriptive commit messages), consistently throughout."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

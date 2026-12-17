@@ -12,6 +12,86 @@ info:
     - To motivate the application of human-computer interaction to our collective humanity thorugh the systems to augment the development of augmentation systems
   submission: "No README is required for this assignment.  You can submit a document or PDF of your report."
   
+  rubric:
+    - weight: 12
+      description: "Q1: Novel hardware interfaces introduced at the demo"
+      preemerging: "The question is not answered."
+      beginning: "One device is named, with no explanation of what it did."
+      progressing: "Several devices are named and described, with one missed or wrong."
+      proficient: "The main hardware interfaces shown (for example the mouse, keyboard and chord keyset) are named and each is described as it was used in the demo."
+    - weight: 12
+      description: "Q2: Software systems demonstrated"
+      preemerging: "The question is not answered."
+      beginning: "One system or feature is named without detail."
+      progressing: "Several systems are named and described, with one missed or unclear."
+      proficient: "The main software systems and features shown are named and described, and tied to moments in the demo."
+    - weight: 14
+      description: "Q3: Devices or software that did not persist or that evolved"
+      preemerging: "The question is not answered."
+      beginning: "A device is named with no comparison to modern use."
+      progressing: "A device or software is compared to its modern form, but the how or what is vague."
+      proficient: "At least one device or software that did not persist and at least one that evolved are named, with what changed and how they are used today."
+    - weight: 12
+      description: "Q4: What Engelbart hoped to augment"
+      preemerging: "The question is not answered."
+      beginning: "A guess is given with no support from the demo."
+      progressing: "An answer is given and tied to one example from the demo."
+      proficient: "An answer says what he hoped to augment (and why he called it an augmentation system), supported by specific examples from the demo."
+    - weight: 14
+      description: "Q5: Collective memory and Engelbart's significance"
+      preemerging: "The question is not answered."
+      beginning: "Collective memory is not defined, or it is defined with no link to Engelbart."
+      progressing: "Collective memory is defined and linked to the demo, but his career is not."
+      proficient: "The term is defined in your own words and tied to the demo and to Engelbart's career, with a specific example."
+    - weight: 6
+      description: "Depth and use of evidence from the video"
+      preemerging: "No specifics from the video appear."
+      beginning: "Answers are general and could be written without watching the video."
+      progressing: "Answers cite a few specifics from the video."
+      proficient: "Answers cite specific moments or features from the video and are thoughtful enough to prepare you for class discussion."
+    - weight: 6
+      description: "Submitted on time"
+      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
+      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
+      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      proficient: "Submitted on or before the due date and time."
+    - weight: 5
+      description: "Submission logistics"
+      preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
+      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
+      proficient: "Submitted once, as a document or PDF through the place the directions give; no README is required; every link opens without a login request; the author (or every team member) is named."
+    - weight: 5
+      description: "Documentation: sources and attributions"
+      preemerging: "Quotes or ideas from other sources are not attributed."
+      beginning: "Some sources are named, but not which parts come from them."
+      progressing: "Outside sources are named, with one missing attribution."
+      proficient: "Any source beyond the video (articles, the abridged version) is named and quotations are marked; answers are in your own words."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required items are missing, or they cannot be opened."
+      beginning: "One required item is missing, or an item opens but is empty or unfinished."
+      progressing: "Every required item is present, but one is hard to find or needs extra steps to open."
+      proficient: "Every required item is present and opens: a single document or PDF that answers all five questions."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission includes a draft copy or notes file, large downloaded data, API keys or other credentials, or several old copies."
+      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
+      proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
+    - weight: 4
+      description: "Organization"
+      preemerging: "Answers run together with no way to tell which question they address."
+      beginning: "Answers are in order but not labeled, or they mix several questions."
+      progressing: "Answers are labeled and in order, with uneven formatting."
+      proficient: "Each answer is labeled with its question number, in order, in complete sentences and consistent formatting."
+    - weight: 3
+      description: "Naming"
+      preemerging: "The file name is untitled or generic and has no name or course."
+      beginning: "The file name is unclear (for example, hw1)."
+      progressing: "The file name identifies the assignment or you, but not both."
+      proficient: "The file name identifies the assignment and the author, such as MOAD_Lastname.pdf, and the document has a title."
+
 tags:
   - interfaces
   

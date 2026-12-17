@@ -27,6 +27,134 @@ info:
     d:
     - "Each member of the group makes meaningful contributions to the implementation of the project, demonstrated through version control commits or comments in the code"
 
+  rubric:
+    - weight: 5
+      description: "Group of 2 to 3 and approved proposal"
+      preemerging: "The group does not meet the size limit, or no approved proposal exists."
+      beginning: "A proposal exists, but approval or roles are unclear."
+      progressing: "A group of 2 to 3 with an approved proposal that names responsibilities, and the project differs from it in some ways."
+      proficient: "A group of 2 to 3 with an approved proposal naming each member's responsibilities, and the project is substantially consistent with it."
+    - weight: 4
+      description: "Design plan: requirements"
+      preemerging: "No requirements are documented."
+      beginning: "A short list of features with no users or goals."
+      progressing: "Requirements are listed with users and goals, but some are untestable."
+      proficient: "Requirements are documented, tied to stakeholders, and testable."
+    - weight: 4
+      description: "Design plan: UI/UX workflow and wireframe"
+      preemerging: "No wireframe or workflow."
+      beginning: "A sketch with no flow between screens."
+      progressing: "A Figma or Lucidchart wireframe and workflow, with gaps."
+      proficient: "A Figma or Lucidchart wireframe shows the interface and the workflow between screens."
+    - weight: 4
+      description: "Affordances and signifiers"
+      preemerging: "Not discussed."
+      beginning: "Terms are used without examples."
+      progressing: "Affordances and signifiers are discussed for some features."
+      proficient: "Affordances and signifiers are identified for each main interaction and tied to the implementation."
+    - weight: 3
+      description: "Modalities"
+      preemerging: "Not discussed."
+      beginning: "Modalities are named only."
+      progressing: "Modalities are discussed with limited reasons."
+      proficient: "The chosen modalities are justified and their accessibility consequences are discussed."
+    - weight: 5
+      description: "Stakeholder variety"
+      preemerging: "No external stakeholders are documented."
+      beginning: "One stakeholder is documented in little detail."
+      progressing: "Two stakeholders are documented, with similar perspectives."
+      proficient: "A variety of diverse external stakeholders are engaged and documented (not contributing code)."
+    - weight: 4
+      description: "Prototype shown to a stakeholder with feedback"
+      preemerging: "No prototype was shown."
+      beginning: "A prototype was shown but feedback was not recorded."
+      progressing: "Feedback is recorded for a stakeholder, with few details."
+      proficient: "The wireframe and prototype were shown to a stakeholder and their feedback is documented in detail."
+    - weight: 4
+      description: "Revisions based on feedback"
+      preemerging: "No revisions are reported."
+      beginning: "A revision is mentioned but not tied to feedback."
+      progressing: "Revisions are tied to feedback in the report."
+      proficient: "Revisions are tied to specific feedback, and the report says how the project changed."
+    - weight: 12
+      description: "Implementation is correct"
+      preemerging: "The project does not run."
+      beginning: "The project runs but major features fail."
+      progressing: "The project is substantially correct, with minor bugs."
+      proficient: "The project runs and substantially meets its proposed requirements."
+    - weight: 5
+      description: "Human-centric design of the running project"
+      preemerging: "No regard for affordances or signifiers."
+      beginning: "Some consideration, but users are unsure what to do."
+      progressing: "Users can complete tasks, with minor ambiguities."
+      proficient: "A first-time user can complete the main task without coaching."
+    - weight: 6
+      description: "Version control with every member contributing"
+      preemerging: "No version control is used."
+      beginning: "Version control is used, but by one member."
+      progressing: "Every member has commits, but some are not meaningful."
+      proficient: "Every member has meaningful commits or code comments in the history, with descriptive messages."
+    - weight: 4
+      description: "Every member has a speaking role"
+      preemerging: "Fewer than half of the members speak."
+      beginning: "Most members speak."
+      progressing: "Every member speaks, but one briefly."
+      proficient: "Every member has a clear speaking role in the live presentation."
+    - weight: 5
+      description: "Presentation quality"
+      preemerging: "No live presentation is given."
+      beginning: "The presentation lacks the problem or the design."
+      progressing: "The presentation covers the problem, design and demo, with timing or clarity problems."
+      proficient: "A live presentation covers the problem, design process, stakeholder evidence and demo clearly and on time."
+    - weight: 5
+      description: "LaTeX design report"
+      preemerging: "No design report is included."
+      beginning: "A report is included that is not in journal format."
+      progressing: "A LaTeX journal format report includes the design and rationale, with sections missing."
+      proficient: "A LaTeX academic journal format report covers the initial design, rationale, stakeholder evaluation and revisions."
+    - weight: 6
+      description: "Submitted on time"
+      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
+      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
+      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      proficient: "Submitted on or before the due date and time."
+    - weight: 5
+      description: "Submission logistics"
+      preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
+      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
+      proficient: "Submitted once, in the place the directions give (the shared repository link and the report, presentation and code files), with all members named; every link opens without a login request; the author (or every team member) is named."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README and few or no comments in the code."
+      beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
+      progressing: "The documentation covers the project's purpose, how to install and run it, each member's role, and the project's contributors with one gap, and comments or explanations are present at most non-obvious points."
+      proficient: "The documentation covers the project's purpose, how to install and run it, each member's role, and the project's contributors; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required items are missing, or they cannot be opened."
+      beginning: "One required item is missing, or an item opens but is empty or unfinished."
+      progressing: "Every required item is present, but one is hard to find or needs extra steps to open."
+      proficient: "Every required item is present and opens: the code, README, LaTeX design report as PDF with source, design plan and wireframe link, and presentation slides."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission includes build output, caches or virtual environments, large downloaded data, API keys or other credentials, or several old copies."
+      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
+      proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
+    - weight: 4
+      description: "Organization"
+      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
+      beginning: "Some structure, but source code, wireframes, report, slides and README are mixed together, or the layout and formatting change from file to file."
+      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
+      proficient: "A clear layout (source code, wireframes, report, slides and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
+      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
+      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
+      proficient: "Names follow the instructions and the course style guide and say what each item is (files, classes, functions and commit messages), consistently throughout."
+
 tags:
   - project
   

@@ -13,49 +13,133 @@ info:
   first_draft:
     description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
     rubric:
-      - description: "Plan"
+      - description: "Plan: problem and overlay sketch"
         one: "No plan yet."
-        two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+        two: "A plan that names the problem but not what the overlay shows and where."
+        three: "A chosen problem and a sketch of what the overlay will show, where, and how you will check it works."
+      - description: "Working start: marker detection"
+        one: "The detection example does not run on your machine."
+        two: "The example runs, but only on a printed or displayed marker in perfect conditions."
+        three: "The unmodified example detects your markers in live video, and you can show it."
       - description: "Questions for feedback"
         one: "No questions or notes."
-        two: "A question or a blocker is described, but not what you tried."
+        two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted after the draft deadline closed, or not submitted."
+        two: "Submitted 1 or more days late, so the late penalty applies."
+        three: "Submitted on or before the due date and time."
+      - description: "Documentation and submission logistics"
+        one: "No README or notes, or the draft is not where the directions say to put it."
+        two: "Notes are included but do not say how to run what exists so far, or one link or file does not open."
+        three: "A README or note says how to run what exists so far; the draft is submitted once, in the right place, and opens."
+      - description: "Files, organization and naming"
+        one: "Files are missing or unlabeled, or the folder holds build output, caches or secrets."
+        two: "Files are present but some are extra, hard to find, or named such as test2 or final_final."
+        three: "Only the needed files are included, in a clear layout, with descriptive names."
   rubric:
-    - weight: 18 
-      description: Human-Centric Design
-      preemerging: A trivial application of the modality is provided without regard to proper signifiers or affordances to facilitate human interaction
-      beginning: Some consideration is given to the manner by which augmented reality is incorporated into the program, but it is not clear at all times to the user what to do and how to interact
-      progressing: The user is able to interact with the program using augmented reality in most cases, with a few minor ambiguities that could be identified through additional testing
-      proficient: A first-time user can obtain the intended information from the overlay without verbal coaching; the overlay tracks its marker (or anchor region) stably during moderate camera movement, remains legible without obscuring the scene, and at least one outside tester's session is documented in the writeup
-    - weight: 18
-      description: Design Report      
-      preemerging: No design report is included
-      beginning: A design report is included that describes the approach taken to solving the problem and incorporating augmented reality in a trivial way
-      progressing: A design report is included that describes the approach taken to solving the problem and incorporating augmented reality in a manner that carefully considers the problem from the perspective of one stakeholder
-      proficient: A design report is included that describes the approach taken to solving the problem and incorporating augmented reality through documented discussions and test cases with a variety of stakeholders
-    - weight: 27
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 18
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
     - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Marker detection and stable tracking"
+      preemerging: "No marker or anchor region is detected, or the program does not run."
+      beginning: "The marker is detected only when it is still, flat and well lit."
+      progressing: "The marker (or anchor region) is detected and tracked through slow camera movement, with occasional dropouts."
+      proficient: "The marker (or anchor region) is detected and the overlay tracks it stably during moderate camera movement and lighting changes, with cached corners or another way of handling dropouts."
+    - weight: 10
+      description: "Dynamic information image"
+      preemerging: "The overlay is a stock or static image."
+      beginning: "An image is generated in code but with fixed or made-up data."
+      progressing: "An image is generated in code from the live or stubbed data, with layout problems."
+      proficient: "A function draws the information image from changing data (Wi-Fi signal readings, or scavenger hunt clues and hot/cold cues), shown first in its own window, and its layout is legible."
+    - weight: 9
+      description: "Overlay warped onto the live video"
+      preemerging: "Nothing is overlaid on the webcam view."
+      beginning: "The image appears on the video but is not aligned with the marker."
+      progressing: "The image is warped onto the marker with a homography, with visible edge artifacts or a jittery fit."
+      proficient: "The generated image is warped onto the marker with a homography and a mask, aligned, with no visible artifacts, and updates as the data changes."
+    - weight: 10
+      description: "Chosen problem: content and data source"
+      preemerging: "Neither problem (Wi-Fi hotspots or scavenger hunt) is attempted."
+      beginning: "The problem is attempted, but the displayed information is not meaningful."
+      progressing: "The overlay shows meaningful information for the chosen problem, but the data source works only on one platform or is partly stubbed without saying so."
+      proficient: "The overlay shows relative signal strengths at locations (or clues with hot/cold markers); the Wi-Fi or GPS data source works on your machine, or a stub is clearly labeled and explained."
+    - weight: 7
+      description: "Legibility and unobtrusiveness"
+      preemerging: "The overlay cannot be read or hides the scene."
+      beginning: "The overlay can be read only with coaching, or it covers most of the view."
+      progressing: "A first-time user can read the overlay in most conditions, with one problem such as small text or low contrast."
+      proficient: "A first-time user can read the overlay without coaching, and it does not hide the scene; tests while walking are described."
+    - weight: 4
+      description: "Testing in real conditions"
+      preemerging: "The overlay was tested only on a desk, or not at all."
+      beginning: "Testing in real conditions is mentioned without observations."
+      progressing: "The overlay was tested with moving camera or changing light, with a few observations."
+      proficient: "The report records what happened with a moving camera and changing light, where tracking or legibility broke down, and what you changed."
+    - weight: 4
+      description: "Design report: initial design and rationale"
+      preemerging: "No design report is included."
+      beginning: "A design report exists but describes the program only, with no reasons for the design choices."
+      progressing: "The report describes the initial design and gives a reason for most choices, but is not in academic journal format or is missing the flowchart or figures."
+      proficient: "A LaTeX report in academic journal format describes the initial design and the rationale for each major choice, with the flowchart or figures the assignment calls for."
+    - weight: 4
+      description: "Design report: stakeholder evaluation"
+      preemerging: "No stakeholder testing is reported."
+      beginning: "One tester is mentioned, but what they did and said is not recorded."
+      progressing: "At least one outside tester's session is documented, including what they did, where they struggled and what they said."
+      proficient: "Sessions with several stakeholders are documented, with what each did, where they struggled, what they said afterward, and what you concluded."
+    - weight: 3
+      description: "Design report: revisions from feedback"
+      preemerging: "No revisions are described."
+      beginning: "A change is mentioned but is not tied to any tester feedback."
+      progressing: "At least one revision is described and tied to a specific observation or comment from a tester."
+      proficient: "Each revision is tied to a specific observation or comment, with before and after descriptions and what you would still change."
+    - weight: 6
+      description: "Code quality and style guide"
+      preemerging: "Code structure is absent or departs significantly from the style guide, with no functions or one long block."
+      beginning: "Code is split into some functions, but with minor departures from the style guide or repeated code that hurts readability."
+      progressing: "Code is organized into well-named functions and mostly follows the style guide, with a few lapses."
+      proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
+      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
+      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      proficient: "Submitted on or before the due date and time."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
+      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
+      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together; every link opens without a login request; the author (or every team member) is named."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README and few or no comments in the code."
+      beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
+      progressing: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks with one gap, and comments or explanations are present at most non-obvious points."
+      proficient: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Two or more required items are missing, or they cannot be opened."
+      beginning: "One required item is missing, or an item opens but is empty or unfinished."
+      progressing: "Every required item is present, but one is hard to find or needs extra steps to open."
+      proficient: "Every required item is present and opens: the program source, the README, the LaTeX design report as a PDF with its source, and any data or model files the program needs."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission includes build output, caches or virtual environments, large downloaded data, API keys or other credentials, or several old copies."
+      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
+      proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
+      beginning: "Some structure, but source code, data, report and README are mixed together, or the layout and formatting change from file to file."
+      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
+      proficient: "A clear layout (source code, data, report and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
+      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
+      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
+      proficient: "Names follow the instructions and the course style guide and say what each item is (files such as ask_user.py or design_report.pdf, functions such as find_common_time, and descriptive commit messages), consistently throughout."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

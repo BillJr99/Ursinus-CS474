@@ -14,6 +14,98 @@ info:
   vpn: false
   points: 15
   
+  rubric:
+    - weight: 16
+      description: "Personal survey answered (items 1 to 12)"
+      preemerging: "Fewer than half of the items are answered."
+      beginning: "About half to three quarters of the items are answered."
+      progressing: "All but one or two items are answered."
+      proficient: "Every item from name and nickname through pseudonym request is answered."
+    - weight: 6
+      description: "Survey answers are specific"
+      preemerging: "Answers are one word or blank."
+      beginning: "Answers are short and general."
+      progressing: "Most answers give a reason or detail."
+      proficient: "Answers on reasons, worries and goals give enough detail to personalize the course."
+    - weight: 5
+      description: "Headshot attached"
+      preemerging: "No headshot is attached."
+      beginning: "A file is attached that is not a headshot or does not open."
+      progressing: "A headshot is attached, but it is hard to use (too small or dark)."
+      proficient: "A clear headshot is attached to the Canvas submission."
+    - weight: 7
+      description: "Introduction posted to the forum"
+      preemerging: "No introduction is posted."
+      beginning: "A post is made but it is not an introduction or not in the right forum."
+      progressing: "A short introduction is posted in the right forum."
+      proficient: "A short introduction and hello is posted on the Canvas Introductions forum."
+    - weight: 7
+      description: "Reply to another student's introduction"
+      preemerging: "No reply is posted."
+      beginning: "A reply is posted but it is generic or to the wrong post."
+      progressing: "A reply is posted to someone's introduction."
+      proficient: "A reply is posted to someone whose introduction had no response (or to anyone if all had one) that engages with what they wrote."
+    - weight: 9
+      description: "Syllabus true/false questions (1 to 5)"
+      preemerging: "Fewer than 2 of 5 are correct."
+      beginning: "2 or 3 of 5 are correct."
+      progressing: "4 of 5 are correct."
+      proficient: "All 5 are correct."
+    - weight: 10
+      description: "Syllabus fact questions (6 to 10)"
+      preemerging: "Fewer than half are answered correctly."
+      beginning: "Half are answered correctly."
+      progressing: "Most are answered correctly, with one wrong or missing."
+      proficient: "All five answers (help room location, office hours, tutoring link, late penalty per day, extensions and how to request them) are present and correct."
+    - weight: 12
+      description: "Syllabus Quiz completed in Canvas"
+      preemerging: "The quiz is not taken."
+      beginning: "The quiz is taken, with fewer than half correct."
+      progressing: "The quiz is taken, with most questions correct."
+      proficient: "The quiz is taken and all four questions (late penalty, when deliverables close, the On-Time Submissions category, work during finals week) are correct."
+    - weight: 6
+      description: "Submitted on time"
+      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
+      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
+      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      proficient: "Submitted on or before the due date and time."
+    - weight: 5
+      description: "Submission logistics"
+      preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
+      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
+      proficient: "Submitted once, in the one Canvas submission this page names, with the headshot attached and the forum posts made where asked; every link opens without a login request; the author (or every team member) is named."
+    - weight: 4
+      description: "Documentation: answers labeled"
+      preemerging: "Answers are not labeled, so you cannot tell which question they address."
+      beginning: "Some answers are labeled by number."
+      progressing: "Most answers are labeled by number."
+      proficient: "Every answer is labeled with its question number."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required items are missing, or they cannot be opened."
+      beginning: "One required item is missing, or an item opens but is empty or unfinished."
+      progressing: "Every required item is present, but one is hard to find or needs extra steps to open."
+      proficient: "Every required item is present and opens: survey answers, syllabus answers, the headshot, and the Syllabus Quiz."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission includes unrelated attachments, large downloaded data, API keys or other credentials, or several old copies."
+      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
+      proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Everything is mixed together."
+      beginning: "Survey and syllabus answers are mixed."
+      progressing: "Survey and syllabus answers are in separate parts, with uneven formatting."
+      proficient: "Survey answers come first, syllabus answers second, each in order and consistently formatted."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Attachments have names such as IMG_1234 or untitled."
+      beginning: "Some attachments have unclear names."
+      progressing: "Attachments are named, but without your name."
+      proficient: "The headshot and any file are named with the assignment and your name, such as Warmup_Headshot_Lastname.jpg."
+
 tags:
   - introduction
   

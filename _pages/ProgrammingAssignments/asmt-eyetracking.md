@@ -14,49 +14,139 @@ info:
   first_draft:
     description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
     rubric:
-      - description: "Plan"
-        one: "No plan yet."
-        two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "Plan: screen layout and flowchart"
+        one: "No layout or flowchart yet."
+        two: "A layout or flowchart with gaps: it does not show the feedback to the user."
+        three: "A sketched screen layout and flowchart showing each prompt, gaze action and feedback, and the problem you chose."
+      - description: "Working start: gaze detection"
+        one: "The class example does not run on your machine."
+        two: "The example runs and shows eye contours, but you have not logged gaze readings."
+        three: "The example runs, gaze readings are logged while you look in each direction, and you can show regions being detected."
       - description: "Questions for feedback"
         one: "No questions or notes."
-        two: "A question or a blocker is described, but not what you tried."
+        two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted after the draft deadline closed, or not submitted."
+        two: "Submitted 1 or more days late, so the late penalty applies."
+        three: "Submitted on or before the due date and time."
+      - description: "Documentation and submission logistics"
+        one: "No README or notes, or the draft is not where the directions say to put it."
+        two: "Notes are included but do not say how to run what exists so far, or one link or file does not open."
+        three: "A README or note says how to run what exists so far; the draft is submitted once, in the right place, and opens."
+      - description: "Files, organization and naming"
+        one: "Files are missing or unlabeled, or the folder holds build output, caches or secrets."
+        two: "Files are present but some are extra, hard to find, or named such as test2 or final_final."
+        three: "Only the needed files are included, in a clear layout, with descriptive names."
   rubric:
-    - weight: 18 
-      description: Human-Centric Design
-      preemerging: A trivial application of the modality is provided without regard to proper signifiers or affordances to facilitate human interaction
-      beginning: Some consideration is given to the manner by which eye tracking is incorporated into the program, but it is not clear at all times to the user what to do and how to interact
-      progressing: The user is able to interact with the program using eye tracking in most cases, with a few minor ambiguities that could be identified through additional testing
-      proficient: A first-time user can complete the primary task using gaze alone; on-screen cues make clear where to look and when a selection is registering (for example, a dwell indicator), gaze misdetections are tolerated without derailing the session, and at least one outside tester's session is documented in the writeup
-    - weight: 18
-      description: Design Report      
-      preemerging: No design report is included
-      beginning: A design report is included that describes the approach taken to solving the problem and incorporating eye tracking in a trivial way
-      progressing: A design report is included that describes the approach taken to solving the problem and incorporating eye tracking in a manner that carefully considers the problem from the perspective of one stakeholder
-      proficient: A design report is included that describes the approach taken to solving the problem and incorporating eye tracking through documented discussions and test cases with a variety of stakeholders
-    - weight: 27
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 18
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
+    - weight: 7
+      description: "Eye-only operation"
+      preemerging: "The program needs the keyboard or mouse, or it does not run."
+      beginning: "Most of the program uses gaze, but the keyboard or mouse is needed at one or more steps."
+      progressing: "The task is finished by gaze alone, except for starting or quitting the program."
+      proficient: "The full task is finished by eye movement alone: no keyboard or mouse is used after the program starts."
     - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Gaze regions and tuned thresholds"
+      preemerging: "The gaze position is not mapped to anything on screen."
+      beginning: "Gaze is mapped to regions, but readings jitter so much that the region changes without a real gaze shift."
+      progressing: "Gaze is mapped to a small set of regions (for example 2x2) and mostly works for you, with thresholds that are not explained."
+      proficient: "Gaze measurements map reliably to screen regions, thresholds are chosen from logged readings of real versus jitter movement, and the detected region is displayed on screen."
+    - weight: 7
+      description: "Dwell-time selection with visible cue"
+      preemerging: "A selection triggers on any glance, or cannot be triggered."
+      beginning: "A selection requires a sustained gaze, but the user gets no sign that it is registering."
+      progressing: "A dwell time prevents stray selections and a cue is shown, but the cue is unclear or the dwell time is poorly tuned."
+      proficient: "A selection requires a sustained gaze of about 1 to 2 seconds, a visible progress cue shows it registering, and it triggers on purpose and only on purpose in testing."
+    - weight: 6
+      description: "Ready cues and feedback on correctness"
+      preemerging: "The user cannot tell when to look or whether the program registered them."
+      beginning: "Some prompts exist but the user is not told whether a selection was right or wrong."
+      progressing: "Prompts say where to look, and correctness is shown for most selections."
+      proficient: "Every step shows where and when to look, and each selection is confirmed as correct or incorrect on screen or by speech."
+    - weight: 13
+      description: "Application logic: chosen problem"
+      preemerging: "The dictation program or color game fails on the test inputs, or does not run."
+      beginning: "The chosen problem works for part of the task but fails on one or more minor cases."
+      progressing: "The chosen problem works on the given test inputs but would fail in a general case."
+      proficient: "Dictation: words are selected by gaze, a dictionary offers likely next words, and a punctuation mark ends the sentence and reads it aloud. Color game: each word is shown in a different color except one match, and points fall as the time to fixate on the match grows."
+    - weight: 4
+      description: "Exploration of gaze detection approaches"
+      preemerging: "No gaze approach is explained."
+      beginning: "One approach is used with no discussion of how well it works."
+      progressing: "Eye center movement or contour brightness is used, with limited discussion of what was tried."
+      proficient: "The report compares what you tried (eye center movement, contour brightness, or your own) and records what worked and what did not."
+    - weight: 3
+      description: "Interaction flowchart"
+      preemerging: "No flowchart is included."
+      beginning: "A flowchart is included, but it omits prompts or feedback steps."
+      progressing: "A flowchart shows the prompts and responses, but not the misdetection paths."
+      proficient: "A flowchart in the report shows what the user sees and does at each step, including what happens on a misdetection."
+    - weight: 4
+      description: "Design report: initial design and rationale"
+      preemerging: "No design report is included."
+      beginning: "A design report exists but describes the program only, with no reasons for the design choices."
+      progressing: "The report describes the initial design and gives a reason for most choices, but is not in academic journal format or is missing the flowchart or figures."
+      proficient: "A LaTeX report in academic journal format describes the initial design and the rationale for each major choice, with the flowchart or figures the assignment calls for."
+    - weight: 4
+      description: "Design report: stakeholder evaluation"
+      preemerging: "No stakeholder testing is reported."
+      beginning: "One tester is mentioned, but what they did and said is not recorded."
+      progressing: "At least one outside tester's session is documented, including what they did, where they struggled and what they said."
+      proficient: "Sessions with several stakeholders are documented, with what each did, where they struggled, what they said afterward, and what you concluded."
+    - weight: 3
+      description: "Design report: revisions from feedback"
+      preemerging: "No revisions are described."
+      beginning: "A change is mentioned but is not tied to any tester feedback."
+      progressing: "At least one revision is described and tied to a specific observation or comment from a tester."
+      proficient: "Each revision is tied to a specific observation or comment, with before and after descriptions and what you would still change."
+    - weight: 6
+      description: "Code quality and style guide"
+      preemerging: "Code structure is absent or departs significantly from the style guide, with no functions or one long block."
+      beginning: "Code is split into some functions, but with minor departures from the style guide or repeated code that hurts readability."
+      progressing: "Code is organized into well-named functions and mostly follows the style guide, with a few lapses."
+      proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
+      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
+      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      proficient: "Submitted on or before the due date and time."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
+      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
+      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together; every link opens without a login request; the author (or every team member) is named."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README and few or no comments in the code."
+      beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
+      progressing: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks with one gap, and comments or explanations are present at most non-obvious points."
+      proficient: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Two or more required items are missing, or they cannot be opened."
+      beginning: "One required item is missing, or an item opens but is empty or unfinished."
+      progressing: "Every required item is present, but one is hard to find or needs extra steps to open."
+      proficient: "Every required item is present and opens: the program source, the README, the LaTeX design report as a PDF with its source, and any data or model files the program needs."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission includes build output, caches or virtual environments, large downloaded data, API keys or other credentials, or several old copies."
+      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
+      proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
+      beginning: "Some structure, but source code, data, report and README are mixed together, or the layout and formatting change from file to file."
+      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
+      proficient: "A clear layout (source code, data, report and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
+      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
+      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
+      proficient: "Names follow the instructions and the course style guide and say what each item is (files such as ask_user.py or design_report.pdf, functions such as find_common_time, and descriptive commit messages), consistently throughout."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
