@@ -421,7 +421,7 @@ schedule:
         rlink: "https://medium.com/@avimair/the-role-of-memory-in-hci-f92204a6980d"
   - week: "9"
     date: "1"
-    title: "Application of Affordances and Signifiers in Constrainted Environments"
+    title: "Affordances and Signifiers in Constrained Environments"
     link: "Activities/ConstrainedApplications"
     readings:
       - rtitle: "How US Tech Giants are Helping to Build China's Surveillance State"
@@ -549,7 +549,7 @@ schedule:
         rlink: "https://www.bloomberg.com/news/articles/2019-11-19/why-tech-needs-more-designers-with-disabilities"
   - week: "13"
     date: "1"
-    title: "Final Project Collaboration and User Experience Study"
+    title: "Final Project Collaboration and UX Study"
     deliverables:
       - dtitle: "Homework Assignment: Ethical Case Studies Due"
         dlink: "Assignments/Written/EthicalConsiderations"
