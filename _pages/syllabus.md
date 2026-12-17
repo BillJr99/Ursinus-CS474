@@ -166,7 +166,6 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Handed Out"
         dlink: "Assignments/Written/Warmup"
         points: 15
-        submission_types: "onpaper"
   - week: "1"
     date: "0"
     title: "An Example Modality - Voice Prompts"
@@ -193,7 +192,6 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Due"
         dlink: "Assignments/Written/Warmup"
         points: 15
-        submission_types: "onpaper"
     readings:
       - rtitle: "50 Years Later, We Still Don't Grasp the Mother of All Demos"
         rlink: "https://www.wired.com/story/50-years-later-we-still-dont-grasp-the-mother-of-all-demos/"
