@@ -208,6 +208,11 @@ schedule:
         dlink: "Assignments/Programming/VoicePrompt"
         points: 100
         rubricpath: "_pages/ProgrammingAssignments/asmt-voiceprompt.md"
+      - dtitle: "Homework Assignment: Voice Prompts First Draft Due"
+        dlink: "Assignments/Programming/VoicePrompt"
+        points: 9
+        rubricpath: "_pages/ProgrammingAssignments/asmt-voiceprompt.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Haubursin, C. - It's not you.  Phones are designed to be addicting."
         rlink: "https://www.vox.com/2018/2/27/17053758/phone-addictive-design-google-apple"
@@ -269,6 +274,11 @@ schedule:
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
         submission_types: "onpaper"
+      - dtitle: "Homework Assignment: Eye Tracking First Draft Due"
+        dlink: "Assignments/Programming/EyeTracking"
+        points: 9
+        rubricpath: "_pages/ProgrammingAssignments/asmt-eyetracking.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "ICE Is Using Location Data From Games and Apps to Track and Arrest Immigrants, Report Says"
         rlink: "https://www.vice.com/en/article/v7479m/ice-is-using-location-data-from-games-and-apps-to-track-and-arrest-immigrants-report-says"
@@ -323,6 +333,11 @@ schedule:
         dlink: "Assignments/Programming/AugmentedReality"
         points: 100
         rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
+      - dtitle: "Homework Assignment: Augmented Reality First Draft Due"
+        dlink: "Assignments/Programming/AugmentedReality"
+        points: 9
+        rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Accessible Design for Users With Disabilities"
         rlink: "https://www.nngroup.com/articles/accessible-design-for-users-with-disabilities/"
@@ -427,6 +442,11 @@ schedule:
         dlink: "Projects/Final"
         points: 10
         submission_types: "written"
+      - dtitle: "Homework Assignment: AutoGen AI Agents First Draft Due"
+        dlink: "Assignments/Programming/AutoGenAI"
+        points: 9
+        rubricpath: "_pages/ProgrammingAssignments/asmt-autogenai.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Boeing 737 Max Safety System Was Vetoed, Engineer Says"
         rlink: "https://www.nytimes.com/2019/10/02/business/boeing-737-max-crashes.html"

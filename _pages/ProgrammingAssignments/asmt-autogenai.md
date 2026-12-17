@@ -14,44 +14,64 @@ info:
     - "Implement a custom AI solution using AutoGen, focusing on a specific application."
     - "Evaluate the capabilities and limitations of retrieval-augmented generation agents within the AutoGen framework."
     
+  first_draft:
+    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
+    rubric:
+      - description: "Plan"
+        one: "No plan yet."
+        two: "A plan with gaps: some steps, but not how you will test them."
+        three: "A clear plan: the steps, the data you need, and how you will check it works."
+      - description: "Working start"
+        one: "Little or no code runs yet."
+        two: "Part of the program runs, or it runs only on the simplest case."
+        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "Questions for feedback"
+        one: "No questions or notes."
+        two: "A question or a blocker is described, but not what you tried."
+        three: "Specific questions about what is hard, with what you already tried."
   rubric:
-    - weight: 15
+    - weight: 13.5
       description: Implementation and Functionality of Code Solution
       preemerging: The code solution does not run, or the agent workflow cannot complete a single end-to-end session.
       beginning: A session runs end-to-end, but only with stock agents and skills; no custom skill, persona, or workflow beyond the tutorial examples is demonstrated.
       progressing: A session runs end-to-end using at least one custom skill or custom agent persona that the solution actually invokes; minor failure cases (bad input, an unanswerable query) are unhandled.
       proficient: A session runs end-to-end using multiple custom skills and/or agents composed toward the chosen application; the demo transcript shows the custom components being invoked, and foreseeable failure cases are handled or documented.
-    - weight: 20 
+    - weight: 18 
       description: Human-Centric Design
       preemerging: A trivial application of the modality is provided without regard to proper signifiers or affordances to facilitate human interaction
       beginning: Some consideration is given to the manner by which the modality is incorporated into the program, but it is not clear at all times to the user what to do and how to interact
       progressing: The user is able to interact with the program using the modality in most cases, with a few minor ambiguities that could be identified through additional testing
       proficient: A first-time user can accomplish a real task through the agent without verbal coaching; prompts make clear what the system can and cannot do, and a documented outside-tester session shows the conversation staying on track (with timing noted, per Part 2)
-    - weight: 20
+    - weight: 18
       description: Design Report      
       preemerging: No design report is included
       beginning: A design report is included that describes the approach taken to solving the problem and incorporating the modality in a trivial way
       progressing: A design report is included that describes the approach taken to solving the problem and incorporating the modality in a manner that carefully considers the problem from the perspective of one stakeholder
       proficient: A design report is included that describes the approach taken to solving the problem and incorporating the modality through documented discussions and test cases with a variety of stakeholders      
-    - weight: 15
+    - weight: 13.5
       description: Reflective Write-Up on Personalization and Usability
       preemerging: Reflective write-up lacks insight into personalization and usability aspects of the solution.
       beginning: Basic reflection on personalization and usability, but lacks depth and critical analysis.
       progressing: Good reflection, providing insights into personalization and usability with relevant examples.
       proficient: In-depth and insightful reflection on personalization and usability, demonstrating comprehensive understanding.
-    - weight: 10
+    - weight: 9
       description: Reflection on Ethical Considerations of Automated Systems
       preemerging: Minimal or no reflection on the ethical implications of using automated systems.
       beginning: Basic understanding of ethical considerations, but lacks depth and practical insights.
       progressing: Good reflection on ethical considerations, showing understanding of implications and responsibilities.
       proficient: In-depth reflection on ethical considerations, demonstrating a comprehensive and responsible approach to automated systems.
-    - weight: 20
+    - weight: 18
       description: Creation and Customization of Agents and Skills
       preemerging: No working custom agent or skill is submitted.
       beginning: A custom skill or agent is created following the tutorial steps, with only cosmetic changes (name, message text) from the examples.
       progressing: At least one custom skill implements new functionality (an API call, a computation, a data source) and at least one agent persona is tailored to the application via its system message.
       proficient: Multiple custom skills and tailored agents work together (for example, in a group chat or RAG workflow) to serve the chosen application, and the writeup explains why each agent and skill exists.
-
+    - weight: 10
+      description: "Use of first-draft feedback"
+      preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
+      beginning: "The feedback is mentioned, but the revision changes little."
+      progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
+      proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
   readings:
     - rtitle: "AutoGen Studio - Interactively Explore Multi-Agent Workflows"
       rlink: "https://microsoft.github.io/autogen/blog/2023/12/01/AutoGenStudio/"
