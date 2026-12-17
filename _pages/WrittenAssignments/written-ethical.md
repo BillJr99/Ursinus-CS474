@@ -121,7 +121,7 @@ Here are the cases \[[^1]\] (you may also, with instructor approval, choose one 
 This assignment does not have a programming component; instead, you should develop a brief (5-10 minute) discussion summarizing your case study and your thoughts on the professional responsibilities held by the characters involved.  Answer the questions from the case study, but don't reveal them in your presentation; instead, you will help moderate the class discussion on all of these cases.
 
 ## What to Turn In
-Submit through Canvas, once per team, with every team member named. You should submit your writeup of your ethical case that summarizes your assigned case(s) and that answers the questions within the case.  In addition, you should prepare moderating questions to help start and guide a class discussion: these bullet questions and topics (at least 3), and your initial thoughts on each, should be included in your writeup at the end.
+Submit through Canvas, once per team, with every team member named. Your writeup should summarize your assigned case(s) and answer the questions within the case.  Also prepare moderating questions to help start and guide a class discussion: these bullet questions and topics (at least 3), and your initial thoughts on each, should be included in your writeup at the end.
 
 Following the group discussion, please submit a paragraph reflection (as a comment on the submission page) in which you discuss your engagement with the class in the discussion.  Specifically, how did you bring yourself to the discussion, and how well prepared did you feel to contribute to conversations and to start new discussion points?  How did you contribute to the class' learning?
 
