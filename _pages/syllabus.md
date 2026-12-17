@@ -166,6 +166,7 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Handed Out"
         dlink: "Assignments/Written/Warmup"
         points: 15
+        rubricpath: "_pages/WrittenAssignments/written-warmup.md"
   - week: "1"
     date: "0"
     title: "An Example Modality - Voice Prompts"
@@ -174,6 +175,7 @@ schedule:
       - dtitle: "Homework Assignment: The Mother of All Demos Handed Out"
         dlink: "Assignments/Written/MOAD"
         points: 100
+        rubricpath: "_pages/WrittenAssignments/written-moad.md"
         submission_types: "written"
     readings:
       - rtitle: "Bush, V. - As We May Think"
@@ -192,6 +194,7 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Due"
         dlink: "Assignments/Written/Warmup"
         points: 15
+        rubricpath: "_pages/WrittenAssignments/written-warmup.md"
     readings:
       - rtitle: "50 Years Later, We Still Don't Grasp the Mother of All Demos"
         rlink: "https://www.wired.com/story/50-years-later-we-still-dont-grasp-the-mother-of-all-demos/"
@@ -203,6 +206,7 @@ schedule:
       - dtitle: "Homework Assignment: The Mother of All Demos Due"
         dlink: "Assignments/Written/MOAD"
         points: 100
+        rubricpath: "_pages/WrittenAssignments/written-moad.md"
         submission_types: "written"
       - dtitle: "Homework Assignment: Voice Prompts Handed Out"
         dlink: "Assignments/Programming/VoicePrompt"
@@ -273,6 +277,7 @@ schedule:
       - dtitle: "Reading Reflective Journal: First Notebook and Discussion Board Check Handed Out"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
+        rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
         submission_types: "onpaper"
       - dtitle: "Homework Assignment: Eye Tracking First Draft Due"
         dlink: "Assignments/Programming/EyeTracking"
@@ -316,6 +321,7 @@ schedule:
       - dtitle: "Reading Reflective Journal: First Notebook and Discussion Board Check Due"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
+        rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
         submission_types: "onpaper"
     readings:
       - rtitle: "Stanford Seminar - Augmented Reality and Accessibility"
@@ -373,6 +379,7 @@ schedule:
       - dtitle: "Final Project: Project and Presentation Handed Out"
         dlink: "Projects/Final"
         points: 100
+        rubricpath: "_pages/Projects/proj-final.md"
     readings:
       - rtitle: "What Ethics Should Guide the Use of Robots in Policing?"
         rlink: "https://www.nytimes.com/roomfordebate/2016/07/14/what-ethics-should-guide-the-use-of-robots-in-policing"
@@ -392,6 +399,7 @@ schedule:
       - dtitle: "Research Report: Research Report Handed Out"
         dlink: "Projects/Report"
         points: 100
+        rubricpath: "_pages/Projects/proj-report.md"
         submission_types: "written"
     readings:
       - rtitle: "Evil by Design"
@@ -441,6 +449,8 @@ schedule:
       - dtitle: "Final Project: Proposal Due"
         dlink: "Projects/Final"
         points: 10
+        rubricpath: "_pages/Projects/proj-final.md"
+        rubricsection: first_draft
         submission_types: "written"
       - dtitle: "Homework Assignment: AutoGen AI Agents First Draft Due"
         dlink: "Assignments/Programming/AutoGenAI"
@@ -462,6 +472,7 @@ schedule:
       - dtitle: "Homework Assignment: Ethical Case Studies Handed Out"
         dlink: "Assignments/Written/EthicalConsiderations"
         points: 100
+        rubricpath: "_pages/WrittenAssignments/written-ethical.md"
         submission_types: "written"
     readings:
       - rtitle: "How Robot Carers could be the Future for Lonely Elderly People"
@@ -476,6 +487,7 @@ schedule:
       - dtitle: "Reading Reflective Journal: Second Notebook and Discussion Board Check Handed Out"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
+        rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
         submission_types: "onpaper"
     readings:
       - rtitle: "Robot Rights? Let's Talk about Human Welfare Instead"
@@ -488,6 +500,7 @@ schedule:
       - dtitle: "Final Project: Design Plan Due"
         dlink: "Projects/Final"
         points: 10
+        rubricpath: "_pages/Projects/proj-final-designplan.md"
         submission_types: "written"
     readings:
       - rtitle: "Toward a Sociology of Artificial Intelligence: A Call for Research on Inequalities and Structural Change"
@@ -528,6 +541,8 @@ schedule:
       - dtitle: "Research Report: Research Report First Draft Due"
         dlink: "Projects/Report"
         points: 25
+        rubricpath: "_pages/Projects/proj-report.md"
+        rubricsection: first_draft
         submission_types: "written"
     readings:
       - rtitle: "Ackerman, E. - My Fight With a Sidewalk Robot"
@@ -539,6 +554,7 @@ schedule:
       - dtitle: "Homework Assignment: Ethical Case Studies Due"
         dlink: "Assignments/Written/EthicalConsiderations"
         points: 100
+        rubricpath: "_pages/WrittenAssignments/written-ethical.md"
         submission_types: "written"
     readings:
       - rtitle: "Gonzales-Cameron, A. - Hello, My Name is Error"
@@ -550,6 +566,7 @@ schedule:
       - dtitle: "Reading Reflective Journal: Second Notebook and Discussion Board Check Due"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
+        rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
         submission_types: "onpaper"
   - week: "14"
     date: "1"
@@ -558,6 +575,7 @@ schedule:
       - dtitle: "Research Report: Research Report Due"
         dlink: "Projects/Report"
         points: 100
+        rubricpath: "_pages/Projects/proj-report.md"
         submission_types: "written"
   - week: "15"
     date: "0"
@@ -566,6 +584,7 @@ schedule:
       - dtitle: "Final Project: Project and Presentation Due"
         dlink: "Projects/Final"
         points: 100
+        rubricpath: "_pages/Projects/proj-final.md"
     
 university:
   semester: "Spring"

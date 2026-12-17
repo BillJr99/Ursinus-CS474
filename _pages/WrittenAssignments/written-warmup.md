@@ -101,10 +101,10 @@ info:
       proficient: "Survey answers come first, syllabus answers second, each in order and consistently formatted."
     - weight: 3
       description: "Naming"
-      preemerging: "Attachments have names such as IMG_1234 or untitled."
-      beginning: "Some attachments have unclear names."
-      progressing: "Attachments are named, but without your name."
-      proficient: "The headshot and any file are named with the assignment and your name, such as Warmup_Headshot_Lastname.jpg."
+      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
+      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
+      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
+      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
 
 tags:
   - introduction
@@ -196,3 +196,12 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
     - b) No. Nothing is accepted then, even with a late penalty or an accommodation
     - c) Yes, if I email the instructor first
     - d) Only during final exams week, not after it
+
+## What to Turn In
+
+Submit through Canvas, once, in the one submission for this assignment.
+
+- Your answers to the Personal Survey (questions 1 to 12) and the Syllabus questions, in one document or in the Canvas text box.
+- Your headshot, attached to the submission.
+- Your introduction post and your reply to a classmate on the Canvas discussion forum (these are posted on the forum, not uploaded).
+- The Syllabus Quiz, taken in Canvas.

@@ -27,6 +27,25 @@ info:
     d:
     - "Each member of the group makes meaningful contributions to the implementation of the project, demonstrated through version control commits or comments in the code"
 
+  first_draft:
+    description: "The group proposal, scored 1 to 3 in each category. Every member sends the identical document to the instructor by e-mail, and the instructor's approval e-mail confirms the group."
+    rubric:
+      - description: "Group of 2 to 3 with each member's responsibilities"
+        one: "The group is outside the 2 to 3 limit, or no responsibilities are given."
+        two: "A group of 2 to 3 is named, with responsibilities that are general."
+        three: "A group of 2 to 3 is named, and each member's responsibilities are specific and checkable."
+      - description: "Project summary and stakeholders"
+        one: "No project is described."
+        two: "The summary names the problem and users, with no stakeholders."
+        three: "The summary names the problem, the users, and the outside stakeholders you plan to engage."
+      - description: "Submitted on time and by every member"
+        one: "Submitted after the 3 day deadline, so no credit is given for the proposal."
+        two: "Every member sent it, but the documents were not identical."
+        three: "Every member sent the identical document to the instructor by e-mail within 3 days of the hand-out date."
+      - description: "Files and naming"
+        one: "The proposal is not a text document, or it is unreadable."
+        two: "The document has a title and member names, with a file name that does not say what it holds."
+        three: "A text document with a title and all member names, and a clear file name."
   rubric:
     - weight: 5
       description: "Group of 2 to 3 and approved proposal"
@@ -150,10 +169,10 @@ info:
       proficient: "A clear layout (source code, wireframes, report, slides and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
     - weight: 3
       description: "Naming"
-      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
-      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
-      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
-      proficient: "Names follow the instructions and the course style guide and say what each item is (files, classes, functions and commit messages), consistently throughout."
+      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
+      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
+      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
+      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
 
 tags:
   - project
@@ -176,7 +195,7 @@ Students who do not submit the proposal document described above (even if they a
 
 Should a member of the team fail to participate to the standards set in the proposal document described above, one or more members of the group shall notify that student via e-mail of specific tasks from the proposal document that have been agreed to, along with a deadline to communicate with the group (copy me on the e-mail message).  If the student does not respond within 2 days of that message, the group should notify me via e-mail, and I will investigate and, if appropriate, I may re-organize the team by moving one or more members to other groups (whom I will notify via e-mail), or by removing the student from the group (whom I will notify via e-mail).  
 
-## Design Plan (25 Points)
+## Design Plan (10 Points)
 
 Before you begin, create a design plan in LaTeX that documents the requirements, UI/UX workflow, affordances and signifiers, modalities, design testing, based on stakeholder input obtained and documented for the report.  Include a figma or lucid chart wireframe to describe your user interface.  Show that interface and project prototype implementation to a stakeholder and document the feedback that you receive from them.  Also document how you revise your project based on this feedback (be sure that you do so!).
 
@@ -188,3 +207,14 @@ See [this video](../Modules/Github/Module) for more information on using Git as 
 
 If your project has a web front end (or a project website), the [Front End Development with Bootstrap]({{ site.baseurl }}/Activities/FrontEnd) activity is a practical implementation guide: it walks through semantic HTML, responsive layout, Bootstrap's grid and components, and  - most importantly for your design report  - how to apply the course's design principles and accessibility checklist to the interface you build.  The accessibility checklist at the end of that activity makes a good appendix to your design plan, and running the [WAVE tool](https://wave.webaim.org/) on your pages is an easy, documentable form of design testing.
 
+## What to Turn In
+
+Submit the project once per team, through Canvas, as a link to your shared repository (make sure the link opens without a login request). One team member submits, and every team member's name appears in the submission comment and at the top of the README.
+
+- The project's source code, with comments that explain why, not just what, and a commit history that shows every member's contributions.
+- `README.md`: the project's purpose, how to install and run it, each member's role, and its contributors.
+- Your design report as a PDF and its LaTeX source (`.tex` and any figures), in academic journal format: your initial design, rationale, stakeholder evaluation, and revisions.
+- Your design plan (a LaTeX document) with the link to your Figma or Lucidchart wireframe.
+- Your presentation slides (a PDF or the slide file), for the live presentation where every member speaks.
+- The proposal and the design plan are submitted earlier, by their own due dates, as described above. The proposal is a text document sent by e-mail, and the design plan is submitted through Canvas.
+- Do not include: compiled files, caches, virtual environments, IDE or operating system files, large downloaded data, old copies, or API keys and other secrets. Add a `.gitignore` file that excludes these.

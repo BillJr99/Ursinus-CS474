@@ -87,10 +87,10 @@ info:
       proficient: "Each answer is labeled with its question number, in order, in complete sentences and consistent formatting."
     - weight: 3
       description: "Naming"
-      preemerging: "The file name is untitled or generic and has no name or course."
-      beginning: "The file name is unclear (for example, hw1)."
-      progressing: "The file name identifies the assignment or you, but not both."
-      proficient: "The file name identifies the assignment and the author, such as MOAD_Lastname.pdf, and the document has a title."
+      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
+      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
+      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
+      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
 
 tags:
   - interfaces
@@ -113,3 +113,10 @@ In this assignment, you will watch the Mother of All Demos [video (also shown be
 ## Abridged and Annotated Version
 
 <iframe src="https://dougengelbart.org/content/view/374/" width="100%" height="800"></iframe>
+
+## What to Turn In
+
+Submit through Canvas, once.
+
+- One document or PDF that answers all five questions, with a title.
+- Do not include: video files, copies of the articles, or other extra material.

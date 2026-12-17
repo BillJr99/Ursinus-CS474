@@ -126,10 +126,10 @@ info:
       proficient: "A clear layout (source code, data, report and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
     - weight: 3
       description: "Naming"
-      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
-      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
-      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
-      proficient: "Names follow the instructions and the course style guide and say what each item is (files such as ask_user.py or design_report.pdf, functions such as find_common_time, and descriptive commit messages), consistently throughout."
+      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
+      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
+      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
+      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
 tags:
   - psychology
   
@@ -170,3 +170,13 @@ Design the psychology first; the code follows from it:
 - **Checkpoint 1 (end of the first few days): the design exists.**  Subject chosen, Hooked-loop table written, content bank drafted, and interface sketched.  You can explain to a classmate exactly which feature will implement which psychological mechanism.
 - **Checkpoint 2 (roughly halfway): the plain tutor works.**  A user can complete a full practice session - exercises presented, answers checked, feedback given - and their progress persists between runs.
 - **Checkpoint 3 (several days before the deadline): the engagement loop works.**  Triggers, variable rewards, and investment are all implemented and observable in a session.  You have timed at least two classmates using the system, documented and acted on their feedback, and drafted the design report including your ethical reflection on where motivation would shade into manipulation.
+
+## What to Turn In
+
+- Naming: name files clearly and use the same convention throughout.
+- Your program's source code (`.py` files), with comments that explain why, not just what.
+- Your content bank file (the exercises, answers and feedback messages).
+- `README.md`: your chosen subject, how to install and run the tutor, and how to add content to the content bank.
+- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your Hooked-loop table, the strategic use of each psychological mechanism, your timed tester sessions, revisions, and your ethical reflection on where motivation shades into manipulation.
+- Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
+- Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.

@@ -93,10 +93,10 @@ info:
       proficient: "A clear layout (one thread per reading, replies under the post they answer, and notebook pages in order each in an obvious place), the parts appear in a logical order, and formatting is consistent."
     - weight: 4
       description: "Naming"
-      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
-      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
-      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
-      proficient: "Names follow the instructions and the course style guide and say what each item is (the first poster's thread title matches the title of the reading), consistently throughout."
+      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
+      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
+      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
+      proficient: "Names the assignment specifies are used exactly (the first poster's thread title matches the title of the reading); all other names follow a reasonable convention of your choosing, applied consistently."
 
 tags:
   - reflections
@@ -106,3 +106,10 @@ tags:
 On the discussion threads, write a brief reflection on each reading assigned in the course.  If you are the first to post a reflection, give the thread a title that matches the title of the reading article.  You should also continue the discussion by responding in a thoughtful and respectful way to posts that others have made.  Raise points of agreement and feel free to present differing perspectives: remember that it is the diversity of stakeholder inputs that enables a comprehensive human experience.
 
 You may include any private reflections in your notebook.
+
+## What to Turn In
+
+There are no files to upload. You are checked on your work in two places:
+
+- Your posts on the course discussion board: one thread for each assigned reading, with a reflection, and replies to your classmates. If you are the first to post for a reading, give the thread a title that matches the title of the article.
+- Your class notebook pages, which you show at the check in class. Your private reflections stay in the notebook.

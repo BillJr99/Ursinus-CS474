@@ -54,7 +54,7 @@ info:
       - description: "Files, organization and naming"
         one: "Files are missing, or the folder holds build files or old copies."
         two: "Files are present but include extras (.aux, .log) or unclear names."
-        three: "Only the PDF and source are included, in a LaTeX academic layout, with descriptive names."
+        three: "Only the PDF and source are included, in a LaTeX academic layout, with a consistent naming convention of your choosing."
   rubric:
     - weight: 3
       description: "Abstract"
@@ -166,10 +166,10 @@ info:
       proficient: "A clear layout (report, source, bibliography and slides each in an obvious place), the parts appear in a logical order, and formatting is consistent."
     - weight: 3
       description: "Naming"
-      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
-      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
-      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
-      proficient: "Names follow the instructions and the course style guide and say what each item is (such as Report_Lastname.pdf, references.bib and BibTeX keys that name the author and year), consistently throughout."
+      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
+      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
+      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
+      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -222,3 +222,13 @@ Prepare a 10-minute presentation summarizing your paper, which you will submit a
 
 - [Fusion Learning on Multiple-Tag RFID Measurements for Respiratory Rate Monitoring](https://www.billmongan.com/publication/bibe2020)
 - [An Adaptively Parameterized Algorithm Estimating Respiratory Rate from a Passive Wearable RFID Smart Garment](https://www.billmongan.com/publication/compsac2021)
+
+## What to Turn In
+
+Submit through Canvas, once, as one upload (a zip file) or as a link to your repository. Name files clearly and use the same convention throughout.
+
+- Your report as a PDF, in the paper format described above.
+- The LaTeX source (`.tex` and any figures) and the BibTeX file with at least 5 academic references, so that the paper can be rebuilt.
+- Your 10-minute presentation (slides as a PDF or the slide file), submitted along with the report.
+- The first draft is submitted separately by its own due date; keep it out of the final submission.
+- Do not include: LaTeX build files (`.aux`, `.log`, `.out`), IDE or operating system files, old copies of the draft, or downloaded papers.

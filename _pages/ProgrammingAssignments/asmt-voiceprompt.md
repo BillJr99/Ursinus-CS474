@@ -36,8 +36,8 @@ info:
         three: "A README or note says how to run what exists so far; the draft is submitted once, in the right place, and opens."
       - description: "Files, organization and naming"
         one: "Files are missing or unlabeled, or the folder holds build output, caches or secrets."
-        two: "Files are present but some are extra, hard to find, or named such as test2 or final_final."
-        three: "Only the needed files are included, in a clear layout, with descriptive names."
+        two: "Files are present but some are extra, hard to find, or named so that no one can tell what they hold."
+        three: "Only the needed files are included, in a clear layout, with names the assignment specifies and otherwise a consistent convention of your choosing."
   rubric:
     - weight: 6
       description: "Voice-only interaction"
@@ -143,10 +143,10 @@ info:
       proficient: "A clear layout (source code, data, report and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
     - weight: 3
       description: "Naming"
-      preemerging: "Names such as test2, final_final or x do not say what they hold, and any names the assignment requires are ignored."
-      beginning: "Many names do not describe their purpose, or the naming convention changes from item to item."
-      progressing: "Most names are descriptive and follow the instructions; a few are unclear or inconsistent."
-      proficient: "Names follow the instructions and the course style guide and say what each item is (files such as ask_user.py or design_report.pdf, functions such as find_common_time, and descriptive commit messages), consistently throughout."
+      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
+      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
+      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
+      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -269,3 +269,13 @@ Pace yourself against these checkpoints; each is an observable state of your pro
 - **Checkpoint 1 (end of the first few days): the pipeline works.**  The unmodified class example runs on your machine: it hears you, prints what you said, and speaks it back.  You have chosen your problem and drafted your conversation flowchart.
 - **Checkpoint 2 (roughly halfway): the application works, the voice layer works - separately.**  Your core logic (finding a common meeting time, or navigating the room graph) runs correctly with the keyboard stub, and your `ask`/`confirm` helpers work reliably in isolation, including re-prompting after a deliberate mumble.
 - **Checkpoint 3 (several days before the deadline): end-to-end by voice.**  The full task can be completed without keyboard, mouse, or screen.  You have run at least one classmate through it, recorded what confused them, made at least one revision, and drafted the design report.  The remaining days are for polish, not construction.
+
+## What to Turn In
+
+- Naming: name files clearly and use the same convention throughout.
+- Your program's source code (`.py` files), with comments that explain why, not just what.
+- Any data file your program needs, such as the weekly availabilities text file for the scheduling problem.
+- `README.md`: the problem you chose, how to install the dependencies, the exact command to run the program, and your answers to the questions on this page (how you signal that you are ready for a response, and how you handle recognition errors).
+- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design and conversation flowchart, rationale, stakeholder evaluation, and revisions.
+- Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
+- Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
