@@ -32,7 +32,7 @@ info:
       preemerging: "No headshot is attached."
       beginning: "A file is attached that is not a headshot or does not open."
       progressing: "A headshot is attached, but it is hard to use (too small or dark)."
-      proficient: "A clear headshot is attached to the Canvas submission."
+      proficient: "A headshot that shows your face is attached to the Canvas submission."
     - weight: 7
       description: "Introduction posted to the forum"
       preemerging: "No introduction is posted."
@@ -72,9 +72,9 @@ info:
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the one Canvas submission this page names, with the headshot attached and the forum posts made where asked; every link opens without a login request; the author (or every team member) is named."
+      proficient: "Submitted once, in the one Canvas submission this page names, with the headshot attached and the forum posts made where asked. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 4
       description: "Documentation: answers labeled"
       preemerging: "Answers are not labeled, so you cannot tell which question they address."
@@ -90,7 +90,7 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes unrelated attachments, large downloaded data, API keys or other credentials, or several old copies."
-      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      beginning: "Three or more unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
@@ -101,10 +101,10 @@ info:
       proficient: "Survey answers come first, syllabus answers second, each in order and consistently formatted."
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
 
 tags:
   - introduction

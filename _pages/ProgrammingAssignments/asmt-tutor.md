@@ -51,7 +51,7 @@ info:
       preemerging: "A trivial interface with no signifiers."
       beginning: "Some guidance, but the user does not know what to do at times."
       progressing: "A first-time user reaches a first success with a few ambiguities."
-      proficient: "A first-time user starts a session and reaches a first success without verbal coaching, and the interface makes clear what to do next."
+      proficient: "A first-time user starts a session and reaches a first success without verbal coaching, and the interface tells the user what to do next."
     - weight: 6
       description: "Timed testing with classmates"
       preemerging: "No user testing is reported."
@@ -69,7 +69,7 @@ info:
       preemerging: "No stakeholder testing is reported."
       beginning: "One tester is mentioned, but what they did and said is not recorded."
       progressing: "At least one outside tester's session is documented, including what they did, where they struggled and what they said."
-      proficient: "Sessions with several stakeholders are documented, with what each did, where they struggled, what they said afterward, and what you concluded."
+      proficient: "Sessions with two or more stakeholders are documented, including what each did, where they struggled, what they said afterward, and what you concluded."
     - weight: 4
       description: "Design report: revisions from feedback"
       preemerging: "No revisions are described."
@@ -84,9 +84,9 @@ info:
       proficient: "The reflection says where motivation shades into manipulation in your tutor, with specific features and the safeguards you chose."
     - weight: 4
       description: "Code quality and style guide"
-      preemerging: "Code structure is absent or departs significantly from the style guide, with no functions or one long block."
-      beginning: "Code is split into some functions, but with minor departures from the style guide or repeated code that hurts readability."
-      progressing: "Code is organized into well-named functions and mostly follows the style guide, with a few lapses."
+      preemerging: "Code structure is absent or departs widely from the style guide, with no functions or one long block."
+      beginning: "Code is split into a few functions, but it departs from the style guide in places or repeats code."
+      progressing: "Code is split into functions whose names say what they do, and it mostly follows the style guide, with a few lapses."
       proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
     - weight: 4
       description: "Submitted on time"
@@ -97,14 +97,14 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together; every link opens without a login request; the author (or every team member) is named."
+      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
       description: "Documentation"
       preemerging: "No README and few or no comments in the code."
       beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
-      progressing: "The documentation covers your chosen subject, how to install and run the tutor, how to add content to the content bank, and answers to every question the assignment asks with one gap, and comments or explanations are present at most non-obvious points."
+      progressing: "The documentation covers your chosen subject, how to install and run the tutor, how to add content to the content bank, and answers to every question the assignment asks with one gap, and comments or explanations explain most non-obvious points."
       proficient: "The documentation covers your chosen subject, how to install and run the tutor, how to add content to the content bank, and answers to every question the assignment asks; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
     - weight: 3
       description: "All required files included"
@@ -115,21 +115,21 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes build output, caches or virtual environments, large downloaded data, API keys or other credentials, or several old copies."
-      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      beginning: "Three or more unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
       description: "Organization"
-      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
-      beginning: "Some structure, but source code, data, report and README are mixed together, or the layout and formatting change from file to file."
-      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
-      proficient: "A clear layout (source code, data, report and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+      preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
+      beginning: "Folders exist, but source code, data, report and README are mixed together, or formatting differs from file to file."
+      progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
+      proficient: "source code, data, report and README each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
 tags:
   - psychology
   

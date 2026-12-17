@@ -48,13 +48,13 @@ info:
       preemerging: "Responses are dismissive or off topic."
       beginning: "Responses agree in a word and add nothing."
       progressing: "Responses are respectful and raise agreement or a different view in some posts."
-      proficient: "Responses are thoughtful and respectful, and raise agreement and differing perspectives."
+      proficient: "Responses are respectful, and each one raises agreement or a different view with a reason."
     - weight: 8
       description: "Notebook reflections"
       preemerging: "Nothing in the notebook."
       beginning: "A few notes, without reflection."
       progressing: "Some papers have notebook reflections."
-      proficient: "Notebook reflections are present for the readings and add to the discussion posts."
+      proficient: "Notebook pages for the readings add ideas that are not in your discussion posts."
     - weight: 6
       description: "Submitted on time"
       preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
@@ -64,9 +64,9 @@ info:
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the discussion board and the shared notebook the course uses, in the correct thread for each reading, and shown at the check; every link opens without a login request; the author (or every team member) is named."
+      proficient: "Submitted once, in the discussion board and the shared notebook the course uses, in the correct thread for each reading, and shown at the check. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 4
       description: "Documentation: reading named"
       preemerging: "Posts do not say which reading they discuss."
@@ -82,21 +82,21 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes duplicate or off-topic posts, large downloaded data, API keys or other credentials, or several old copies."
-      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      beginning: "Three or more unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
       description: "Organization"
-      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
-      beginning: "Some structure, but one thread per reading, replies under the post they answer, and notebook pages in order are mixed together, or the layout and formatting change from file to file."
-      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
-      proficient: "A clear layout (one thread per reading, replies under the post they answer, and notebook pages in order each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+      preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
+      beginning: "Folders exist, but one thread per reading, replies under the post they answer, and notebook pages in order are mixed together, or formatting differs from file to file."
+      progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
+      proficient: "one thread per reading, replies under the post they answer, and notebook pages in order each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 4
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly (the first poster's thread title matches the title of the reading); all other names follow a reasonable convention of your choosing, applied consistently."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly (the first poster's thread title matches the title of the reading); every other name follows one convention of your choosing, applied the same way throughout."
 
 tags:
   - reflections
