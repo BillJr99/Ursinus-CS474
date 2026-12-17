@@ -85,10 +85,10 @@ HTML describes *what things are*, not what they look like.  A minimal, well-stru
 
 Key habits to build now:
 
-- **Use semantic elements** (`header`, `nav`, `main`, `section`, `article`, `footer`, `button`, `label`) rather than a page full of `div`s.  Assistive technologies, search engines, and keyboards all rely on these names — semantics are affordances for non-visual users.
+- **Use semantic elements** (`header`, `nav`, `main`, `section`, `article`, `footer`, `button`, `label`) rather than a page full of `div`s.  Assistive technologies, search engines, and keyboards all rely on these names  - semantics are affordances for non-visual users.
 - **One `h1` per page**, with heading levels that nest without skipping (`h1` then `h2` then `h3`).  Screen reader users navigate by headings the way sighted users skim.
 - **Every image gets `alt` text** describing its function (or `alt=""` if purely decorative).
-- **The `viewport` meta tag** is what allows your page to adapt on mobile at all — without it, phones render a zoomed-out desktop page.
+- **The `viewport` meta tag** is what allows your page to adapt on mobile at all  - without it, phones render a zoomed-out desktop page.
 
 ## Part 2: CSS and the Box Model
 
@@ -107,7 +107,7 @@ Every element is a rectangular box: **content**, wrapped in **padding**, wrapped
 Two tips that prevent hours of confusion:
 
 - `box-sizing: border-box` (used by Bootstrap and virtually all modern sites) makes `width: 300px` mean the *visible* width, padding and border included.
-- Vertical margins between elements *collapse* (they overlap rather than add).  When spacing looks wrong, open the browser dev tools and hover the element — the box model diagram shows exactly where the space comes from.
+- Vertical margins between elements *collapse* (they overlap rather than add).  When spacing looks wrong, open the browser dev tools and hover the element  - the box model diagram shows exactly where the space comes from.
 
 Use relative units (`rem` for sizes, `%` for widths) rather than fixed pixels wherever you can: they respect the user's browser font-size preference, which is itself an accessibility feature.
 
@@ -115,7 +115,7 @@ Use relative units (`rem` for sizes, `%` for widths) rather than fixed pixels wh
 
 Modern CSS gives you two layout tools; you will use both:
 
-- **Flexbox** lays out items in *one dimension* (a row or a column) and excels at distributing and aligning them — navigation bars, toolbars, centering things.
+- **Flexbox** lays out items in *one dimension* (a row or a column) and excels at distributing and aligning them  - navigation bars, toolbars, centering things.
 
 ```css
 .toolbar {
@@ -126,7 +126,7 @@ Modern CSS gives you two layout tools; you will use both:
 }
 ```
 
-- **CSS Grid** lays out items in *two dimensions* — page shells and card galleries.
+- **CSS Grid** lays out items in *two dimensions*  - page shells and card galleries.
 
 ```css
 .gallery {
@@ -144,7 +144,7 @@ That one `gallery` rule is fully responsive with no media queries: the browser f
 }
 ```
 
-**Design this mobile-first:** write your base styles for small screens, then add `min-width` media queries to take advantage of larger ones.  Constraints first, enhancements second — the same discipline we saw with constrained applications.
+**Design this mobile-first:** write your base styles for small screens, then add `min-width` media queries to take advantage of larger ones.  Constraints first, enhancements second  - the same discipline we saw with constrained applications.
 
 ## Part 4: Bootstrap
 
@@ -168,18 +168,18 @@ Bootstrap's grid is a 12-column flexbox layout.  You choose how many of the 12 c
 </div>
 ```
 
-Read `col-12 col-md-8` as: "full width on phones; 8 of 12 columns from the `md` breakpoint up."  The sidebar stacks below the content on phones and sits beside it on tablets and desktops — responsive behavior with zero CSS written.
+Read `col-12 col-md-8` as: "full width on phones; 8 of 12 columns from the `md` breakpoint up."  The sidebar stacks below the content on phones and sits beside it on tablets and desktops  - responsive behavior with zero CSS written.
 
 ### Common Components
 
 A few components you will use constantly (each linked to its documentation, which includes copy-pasteable examples):
 
-- **[Navbar](https://getbootstrap.com/docs/5.3/components/navbar/)** — a responsive navigation header that collapses into a "hamburger" toggle on small screens.
-- **[Cards](https://getbootstrap.com/docs/5.3/components/card/)** — the workhorse container for a pet, a product, a post: image, title, text, action button.
-- **[Forms](https://getbootstrap.com/docs/5.3/forms/overview/)** — styled inputs with built-in validation states; note that every example pairs an `<input>` with a `<label for=...>`, which is an accessibility requirement, not decoration.
-- **[Buttons](https://getbootstrap.com/docs/5.3/components/buttons/)** — `btn btn-primary` for the main action, `btn-outline-secondary` for lesser ones; the visual weight *is* the hierarchy signal.
-- **[Modals](https://getbootstrap.com/docs/5.3/components/modal/)** — dialog overlays that trap keyboard focus correctly (hard to get right by hand); use them sparingly, since they interrupt the user's flow.
-- **[Alerts](https://getbootstrap.com/docs/5.3/components/alerts/)** — feedback messages; remember Norman's principle that every action deserves timely feedback.
+- **[Navbar](https://getbootstrap.com/docs/5.3/components/navbar/)**  - a responsive navigation header that collapses into a "hamburger" toggle on small screens.
+- **[Cards](https://getbootstrap.com/docs/5.3/components/card/)**  - the workhorse container for a pet, a product, a post: image, title, text, action button.
+- **[Forms](https://getbootstrap.com/docs/5.3/forms/overview/)**  - styled inputs with built-in validation states; note that every example pairs an `<input>` with a `<label for=...>`, which is an accessibility requirement, not decoration.
+- **[Buttons](https://getbootstrap.com/docs/5.3/components/buttons/)**  - `btn btn-primary` for the main action, `btn-outline-secondary` for lesser ones; the visual weight *is* the hierarchy signal.
+- **[Modals](https://getbootstrap.com/docs/5.3/components/modal/)**  - dialog overlays that trap keyboard focus correctly (hard to get right by hand); use them sparingly, since they interrupt the user's flow.
+- **[Alerts](https://getbootstrap.com/docs/5.3/components/alerts/)**  - feedback messages; remember Norman's principle that every action deserves timely feedback.
 
 ### Utility Classes
 
@@ -205,7 +205,7 @@ A framework gives you components; it cannot give you a *design*.  This is where 
 | Visual hierarchy | One `h1`; heading sizes descend with importance; primary action is the largest, highest-contrast button on the page |
 | Contrast | Text meets WCAG AA (4.5:1 normal text, 3:1 large text); check with the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) |
 | Affordance and signifiers | Links look like links, buttons look like buttons; interactive elements have hover, focus, and active states; never remove focus outlines without replacing them |
-| Consistency (Jakob's Law) | Navigation at the top, logo links home, destructive actions ask for confirmation — match the conventions users bring from every other site |
+| Consistency (Jakob's Law) | Navigation at the top, logo links home, destructive actions ask for confirmation  - match the conventions users bring from every other site |
 | Feedback | Form submission shows success or specific, polite error messages next to the offending field (see the Designing Better Error Messages reading from earlier in the course) |
 | Constraint | Disable or hide actions that are not currently valid; use `input type="date"` and similar constrained controls instead of free text where possible |
 
@@ -215,15 +215,15 @@ Semantic HTML from Part 1 does most of the work; the rest is deliberate:
 
 1. **Keyboard access:** every interactive element reachable and operable with `Tab`/`Enter`/`Space`, in a sensible order.  Test by unplugging your mouse.
 2. **Labels:** every form control has a `<label>`; icon-only buttons get `aria-label="..."`.
-3. **ARIA, sparingly:** the [first rule of ARIA](https://www.w3.org/TR/using-aria/#rule1) is to prefer a native HTML element over adding ARIA roles to a `div`.  Use ARIA to fill genuine gaps (`aria-expanded` on a custom disclosure, `role="alert"` for dynamic status messages) — Bootstrap's components already include most of what they need.
+3. **ARIA, sparingly:** the [first rule of ARIA](https://www.w3.org/TR/using-aria/#rule1) is to prefer a native HTML element over adding ARIA roles to a `div`.  Use ARIA to fill genuine gaps (`aria-expanded` on a custom disclosure, `role="alert"` for dynamic status messages)  - Bootstrap's components already include most of what they need.
 4. **Don't rely on color alone,** and honor user preferences (`prefers-reduced-motion`) for animation.
 5. **Audit it:** run the [WAVE tool](https://wave.webaim.org/) from our accessibility activity on every page you build.  Zero errors is the floor, not the ceiling.
 
 ## Try It: Build an Accessible Landing Page
 
-Build a one-page site for a fictional service (a campus pet adoption center, a study-group finder, a food pantry — or a mock landing page for your final project).  Work in a plain `index.html` file, or start from the [Bootstrap examples](https://getbootstrap.com/docs/5.3/examples/) gallery.
+Build a one-page site for a fictional service (a campus pet adoption center, a study-group finder, a food pantry  - or a mock landing page for your final project).  Work in a plain `index.html` file, or start from the [Bootstrap examples](https://getbootstrap.com/docs/5.3/examples/) gallery.
 
-Scaffolded steps — get each working before moving on:
+Scaffolded steps  - get each working before moving on:
 
 1. **Skeleton (HTML only).**  Semantic structure: `header` with `nav`, `main` with an `h1` hero section, a features/cards `section`, a signup `form` in its own `section`, and a `footer`.  Validate your headings nest properly.
 2. **Bootstrap layout.**  Add the Bootstrap CDN links.  Make the hero a `container` with a `row`; make three feature cards that are stacked on phones and three-across on desktop (`col-12 col-md-4`).
@@ -244,4 +244,4 @@ Scaffolded steps — get each working before moving on:
 - [ ] Page is readable and usable at 200% zoom and at phone width
 - [ ] WAVE reports zero errors
 
-When you finish, trade laptops with a neighbor and complete each other's checklists — a two-person heuristic evaluation, just like the stakeholder testing you will document in your final project design report.
+When you finish, trade laptops with a neighbor and complete each other's checklists  - a two-person heuristic evaluation, just like the stakeholder testing you will document in your final project design report.

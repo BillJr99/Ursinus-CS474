@@ -25,12 +25,12 @@ An important consideration is that we are often called to develop software for a
 
 Here are the cases \[[^1]\] (you may also, with instructor approval, choose one or more of the articles we considered during the class):
 
-* [Sensitive Health Data and Privacy](../../files/asmt-ethics/Sensitive Health Data and Privacy.pdf)
-* [Bringing a Product to Market](../../files/asmt-ethics/Taking a Product to Market.pdf)
-* [Using Sensitive Data Purposefully](../../files/asmt-ethics/UsingSensitiveDataPurposefully.pdf)
-* [An Algorithm Discriminates](../../files/asmt-ethics/An algorithm discriminates.pdf)
-* [Data Validity as an Ethical Issue](../../files/asmt-ethics/Data Validity as an Ethical Issue.pdf)
-* [Choosing Between Detection Speed and Accuracy](../../files/asmt-ethics/ChoosingBetweenDetectionSpeedandAccuracy.pdf)
+- [Sensitive Health Data and Privacy](../../files/asmt-ethics/Sensitive Health Data and Privacy.pdf)
+- [Bringing a Product to Market](../../files/asmt-ethics/Taking a Product to Market.pdf)
+- [Using Sensitive Data Purposefully](../../files/asmt-ethics/UsingSensitiveDataPurposefully.pdf)
+- [An Algorithm Discriminates](../../files/asmt-ethics/An algorithm discriminates.pdf)
+- [Data Validity as an Ethical Issue](../../files/asmt-ethics/Data Validity as an Ethical Issue.pdf)
+- [Choosing Between Detection Speed and Accuracy](../../files/asmt-ethics/ChoosingBetweenDetectionSpeedandAccuracy.pdf)
 
 This assignment does not have a programming component; instead, you should develop a brief (5-10 minute) discussion summarizing your case study and your thoughts on the professional responsibilities held by the characters involved.  Answer the questions from the case study, but don't reveal them in your presentation; instead, you will help moderate the class discussion on all of these cases.
 

@@ -88,13 +88,13 @@ tags:
 
 In this assignment, you will incorporate [the Eye Tracking]({{ site.baseurl }}/Activities/EyeTracking) program we explored in class into a user application.  Specifically, you will write a program to solve one of two problems:
 
-* Message Dictation with Eye Tracking: display words on the screen and allow a user to select one by looking at it for some period of time.  Based on the word selected, use a dictionary structure to select a number of appropriate words that could follow that word.  When the user looks at a punctuation mark (for example, a period), the sentence is ended and read aloud via text to speech.
-* A game in which words that represent colors are displayed on-screen.  Each word is displayed in a color other than the text of the word (for example, the word RED would appear in blue), except for one word which will match.  Give the user points inversely proportional to the time it took to fixate on the word that correctly matches its color.
+- Message Dictation with Eye Tracking: display words on the screen and allow a user to select one by looking at it for some period of time.  Based on the word selected, use a dictionary structure to select a number of appropriate words that could follow that word.  When the user looks at a punctuation mark (for example, a period), the sentence is ended and read aloud via text to speech.
+- A game in which words that represent colors are displayed on-screen.  Each word is displayed in a color other than the text of the word (for example, the word RED would appear in blue), except for one word which will match.  Give the user points inversely proportional to the time it took to fixate on the word that correctly matches its color.
 
 Your solution should utilize only eye tracking.  In other words, the keyboard and mouse should not be utilized; however, you can display information on the screen.  Careful consideration should be given to the workflow of the use case: I suggest creating a flowchart prior to implementing your solution that describes what, how, and when you will obtain feedback from the user at each step in your program.  The goal is to create a seamless experience for the user without requiring a keyboard or mouse.  Specifically, there are a few considerations that you should keep in mind and document:
 
-* How will you indicate to the user that you are ready for some kind of response?  What clear, consise prompts would you give to the user at particular points in the program?
-* How will you indicate correctness or incorrectness to the user?  How will you verify their actions?
+- How will you indicate to the user that you are ready for some kind of response?  What clear, consise prompts would you give to the user at particular points in the program?
+- How will you indicate correctness or incorrectness to the user?  How will you verify their actions?
 
 I strongly recommend running your program with your classmates to obtain feedback.  Pay particular attention to the way in which they use the program, and look for "mistakes" that they make along the way.  Don't tell them anything, but consider instead that these "mistakes" may be ambiguities in your program that you can address.  Obtain feedback from them at the end, and document and consider it in any revisions you might make.
 
@@ -261,9 +261,9 @@ ret, img = cap.read()
 
 The second parameter to `flip` indicates how to flip:
 
-* 0: Flips around the x-axis (vertical flip).
-* positive: Flips around the y-axis (horizontal flip).
-* negative: Flips around both axes.
+- 0: Flips around the x-axis (vertical flip).
+- positive: Flips around the y-axis (horizontal flip).
+- negative: Flips around both axes.
 
 ## Printing Words to the Screen
 

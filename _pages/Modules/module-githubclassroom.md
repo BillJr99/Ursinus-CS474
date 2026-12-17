@@ -8,4 +8,6 @@ info:
   prev: "../Github/Module2"
   video: "https://www.youtube.com/embed/nQyvc5EW6WE"
   
+tags:
+  - module-githubclassroom
 ---

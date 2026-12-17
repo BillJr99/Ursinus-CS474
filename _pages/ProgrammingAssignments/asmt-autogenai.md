@@ -483,9 +483,9 @@ Using the AutoGen AI Studio or the AutoGen library, create a custom agent with s
 
 You may select from this non-exhaustive list of possibilities:
 
-* A tutor for Introduction to Java students
-* A video game that does not feature text-based signifier instructions
-* Learning another language
+- A tutor for Introduction to Java students
+- A video game that does not feature text-based signifier instructions
+- Learning another language
 
 Utilize the psychological triggers in the Nir Eyal book Hooked to develop your system, and document your strategic approach.  Test your program with classmates and time how long they are incentivized to remain in the system.
 

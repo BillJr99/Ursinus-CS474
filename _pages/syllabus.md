@@ -215,7 +215,7 @@ schedule:
         rubricsection: first_draft
     readings:
       - rtitle: "Haubursin, C. - It's not you.  Phones are designed to be addicting."
-        rlink: "https://www.vox.com/2018/2/27/17053758/phone-addictive-design-google-apple"
+        rlink: "https://www.vox.com/2018/02/27/17053758/phone-addictive-design-google-apple"
       - rtitle: "Norman Ch. 1"
         rlink: false
       - rtitle: "EU mulls five-year ban on facial recognition tech in public areas"
@@ -243,7 +243,7 @@ schedule:
       - rtitle: "Dark Patterns - the Worst Counterexamples of User Experience Design"
         rlink: "https://medium.com/@maud.im.marechal/darkpatterns-c938502cee49"
       - rtitle: "A cartoon Mark Zuckerberg toured hurricane-struck Puerto Rico in virtual reality"
-        rlink: "https://www.theverge.com/2017/10/9/16450346/zuckerberg-facebook-spaces-puerto-rico-virtual-reality-hurricane"
+        rlink: "https://www.theverge.com/2017/10/09/16450346/zuckerberg-facebook-spaces-puerto-rico-virtual-reality-hurricane"
       - rtitle: "Shepard Tones - The Sound Illusion that Makes Dunkirk so Intense"
         rlink: "https://www.youtube.com/watch?v=LVWTQcZbLgY"
       - rtitle: "Adobe - 6 Ways to Reduce Cognitive Load"
@@ -572,7 +572,7 @@ university:
   academicyear: "2023-24"
   fall:
   - kname: "Add Deadline"
-    kdate: "2023/09/8"
+    kdate: "2023/09/08"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
     kdate: "2023/10/13"
@@ -581,7 +581,7 @@ university:
     kdate: "2023/10/25"
     kdisplay: true  
   - kname: "Reading Day"
-    kdate: "2023/12/9"
+    kdate: "2023/12/09"
     kdisplay: true     
   - kname: "Finals Week Begins"
     kdate: "2023/12/11"
@@ -594,13 +594,13 @@ university:
     kdate: "2024/01/30"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
-    kdate: "2024/03/1"
+    kdate: "2024/03/01"
     kdisplay: false    
   - kname: "Drop with a W Deadline"
     kdate: "2024/03/20"
     kdisplay: true    
   - kname: "Reading Day"
-    kdate: "2024/05/2"
+    kdate: "2024/05/02"
     kdisplay: false    
   - kname: "Finals Week Begins"
     kdate: "2024/05/03"
@@ -626,12 +626,14 @@ university:
   - date: "2023/11/26"
   springholidays:
   - date: "2024/01/15"  
-  - date: "2024/03/4"  
-  - date: "2024/03/5"  
-  - date: "2024/03/6"  
-  - date: "2024/03/7"  
-  - date: "2024/03/8"   
+  - date: "2024/03/04"  
+  - date: "2024/03/05"  
+  - date: "2024/03/06"  
+  - date: "2024/03/07"  
+  - date: "2024/03/08"   
   
+tags:
+  - syllabus
 ---
 
 Welcome to CS474!  Some material has been adapted from Dr. Alvin Grissom's 2020 HCI course.

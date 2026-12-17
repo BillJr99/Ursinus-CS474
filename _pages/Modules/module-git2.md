@@ -9,4 +9,6 @@ info:
   prev: "./Module"
   video: "https://www.youtube.com/embed/GhYpDk1Trgc"
   
+tags:
+  - module-git2
 ---

@@ -61,5 +61,5 @@ Click the badge to run the notebook in your browser with Google Colab (no instal
 
 ## Explore Further
 
-- [Nielsen Norman Group - Why You Only Need to Test with 5 Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/) — the classic (and often misapplied) argument that small qualitative studies find most usability problems; contrast this with the sample sizes the notebook shows you need for *statistical* claims.
-- [Nielsen Norman Group - Quantitative vs. Qualitative UX Research](https://www.nngroup.com/articles/quant-vs-qual/) — a short guide to choosing between counting and observing, and why mature UX practice does both.
+- [Nielsen Norman Group - Why You Only Need to Test with 5 Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)  - the classic (and often misapplied) argument that small qualitative studies find most usability problems; contrast this with the sample sizes the notebook shows you need for *statistical* claims.
+- [Nielsen Norman Group - Quantitative vs. Qualitative UX Research](https://www.nngroup.com/articles/quant-vs-qual/)  - a short guide to choosing between counting and observing, and why mature UX practice does both.

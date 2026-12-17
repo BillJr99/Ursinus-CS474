@@ -9,7 +9,7 @@ info:
     - To define human factors in computing
     - To describe the evolution from system-based engagement with technology to a more seamless task-based approach
   additional_reading:
-    - link: "https://www.theverge.com/2017/10/9/16450346/zuckerberg-facebook-spaces-puerto-rico-virtual-reality-hurricane"
+    - link: "https://www.theverge.com/2017/10/09/16450346/zuckerberg-facebook-spaces-puerto-rico-virtual-reality-hurricane"
       title: "A cartoon Mark Zuckerberg toured hurricane-struck Puerto Rico in virtual reality"    
     - link: "https://www.technologyreview.com/2017/08/09/68005/mind-controlled-vr-game-really-works/"
       title: "Mind-Controlled VR Game Really Works" 
@@ -28,7 +28,7 @@ info:
         - "In what ways does this differ from the way you engage with multiple tasks today?  In what ways did this interface inform the modern Windows interface?"
         - "How have we evolved from a system-based approach to user interfaces to a task-based approach?"
     - model: |
-        <img src ="https://xd.adobe.com/ideas/wp-content/uploads/2020/07/6-ways-to-reduce-cognitive-load-for-a-better-ui-3.png.webp" alt="An overloaded website example from Arngren via Adobe">
+        <img src ="https://xd.adobe.com/ideas/wp-content/uploads/2020/07/06-ways-to-reduce-cognitive-load-for-a-better-ui-3.png.webp" alt="An overloaded website example from Arngren via Adobe">
         <br>
         <img src="https://compote.slate.com/images/204dd9d9-d585-4aa1-92f0-b6588a688d3f.jpeg?width=840&rect=1560x1040&offset=0x0" alt="A large smart phone being supported by the pinky finger by Jonathan L. Fischer on Slate">
       title: Human Factors
@@ -49,7 +49,7 @@ tags:
 
 These curated resources dig into the cognitive and perceptual foundations of human factors:
 
-- [Miller, G. A. (1956) - The Magical Number Seven, Plus or Minus Two](https://psychclassics.yorku.ca/Miller/) — the full text of one of the most cited papers in psychology, on the limits of human working memory.  You don't need the math; read the introduction and conclusion and consider what "channel capacity" means for interface complexity.
-- [Laws of UX - Hick's Law](https://lawsofux.com/hicks-law/) — a one-page visual summary showing that decision time grows with the number and complexity of choices; the design consequence is ruthless prioritization of options.
-- [Nielsen Norman Group - Minimize Cognitive Load to Maximize Usability](https://www.nngroup.com/articles/minimize-cognitive-load/) — a practical checklist of what spends your users' limited mental budget (visual clutter, recall demands, unclear actions) and how to spend it wisely.
-- [NASA Task Load Index (NASA-TLX)](https://humansystems.arc.nasa.gov/groups/TLX/) — the standard instrument human factors engineers use to *measure* subjective workload across mental, physical, and temporal demands.  Skim the six scales; you can use this instrument in your own final project evaluation.
+- [Miller, G. A. (1956) - The Magical Number Seven, Plus or Minus Two](https://psychclassics.yorku.ca/Miller/)  - the full text of one of the most cited papers in psychology, on the limits of human working memory.  You don't need the math; read the introduction and conclusion and consider what "channel capacity" means for interface complexity.
+- [Laws of UX - Hick's Law](https://lawsofux.com/hicks-law/)  - a one-page visual summary showing that decision time grows with the number and complexity of choices; the design consequence is ruthless prioritization of options.
+- [Nielsen Norman Group - Minimize Cognitive Load to Maximize Usability](https://www.nngroup.com/articles/minimize-cognitive-load/)  - a practical checklist of what spends your users' limited mental budget (visual clutter, recall demands, unclear actions) and how to spend it wisely.
+- [NASA Task Load Index (NASA-TLX)](https://humansystems.arc.nasa.gov/groups/TLX/)  - the standard instrument human factors engineers use to *measure* subjective workload across mental, physical, and temporal demands.  Skim the six scales; you can use this instrument in your own final project evaluation.
