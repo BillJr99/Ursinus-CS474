@@ -19,28 +19,7 @@ Human factors is the study of what people can see, remember, decide and do, and 
 - Describe the move from a system-based to a task-based way of using technology
 - Plan how to evaluate the speed-accuracy tradeoff and other human factors
 
-<details><summary>Speaker notes</summary>
-
-So far we have looked at signifiers and at manipulation. Now we ask what the person on the other side can actually handle. Every design decision spends some of a limited budget of attention.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Windows 1.0 | Use an old interface and compare it with today's |
-| Phone size | Argue for the best size and a speed-accuracy plot |
-| Other factors | List what else a designer must account for |
-| Hick's Law | Test it on a partner |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Evolution of User Interfaces
 
@@ -56,7 +35,7 @@ Open Windows 1.0 in your browser ([full-page link](https://www.pcjs.org/software
 
 <details><summary>Speaker notes</summary>
 
-Give teams a few minutes to struggle with the old interface. The struggle is the lesson. Ask what you had to know about the system that you never think about now.
+Give teams a few minutes with the old interface. Ask what you had to know about the system that you never think about now.
 
 </details>
 
@@ -70,12 +49,6 @@ Give teams a few minutes to struggle with the old interface. The struggle is the
 
 **Do:** Draw a graph with accuracy on one axis and your reaction speed on the other. Plot how you think the points would fall for a task such as clicking a button the moment it appears on screen.
 
-<details><summary>Speaker notes</summary>
-
-The first picture is a page that asks the user to take in far too much at once. The second is a phone held up by a pinky. Both show what happens when a design ignores the person holding it.
-
-</details>
-
 ## More Human Factors
 
 **Discuss:** What other human factors might you account for when designing a software system?
@@ -83,14 +56,6 @@ The first picture is a page that asks the user to take in far too much at once. 
 **Discuss:** How and when should you evaluate the speed-accuracy tradeoff and other physiological and psychological human factors?
 
 **Discuss:** How might human factors considerations change under different modalities; for example, looking at a button to click on it versus tapping it with a finger?
-
-**Do:** Write down one factor and one way to measure it.
-
-<details><summary>Speaker notes</summary>
-
-Collect factors on the board: memory, vision, hearing, reach, attention, fatigue. Then ask when in a project you would find out about each one.
-
-</details>
 
 ## Try It: Hick's Law
 
@@ -102,7 +67,7 @@ Give your partner a number of choices (for example, where to go for lunch) for t
 
 <details><summary>Speaker notes</summary>
 
-Keep the timing honest: start the clock when you finish speaking the choices. Real data is noisy, so a few points that do not fit the line are fine.
+Start the clock when you finish speaking the choices. Real data is noisy.
 
 </details>
 
@@ -120,9 +85,3 @@ Readings behind today's discussion:
 - [Glossary of HCI - Human Factors](https://www.interaction-design.org/literature/book/the-glossary-of-human-computer-interaction/human-factors)
 - [Adobe - 6 Ways to Reduce Cognitive Load](https://xd.adobe.com/ideas/process/information-architecture/6-ways-to-reduce-cognitive-load-for-a-better-ui/)
 - [Hick's Law](https://en.wikipedia.org/wiki/Hick%27s_law)
-
-<details><summary>Speaker notes</summary>
-
-The NASA index is worth a skim now, because you may want it when you test your own project.
-
-</details>
