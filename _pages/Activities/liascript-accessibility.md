@@ -58,7 +58,7 @@ A color scheme can look good and still fail a reader. The contrast checker gives
 
 ## Design for Persons with Disabilities
 
-[A post on clearing a path for people with special needs, which clears the path for everyone (universal design)](https://twitter.com/gerardkcohen/status/715984593384448000)
+> "Clearing a path for people with special needs clears the path for everyone!" From @RightsOnWheels, #universaldesign (posted by Gerard K. Cohen, April 1, 2016). [See the post](https://twitter.com/gerardkcohen/status/715984593384448000)
 
 **Discuss:** What types of impairments would benefit from intentional design for accessibility?
 
