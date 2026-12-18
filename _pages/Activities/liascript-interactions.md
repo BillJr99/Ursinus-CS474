@@ -19,28 +19,7 @@ An affordance is what an object lets you do. A signifier is the clue that tells 
 - Find signifiers in everyday life
 - Point out where a technology fails at one or the other
 
-<details><summary>Speaker notes</summary>
-
-This is the vocabulary for the rest of the course. We start with some history of why computers look the way they do, then move to doors and phones.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| As We May Think | Place a 1945 article in its technology |
-| The Mother of All Demos | Decide what the 1968 demo was really about |
-| Human behavior | Look at your own phone habits |
-| Affordances and signifiers | Find them in doors, crosswalks and games |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports disagreements.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## As We May Think
 
@@ -52,11 +31,9 @@ Vannevar Bush published *As We May Think* in 1945.
 
 **Discuss:** What are some fields whose body of knowledge is so great that one person cannot possibly hold all of it? What are some ways in which we organize our expanding collective knowledge?
 
-**Do:** List one field and one tool people use to organize what they know about it.
-
 <details><summary>Speaker notes</summary>
 
-Place Bush in time before we say anything about his idea. The picture is his memex. Ask what problem it was meant to solve.
+Place Bush in time first. The picture is his memex.
 
 </details>
 
@@ -74,11 +51,9 @@ The Mother of All Demos represented a shift from mainframe computing to personal
 
 **Discuss:** Was the Mother of All Demos really about technologies? What was the central thesis of the presentation?
 
-**Do:** Skim the timeline and circle one technology you use every day.
-
 <details><summary>Speaker notes</summary>
 
-The first picture is the ENIAC, the second is the first mouse. Your written assignment is about this demo, so ask what Engelbart wanted his audience to take away besides the gadgets.
+Your written assignment is about this demo. Ask what Engelbart wanted the audience to take away besides the gadgets.
 
 </details>
 
@@ -88,11 +63,9 @@ The first picture is the ENIAC, the second is the first mouse. Your written assi
 
 **Discuss:** What are some ways in which you feel compelled to use, or to continue to use, your smartphone or portable device?
 
-**Do:** Write down one habit you noticed in the video that you also have.
-
 <details><summary>Speaker notes</summary>
 
-This one is personal, so let people share only what they are comfortable sharing. We come back to this when we talk about triggers and rewards.
+Let people share only what they are comfortable sharing.
 
 </details>
 
@@ -106,14 +79,6 @@ This one is personal, so let people share only what they are comfortable sharing
 
 **Discuss:** Are some affordances made clear without signifiers? What and how? For example, how might a Norman Door be remedied without requiring signed instructions?
 
-**Do:** Pick one door in this building and write what it tells you to do, and whether it is right.
-
-<details><summary>Speaker notes</summary>
-
-Keep the two words apart. The door lets you push or pull: that is the affordance. The plate, handle or sign tells you which: that is the signifier. When the two disagree, we call it a Norman door.
-
-</details>
-
 ## Who Does the Design Leave Out?
 
 **Discuss:** Consider a walk/don't walk sign at a crosswalk. What non-visual signifiers would better indicate instructions to visually impaired persons?
@@ -121,14 +86,6 @@ Keep the two words apart. The door lets you push or pull: that is the affordance
 **Discuss:** What are some examples of affordances that exist for some people but not for others? How can these be improved?
 
 **Discuss:** In the original Super Mario Bros., how does World 1-1 serve as a tutorial for new players without requiring textual instructions?
-
-**Do:** Choose one of the three and write your team's best answer in two sentences.
-
-<details><summary>Speaker notes</summary>
-
-Here the vocabulary does work. A sign that only changes color gives a blind pedestrian nothing to go on. The Mario level is a signifier lesson in disguise: look at what the first screen asks you to do.
-
-</details>
 
 ## Try It: Fitts's Law
 
@@ -141,12 +98,6 @@ Affordances invite an action. Fitts's law predicts how *fast* that action can be
 Click the badge to run the notebook in your browser with Google Colab. You can also [download the notebook](https://www.billmongan.com/Ursinus-CS474/files/notebooks/fitts_law_pointing.ipynb) and run it locally with Jupyter.
 
 **Do:** Run the notebook and compare two designs of your own choosing.
-
-<details><summary>Speaker notes</summary>
-
-This is one of the few quantitative laws in HCI. We will not derive it. Run it and see what it says about big, near targets.
-
-</details>
 
 ## Explore Further
 
@@ -163,9 +114,3 @@ Readings behind today's discussion:
 - [Schalk, Z. - Humans in Control](https://blogs.commons.georgetown.edu/cctp-797-fall2013/archives/807)
 - [What are Affordances?](https://www.interaction-design.org/literature/topics/affordances)
 - [What are Signifiers?](https://www.interaction-design.org/literature/topics/signifiers)
-
-<details><summary>Speaker notes</summary>
-
-The last two links are short definitions. Read them before the written assignment, so your terms match the course.
-
-</details>
