@@ -20,28 +20,7 @@ An eye tracker tells a program where a person is looking. Today we see how that 
 - Turn gaze points into fixations and a heatmap
 - Say which signifiers and affordances an eye-controlled application has
 
-<details><summary>Speaker notes</summary>
-
-Last class we used voice. Eye tracking has the same shape of problem: the user has no keyboard or mouse, so everything depends on what the program does with a noisy signal. The programming assignment builds on this.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Set up | Choose a tracking approach and install it |
-| Applications | List who benefits, with disabled users in mind |
-| Thresholds | Decide how a detector should calibrate and adapt |
-| Try It | Detect fixations in a notebook and draw a heatmap |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Same routine as before: think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Set Up an Eye Tracker
 
@@ -62,11 +41,13 @@ Two example programs are linked here:
 - [Real-time eye tracking with OpenCV and dlib (gist)](https://gist.github.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c)
 - [Eye-Tracker track.py (No_GUI branch)](https://github.com/stepacool/Eye-Tracker/blob/No_GUI/track.py)
 
+<iframe src="https://emgithub.com/iframe.html?target=https%3A%2F%2Fgithub.com%2Fstepacool%2FEye-Tracker%2Fblob%2FNo_GUI%2Ftrack.py&style=github&showBorder=on&showLineNumbers=on&showFileMeta=on&showCopy=on&fetchFromJsDelivr=on" width="100%" height="500" frameborder="0"></iframe>
+
 **Do:** Install one of them, or read its code, and find the line that decides whether an eye is open or looking in a direction.
 
 <details><summary>Speaker notes</summary>
 
-Installing dlib is the hard part, especially on Windows, so budget time for it. If a team cannot install it, reading the code is enough for today.
+Installing dlib is the hard part. If a team cannot install it, reading the code is enough today.
 
 </details>
 
@@ -76,23 +57,13 @@ Installing dlib is the hard part, especially on Windows, so budget time for it. 
 
 **Discuss:** How might eye tracking enhance the user experience in applications that might not traditionally incorporate it? In particular, how might eye tracking applications assist disabled persons using software?
 
-**Do:** Write down one application and one user it would serve.
-
-<details><summary>Speaker notes</summary>
-
-Push teams past games and advertising. The reading from last week on eye control for people with disabilities is a good place to start.
-
-</details>
-
 ## Thresholds and Calibration
 
 **Discuss:** What are the pros and cons of using a threshold-based detection strategy? How might you automatically calibrate such a system, and how might you allow it to adapt to changing conditions over time?
 
-**Do:** Sketch a short procedure that sets the threshold when a new user sits down.
-
 <details><summary>Speaker notes</summary>
 
-Light changes, glasses, and a tired user all move the signal. Ask teams what the program should do when conditions change halfway through a session.
+Listen for what changes between users and during a session.
 
 </details>
 
@@ -108,12 +79,6 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 **Do:** Run the notebook, then change the I-DT thresholds and watch how the fixations change.
 
-<details><summary>Speaker notes</summary>
-
-A fixation is where the eye rests long enough to take something in. The threshold decides how long and how still. Change it and the fixations split or merge.
-
-</details>
-
 ## Explore Further
 
 - [WebGazer.js](https://webgazer.cs.brown.edu/) - real-time eye tracking with an ordinary webcam, in the browser. Try the live demo and notice how much calibration quality affects accuracy.
@@ -127,9 +92,3 @@ Supplemental reading for the assignment:
 - [Haar Cascade training data](https://github.com/opencv/opencv/tree/master/data/haarcascades)
 - [dlib shape68 training files](http://dlib.net/files/)
 - [CMake download](https://cmake.org/download/)
-
-<details><summary>Speaker notes</summary>
-
-Everything here is optional. WebGazer is the quickest way to feel the calibration problem for yourself.
-
-</details>
