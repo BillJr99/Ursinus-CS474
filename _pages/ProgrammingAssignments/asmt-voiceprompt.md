@@ -166,28 +166,29 @@ tags:
 ---
 ## Purpose, Task, and Criteria
 
-**Purpose.**  This assignment builds three skills you will reuse all semester: designing for a modality with *no visual signifiers* (every affordance must be communicated in sound and timing), handling the inevitable errors of a probabilistic input channel gracefully, and running and documenting stakeholder tests of your own design.  These are the same skills your final project's design report will be graded on.
+**Purpose.** This assignment builds three skills you will reuse all semester. You will design for a modality with no visual signifiers, so every affordance must be carried by sound and timing. You will handle the errors a probabilistic input channel produces. And you will run and document stakeholder tests of your own design. Your final project's design report is graded on these same skills.
 
-**Task.**  Choose one of the two problems below and implement it as a voice-only application in Python, using the speech recognition and text-to-speech example from the class activity as your starting point.  Accompany the program with a LaTeX design report documenting your design rationale and stakeholder testing.
+**Task.** Pick one of the two problems below and build it as a voice-only Python application, starting from the speech recognition and text-to-speech example in the class activity. Write a LaTeX design report that explains your design rationale and your stakeholder testing.
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission is one where a classmate who has never seen your program can complete the task by voice alone, and your report shows how testing changed your design.  The milestones at the end of this page describe what should be working at each checkpoint along the way.
+**Criteria.** The rubric above lists every item. In short: a classmate who has never seen your program should finish the task by voice alone, and your report should show how testing changed your design.
 
+Start from the [Speech Recognition for Voice Prompts](../../Activities/VoicePrompt) program. Use the first version, the one that does not run a background thread, so you can keep talking to the user after each pass of speech. Then solve one of these:
 
-In this assignment [[^1]], you will incorporate the [Speech Recognition for Voice Prompts](../../Activities/VoicePrompt) program we explored in class into a user application.  **Be sure to use the first version of this program, which does not run a thread in the background, so that you can continue interacting with the user after processing one iteration of speech**.  Specifically, you will write a program to solve one of two problems:
+- Find a common time to meet a group, given a text file of their weekly availabilities.
+- Run a role-playing game in a maze of connected rooms. Use a dictionary or hash table for the rooms; let players fight conflicts and collect treasure.
 
-- Find a common time to meet with a group of people, given a text file containing their weekly availabilities
-- Play a role-playing game in which users explore a maze of connected rooms (use a dictionary or hash table structure to manage your collection of rooms), encounter conflicts, and obtain treasure
+Your solution speaks only. Text on screen is allowed if the user does not need it to operate the program.
 
-Your solution should utilize only a voice modality.  In other words, no text should be displayed to the screen (or, if it is, it should not be relied upon by the user to operate the program).  Careful consideration should be given to the workflow of the use case: I suggest creating a flowchart prior to implementing your solution that describes what, how, and when you will obtain feedback from the user at each step in your program.  The goal is to create a seamless experience for the user without requiring a keyboard, mouse, or visual cues.  Specifically, there are a few considerations that you should keep in mind and document:
+Draw a flowchart before you write code. It should show what, how, and when you get feedback from the user at each step. The goal is a smooth experience with no keyboard, mouse, or visual cues. Keep these questions in mind and answer them in your report:
 
-- How will you indicate to the user that you are ready for some kind of response?  What clear, consise prompts would you give to the user at particular points in the program?
-- How will you handle speech recognition errors?  The library we are using allows for probabilistic translation, which you should use to try to automatically resolve ambiguities, but it would be good to re-prompt the user and verify information at each step (especially if the translation has a low confidence).
-- The speech recognition software might pick up its own prompts during recognition: how might you address this?
-- How should you configure the speech recognition library with appropriate delays to pick up your user's responses, given your expectation of the duration of their input?
+- How do you tell the user you are ready for a response? What prompts are clear and short at each point?
+- How do you handle recognition errors? The library gives a probabilistic translation, so use it to resolve ambiguity, and re-prompt to confirm at each step, especially when confidence is low.
+- The recognizer can hear your own prompts. How do you stop that?
+- How long do you let the user speak, given what you expect them to say? Set the library's delays to match.
 
-I strongly recommend running your program with your classmates to obtain feedback.  Pay particular attention to the way in which they use the program, and look for "mistakes" that they make along the way.  Don't tell them anything, but consider instead that these "mistakes" may be ambiguities in your program that you can address.  Obtain feedback from them at the end, and document and consider it in any revisions you might make.
+Run the program with classmates before you polish it. Watch how they use it. When they stumble, do not rescue them: the stumble is often an ambiguity in your design, and it is the best feedback you will get. Ask what they thought at the end, and fold it into your revisions.
 
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward.
 
 ## Scrutinizing the Code Example
 
