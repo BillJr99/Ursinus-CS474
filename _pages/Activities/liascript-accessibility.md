@@ -19,28 +19,7 @@ A design is accessible when people with disabilities can use it as well as anyon
 - Use those practices to improve a web page
 - Compare what you find by hand with what a tool finds
 
-<details><summary>Speaker notes</summary>
-
-Accessibility is a thread through this whole course. Today we make it concrete, with a checklist and a tool you can use on your own project.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Color | Compare high-contrast and complementary schemes |
-| Disabilities | Think about who benefits from accessible design |
-| By hand | Review a page against the W3C guidelines |
-| By tool | Check the same page with WAVE |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Complementary and High Contrast Colors
 
@@ -49,12 +28,6 @@ Open these two pages: [High contrast color schemes](https://www.schemecolor.com/
 **Discuss:** What is the benefit of each color scheme?
 
 **Do:** Pick one scheme from each page and test it with the [WebAIM contrast checker](https://webaim.org/resources/contrastchecker/).
-
-<details><summary>Speaker notes</summary>
-
-A color scheme can look good and still fail a reader. The contrast checker gives a number, and AA asks for at least 4.5 to 1 for normal text.
-
-</details>
 
 ## Design for Persons with Disabilities
 
@@ -66,12 +39,6 @@ A color scheme can look good and still fail a reader. The contrast checker gives
 
 **Do:** Look up the "curb-cut effect" and describe some applications in which disability-friendly enhancements have enabled universal accessibility.
 
-<details><summary>Speaker notes</summary>
-
-Include permanent, temporary and situational impairments. A broken arm and a baby on your hip both count.
-
-</details>
-
 ## Review a Page by Hand
 
 Go to the [Web Content Accessibility Guidelines quick reference](https://www.w3.org/WAI/WCAG21/quickref/). Then choose a before and after page from [this list](https://www.w3.org/WAI/demos/bad/).
@@ -79,12 +46,6 @@ Go to the [Web Content Accessibility Guidelines quick reference](https://www.w3.
 **Discuss:** Name as many areas of improvement as you can for the "before" page. How difficult would these items be to improve?
 
 **Do:** Open the "after" page. Were any of the items you identified fixed?
-
-<details><summary>Speaker notes</summary>
-
-Do this one slowly. Keep a list, because the next slide asks you to compare it to a tool.
-
-</details>
 
 ## Check It with a Tool
 
@@ -96,7 +57,7 @@ Open the [WAVE Accessibility Evaluation Tool](https://wave.webaim.org/) (or inst
 
 <details><summary>Speaker notes</summary>
 
-I used this tool on these course pages and found several things to fix. Plan to use it everywhere you build web material. The same ideas apply to slides and other visual media.
+I used this tool on these course pages and found several things to fix. Plan to use it on everything you build.
 
 </details>
 
@@ -111,9 +72,3 @@ I used this tool on these course pages and found several things to fix. Plan to 
 Readings behind today's discussion:
 
 - [Accessible Design for Users With Disabilities](https://www.nngroup.com/articles/accessible-design-for-users-with-disabilities/)
-
-<details><summary>Speaker notes</summary>
-
-If you only keep one tool, keep the contrast checker. It takes a minute and catches a common failure.
-
-</details>
