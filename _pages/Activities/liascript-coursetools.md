@@ -18,39 +18,11 @@ Today you set up the tools for the course: LaTeX for the reports, and VirtualBox
 - Write and compile a LaTeX document in Overleaf
 - Install VirtualBox and run an Ubuntu virtual machine
 
-<details><summary>Speaker notes</summary>
-
-Do the setup now, while you can ask questions. A tool that is not installed the night before an assignment is due costs you the evening.
-
-</details>
-
-## How Today Runs
-
-| Part | What you do |
-|---|---|
-| Watch | See the two tools set up in a short video |
-| LaTeX | Create an Overleaf project from the journal template |
-| VirtualBox | Install VirtualBox and the latest Ubuntu LTS |
-
-**Do:** Work with a neighbor. Help each other when one of you gets stuck.
-
-<details><summary>Speaker notes</summary>
-
-Pair up and check each other's screens. The most common problem is skipping a step.
-
-</details>
-
 ## LaTeX and VirtualBox
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/rLWT0z6yvrk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 **Do:** Watch the video, then continue to the next two slides.
-
-<details><summary>Speaker notes</summary>
-
-Keep the video playing at the front while people work.
-
-</details>
 
 ## Create a LaTeX Project
 
@@ -60,12 +32,6 @@ Keep the video playing at the front while people work.
 
 **Do:** Change the title and compile again.
 
-<details><summary>Speaker notes</summary>
-
-If you have never used LaTeX, the thirty-minute tutorial in Explore Further is enough to start.
-
-</details>
-
 ## Install VirtualBox and Ubuntu
 
 1. Download [VirtualBox](https://www.virtualbox.org/) and install it.
@@ -73,12 +39,6 @@ If you have never used LaTeX, the thirty-minute tutorial in Explore Further is e
 3. Create a virtual machine from the Ubuntu image and boot it.
 
 **Do:** Open a terminal inside Ubuntu and run `ls`.
-
-<details><summary>Speaker notes</summary>
-
-The download is large, so start it first and do the LaTeX step while it runs.
-
-</details>
 
 ## Explore Further
 
@@ -88,9 +48,3 @@ The download is large, so start it first and do the LaTeX step while it runs.
 - [LaTeX Cheat Sheet (Winston Chang)](https://wch.github.io/latexsheet/) - a two-page reference for environments, math symbols and document commands.
 - [Detexify](https://detexify.kirelabs.org/classify.html) - draw a symbol and get its LaTeX command.
 - [Software Carpentry - The Unix Shell](https://swcarpentry.github.io/shell-novice/) - a gentle introduction to the command line.
-
-<details><summary>Speaker notes</summary>
-
-Bookmark the cheat sheet and Detexify. You will use both when you write your reports.
-
-</details>
