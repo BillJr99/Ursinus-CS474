@@ -19,33 +19,11 @@ Watching people use a design shows what goes wrong. An experiment tells you whet
 - Choose between a tree test and an A/B test
 - Say what a result means, and what it does not
 
-<details><summary>Speaker notes</summary>
-
-Your final project has a user experience study. This is the day we plan it. Before we start, hold on to a question from Norman Chapter 5: when a person makes an error, whose fault is it?
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Blame | Decide who is at fault when a user fails |
-| Tree tests | Say what a tree test can reveal |
-| A/B tests | Plan one for an interface or workflow |
-| Stakeholders | Think about who must be in the study |
-| Try It | Run the statistics in a notebook |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Evaluating the User Experience
 
-<img src="https://www.billmongan.com/Ursinus-CS474/images/uxstudy/uxstudy.jpg" alt="User Experience Study Qualitative and Quantitative Elements">
+<img src="https://raw.githubusercontent.com/BillJr99/Ursinus-CS474/gh-pages/images/uxstudy/uxstudy.jpg" alt="User Experience Study Qualitative and Quantitative Elements">
 
 **Discuss:** Whose fault is it when a user fails to use a system properly?
 
@@ -53,7 +31,7 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 
 <details><summary>Speaker notes</summary>
 
-Ask for a first answer from each team before any discussion. Most start with "the user," and then change their mind. That change is the lesson from Norman.
+Ask for each team's first answer before the discussion.
 
 </details>
 
@@ -63,11 +41,9 @@ Ask for a first answer from each team before any discussion. Most start with "th
 
 **Discuss:** An A/B test evaluates if one call to action is more effective than another. How might you employ this in a software system to evaluate different user interface designs or workflows?
 
-**Do:** Write one question for your final project that each kind of test could answer.
-
 <details><summary>Speaker notes</summary>
 
-A tree test checks whether people can find things. An A/B test checks which of two versions does better. Pick the test that fits the question, not the other way around.
+Listen for what each test can and cannot tell you.
 
 </details>
 
@@ -75,11 +51,9 @@ A tree test checks whether people can find things. An A/B test checks which of t
 
 **Discuss:** What would likely happen in these studies if all the stakeholders in a medical application UX study had the same job title?
 
-**Do:** List four roles a medical application would need to hear from.
-
 <details><summary>Speaker notes</summary>
 
-Connect this to bias: if everyone in the room shares a job, everyone shares blind spots.
+Connect this to bias: people who share a job tend to share blind spots.
 
 </details>
 
@@ -93,12 +67,6 @@ These two examples run a test of proportions and a test of means. Read the code,
 
 **Do:** Change the sample sizes in one example and watch what happens to the result.
 
-<details><summary>Speaker notes</summary>
-
-Use the first for counting yes or no outcomes, such as who clicked. Use the second for measuring something like time on task.
-
-</details>
-
 ## Try It: Did the Redesign Help?
 
 Observation tells you *what* goes wrong. Experiments tell you whether your fix *helps*. This notebook analyzes a simulated A/B test of two checkout designs: it draws the distributions, runs a t-test, computes an effect size (because "statistically significant" is not the same as "meaningful") and extends to three designs with an ANOVA. You can reuse it for the user experience study in your final project.
@@ -111,12 +79,6 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 **Do:** Run the notebook and write one sentence on what the effect size says that the t-test does not.
 
-<details><summary>Speaker notes</summary>
-
-A tiny improvement can be statistically significant with enough users and still not matter. Say that plainly before anyone reports a p-value.
-
-</details>
-
 ## Explore Further
 
 - [Nielsen Norman Group - Why You Only Need to Test with 5 Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/) - the classic, often misapplied argument that small studies find most usability problems. Compare it with the sample sizes the notebook says you need for statistical claims.
@@ -128,9 +90,3 @@ Readings behind today's discussion:
 - [A/B Testing Example](https://en.wikipedia.org/wiki/A/B_testing#Email_marketing)
 - [Complete Beginner's Guide to Design Research](https://web.archive.org/web/20250707012637/https://uxbooth.com/articles/complete-beginners-guide-to-design-research/)
 - Norman, D. - The Design of Everyday Things, Chapter 5
-
-<details><summary>Speaker notes</summary>
-
-If you have time for one reading, take the five-users article. Then ask whether five is enough for what you are testing.
-
-</details>
