@@ -19,31 +19,7 @@ Every affordance, signifier and accessibility decision from this course ends up 
 - Build a responsive layout with flexbox, grid and Bootstrap
 - Apply hierarchy, contrast, affordance and accessibility to a real page
 
-<details><summary>Speaker notes</summary>
-
-This is a hands-on class. Part of it is for our final projects, since many of you will build a front end. Do each part in order, and get it working before you move on.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Semantic structure | Compare two ways to write the same header |
-| HTML | Read a well-structured page |
-| CSS | Learn the box model |
-| Layout | Use flexbox, grid and media queries |
-| Bootstrap | Add a grid, components and utilities |
-| Design and accessibility | Check your work against the course principles |
-| Build | Make an accessible landing page |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Semantic Structure as an Affordance
 
@@ -61,7 +37,7 @@ Every web page has three layers. **HTML** gives structure and *meaning*, **CSS**
 
 <details><summary>Speaker notes</summary>
 
-If you have a screen reader handy, turn it on for a minute. The difference is hard to miss once you hear it.
+If you have a screen reader handy, turn it on for a minute.
 
 </details>
 
@@ -100,12 +76,6 @@ HTML describes *what things are*, not what they look like.
 
 **Do:** Type the page into a file named `index.html` and open it in a browser.
 
-<details><summary>Speaker notes</summary>
-
-Read the code top to bottom with them. Point out that the structure says what each part is, before any styling is added.
-
-</details>
-
 ## Part 2: CSS and the Box Model
 
 Every element is a box: **content**, wrapped in **padding**, wrapped in a **border**, wrapped in **margin**. Most alignment frustration is a box model misunderstanding.
@@ -125,12 +95,6 @@ Every element is a box: **content**, wrapped in **padding**, wrapped in a **bord
 - Use relative units (`rem` for sizes, `%` for widths) instead of pixels where you can. They respect the user's font-size setting, which is an accessibility feature.
 
 **Do:** Open developer tools (F12), hover an element and find its padding and margin.
-
-<details><summary>Speaker notes</summary>
-
-Developer tools are the most useful thing you will learn today. Keep them open from now on.
-
-</details>
 
 ## Part 3: Flexbox, Grid and Media Queries
 
@@ -171,12 +135,6 @@ Design mobile-first. Write base styles for small screens, then add `min-width` q
 
 **Discuss:** Who benefits from a mobile-first design process besides phone users? Consider low-vision users who zoom to 400%.
 
-<details><summary>Speaker notes</summary>
-
-Do not memorize the properties. Learn to say which tool you need: one dimension is flexbox, two dimensions is grid. Then look up the syntax.
-
-</details>
-
 ## Part 4: Bootstrap
 
 [Bootstrap](https://getbootstrap.com/) packages these layout tools and a library of tested components behind consistent class names. You get a responsive grid and components whose keyboard and screen reader behavior is already built. Add it with two lines (from the [introduction docs](https://getbootstrap.com/docs/5.3/getting-started/introduction/)):
@@ -187,12 +145,6 @@ Do not memorize the properties. Learn to say which tool you need: one dimension 
 ```
 
 **Do:** Add both lines to the skeleton from Part 1 and reload.
-
-<details><summary>Speaker notes</summary>
-
-You will see the page change even though you wrote no CSS. That is the first sign it works.
-
-</details>
 
 ## The Bootstrap Grid
 
@@ -210,12 +162,6 @@ The grid has 12 columns. You choose how many each element spans *at each breakpo
 Read `col-12 col-md-8` as: "full width on phones, and 8 of 12 columns from the `md` breakpoint up." The sidebar stacks below the content on phones and sits beside it on larger screens, with no CSS written.
 
 **Do:** Change `col-md-8` and `col-md-4` to `col-md-6` and `col-md-6`, then resize the window.
-
-<details><summary>Speaker notes</summary>
-
-Have teams predict what will happen before they resize. The numbers in one row should add to twelve.
-
-</details>
 
 ## Components and Utilities
 
@@ -241,12 +187,6 @@ Color utilities such as `text-danger` carry meaning *only* for people who can se
 
 **Do:** Build the toolbar above and change its colors with two utility classes.
 
-<details><summary>Speaker notes</summary>
-
-Treat the component list as a menu. Use the documentation and copy the examples, then change the words.
-
-</details>
-
 ## Part 5: Applying Course Concepts
 
 A framework gives you components. It cannot give you a *design*. This is where the rest of the course comes in.
@@ -261,14 +201,6 @@ A framework gives you components. It cannot give you a *design*. This is where t
 | Constraint | Disable or hide actions that are not valid. Use `input type="date"` instead of free text where you can |
 
 **Discuss:** Which row of this table is the hardest to get right on your own project?
-
-**Do:** Check one row of the table against a page you built or use often.
-
-<details><summary>Speaker notes</summary>
-
-Each row is something we already studied. Name the class where each came from.
-
-</details>
 
 ## Accessibility in the Front End
 
@@ -299,12 +231,6 @@ Build a one-page site for a fictional service (a campus pet adoption center, a s
 5. **Accessibility pass.** Go through the checklist on the next slide, then run WAVE and fix every error.
 6. **Stretch goals (optional).** Add a modal ("Adoption application received!") triggered by the form, add a `prefers-color-scheme` dark mode, or replace the card gallery with the `auto-fill` grid from Part 3.
 
-<details><summary>Speaker notes</summary>
-
-Steps one through five are the work for today. The stretch goals are optional, and doing them is not needed for credit.
-
-</details>
-
 ## Accessibility Checklist
 
 Adapted from WCAG via WebAIM.
@@ -321,12 +247,6 @@ Adapted from WCAG via WebAIM.
 
 **Do:** Trade laptops with a neighbor and complete each other's checklists. It is a two-person heuristic evaluation, like the stakeholder testing you will document in your final project design report.
 
-<details><summary>Speaker notes</summary>
-
-Reviewing a stranger's work is easier than checking your own. Do the swap, then fix what your neighbor found.
-
-</details>
-
 ## Explore Further
 
 - [MDN - Structuring content with HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)
@@ -335,9 +255,3 @@ Reviewing a stranger's work is easier than checking your own. Do the swap, then 
 - [CSS-Tricks - A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 - [CSS-Tricks - A Complete Guide to CSS Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 - [WebAIM - WCAG 2 Overview](https://webaim.org/standards/wcag/)
-
-<details><summary>Speaker notes</summary>
-
-The two CSS-Tricks guides are the ones to bookmark. You will go back to them often.
-
-</details>
