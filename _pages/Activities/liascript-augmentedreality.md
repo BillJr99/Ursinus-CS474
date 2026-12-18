@@ -18,28 +18,7 @@ Augmented reality draws information on top of what a person already sees. Today 
 - Present information on a graphical overlay using the `opencv` library
 - Show information in someone's field of vision without getting in the way
 
-<details><summary>Speaker notes</summary>
-
-The next programming assignment is an AR program, so this is your preview. We spend the first half on the tutorial, and the second half on the math under it.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| The tutorial | Read how markers are detected and overlays drawn |
-| Sensors | Decide what else a device could sense |
-| Changing the program | Plan two modifications |
-| Try It | Compute the transformation behind an overlay |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## OpenCV Augmented Reality
 
@@ -51,37 +30,15 @@ Read the tutorial: [Rosebrock, A. - OpenCV Augmented Reality (AR)](https://www.p
 
 **Do:** Skim the tutorial and find the line that finds the marker in the camera frame.
 
-<details><summary>Speaker notes</summary>
-
-If the page will not load inside the slide, use the link above. Keep the focus on what the program sees and what it draws, in that order.
-
-</details>
-
 ## Changing the Program
 
 **Discuss:** How might you modify this to use a different detector marker?
 
 **Discuss:** How might you modify this to display a dynamic image?
 
-**Do:** Write which lines of the tutorial code you would change for each.
-
-<details><summary>Speaker notes</summary>
-
-Both are small changes if you know where to look. That is the skill the assignment checks.
-
-</details>
-
 ## Manipulated Information
 
 **Discuss:** What are some ways in which people's actions are influenced by the deliberate manipulation of information visualizations from your own experience?
-
-**Do:** Find one chart or map that makes a choice look better than it is, and say how.
-
-<details><summary>Speaker notes</summary>
-
-This ties AR back to dark patterns. An overlay decides what you notice, so the person who designs it has power.
-
-</details>
 
 ## Try It: The Math Behind AR Overlays
 
@@ -95,12 +52,6 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 **Do:** Run the notebook and move one corner point. Describe what happens to the overlay.
 
-<details><summary>Speaker notes</summary>
-
-You do not need to derive the matrix. You need to know that four points in and four points out determine it, and that the library does the solving.
-
-</details>
-
 ## Explore Further
 
 - [Apple Human Interface Guidelines - Augmented Reality](https://developer.apple.com/design/human-interface-guidelines/augmented-reality) - note how many rules are about not blocking the user's view.
@@ -109,9 +60,3 @@ You do not need to derive the matrix. You need to know that four points in and f
 Readings behind today's discussion:
 
 - [How Technology is Hijacking Your Mind - from a Magician and Google Design Ethicist](https://medium.com/thrive-global/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3)
-
-<details><summary>Speaker notes</summary>
-
-Skim the Apple guide for the "do not obstruct" rules. They are the reverse of the effect we want to build.
-
-</details>
