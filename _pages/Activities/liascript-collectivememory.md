@@ -19,28 +19,7 @@ Groups remember things together, and not always correctly. Today we look at how 
 - Use collective memory in applying HCI design principles
 - Say how a design can work within the limits of short-term memory
 
-<details><summary>Speaker notes</summary>
-
-This ties together the habits we built and the habits we inherit. We start with something that everybody remembers, and many people remember wrong.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Misremembering | Look at a famous misquote and a coin exhibit |
-| Short-term memory | Try a memory experiment |
-| Design | Plan how software can work with that limit |
-| Norman Figure 3.2 | Compare control configurations |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Collective Memory
 
@@ -56,7 +35,7 @@ Try the exhibit: [Common Cents](http://annex.exploratorium.edu/exhibits/common_c
 
 <details><summary>Speaker notes</summary>
 
-Let people write the line first and compare. A few people will be sure of a wrong version, and that is the lesson.
+Let people write the line before anyone checks it.
 
 </details>
 
@@ -70,21 +49,13 @@ Let people write the line first and compare. A few people will be sure of a wron
 
 <details><summary>Speaker notes</summary>
 
-Collect the scores on the board without names. Then ask what a design should never make a user hold in their head.
+Collect the scores without names.
 
 </details>
 
 ## Control Configurations
 
 **Discuss:** In Norman Figure 3.2, which control configuration is best and why?
-
-**Do:** Sketch the configuration your team chose and label what makes it easy to remember.
-
-<details><summary>Speaker notes</summary>
-
-Have the book open to the figure. Ask each team to defend its choice using today's ideas on memory, not taste.
-
-</details>
 
 ## Explore Further
 
@@ -98,9 +69,3 @@ Readings behind today's discussion:
 - [You Snooze, You Lose: Insurers Make The Old Adage Literally True](https://www.propublica.org/article/you-snooze-you-lose-insurers-make-the-old-adage-literally-true)
 - [Mair, A. - The Role of Memory in HCI](https://medium.com/@avimair/the-role-of-memory-in-hci-f92204a6980d)
 - Norman, D. - The Design of Everyday Things, Chapters 1-3
-
-<details><summary>Speaker notes</summary>
-
-Read the Google effect study if you read nothing else. It changed how people think about memory and the web.
-
-</details>
