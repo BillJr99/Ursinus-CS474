@@ -7,6 +7,7 @@ title: "CS474: Human Computer Interaction - Research Report"
 info:
   coursenum: CS474
   points: 100
+  purpose: "You will survey recent research on a human-computer interaction topic, form a thesis, and support it with what you read."
   goals:
     - To research an area of interest in human-computer interaction and to present findings in an academic venue
     - To present research findings to a diverse technical audience
@@ -43,11 +44,11 @@ info:
         one: "Little text is written."
         two: "Some sections are written, such as background and paper summaries, but not synthesis or future work."
         three: "Most sections are drafted, including a synthesis and a Future Work section."
-      - description: "Submitted on time"
+      - description: "On time"
         one: "Submitted after the draft deadline closed, or not submitted."
         two: "Submitted 1 or more days late, so the late penalty applies."
         three: "Submitted on or before the due date and time."
-      - description: "Documentation: BibTeX citations"
+      - description: "Documented: BibTeX citations"
         one: "No bibliography or in-text citations."
         two: "A bibliography with entries that are incomplete or not cited in the text."
         three: "A BibTeX bibliography with complete entries, cited in the text."
@@ -129,10 +130,10 @@ info:
       progressing: "A presentation summarizes the paper, with timing or clarity problems."
       proficient: "You submitted a 10-minute presentation that summarizes the paper, along with the report, and presented it to the class."
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
-      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
-      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
+      progressing: "Submitted up to one day late. One late penalty applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"
@@ -141,7 +142,7 @@ info:
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
       proficient: "Submitted once, in the place the directions give: the report PDF with its LaTeX source, and the presentation, submitted together. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
-      description: "Documentation"
+      description: "Documented"
       preemerging: "No bibliography and no attributions."
       beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
       progressing: "The documentation covers your references with complete BibTeX entries, instructions to build the paper from its source, and attributions for figures taken from other sources with one gap, and comments or explanations explain most non-obvious points."
@@ -159,13 +160,13 @@ info:
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
-      description: "Organization"
+      description: "Well organized"
       preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
       beginning: "Folders exist, but report, source, bibliography and slides are mixed together, or formatting differs from file to file."
       progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
       proficient: "report, source, bibliography and slides each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 3
-      description: "Naming"
+      description: "Properly named"
       preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
       beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
       progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
@@ -182,7 +183,9 @@ tags:
   
 ---
 
-Your final research report will center on a topic related to human-computer interaction.  Possible topics might include:
+## What to Do
+
+Your final research report will center on a topic related to human-computer interaction. Possible topics might include:
 
 - Ethics in AI Algorithms (for example: facial recognition software, automatic classification systems)
 - Accessibility Settings: Towards Ubiquitous Design - Normalizing Accessibility Features
@@ -190,9 +193,9 @@ Your final research report will center on a topic related to human-computer inte
 - Aging-in-Place
 - Security and Privacy on the Internet-of-Things (for example: balancing privacy considerations with pandemic spread contact tracing, preserving autonomy while providing technology for aging-in-place)
 
-For your given topic, research several recent papers related to the topic.  You can use the [ACM Special Interest Group on Computer Human Interaction (SIGCHI)](https://dl.acm.org/sig/sigchi/publications) and [IEEEXplore](https://ieeexplore.ieee.org/Xplore/home.jsp) as a starting point to look for papers.  You will find prominent citations in the references for those papers, and these provide additional material that you should review.  
+For your given topic, research several recent papers related to the topic. You can use the [ACM Special Interest Group on Computer Human Interaction (SIGCHI)](https://dl.acm.org/sig/sigchi/publications) and [IEEEXplore](https://ieeexplore.ieee.org/Xplore/home.jsp) as a starting point to look for papers. You will find prominent citations in the references for those papers, and these provide additional material that you should review.  
 
-Your goal is to formulate a thesis around your topic, survey the literature and summarize the current state-of-the-art in your chosen space, and then synthesize what you've read into a cohesive message supporting your thesis.  You should conclude with "Future Work" in which you summarize your vision for the field.  In other words: what do these papers provide that is beneficial, and what do they leave open for someone to use this state-of-the-art as a springboard to build upon?
+Your goal is to formulate a thesis around your topic, survey the literature and summarize the current state-of-the-art in your chosen space, and then synthesize what you've read into a cohesive message supporting your thesis. You should conclude with "Future Work" in which you summarize your vision for the field. In other words: what do these papers provide that is beneficial, and what do they leave open for someone to use this state-of-the-art as a springboard to build upon?
 
 ## First Draft (25 Points)
 
@@ -200,7 +203,7 @@ Prepare a first draft for feedback, which you will incorporate into your final r
 
 ## Paper Format
 
-You should use LaTeX to format your report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose).  Your report should include:
+You should use LaTeX to format your report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose). Your report should include:
 
 - An abstract
 - An introduction section that details your paper's central thesis
@@ -218,7 +221,7 @@ Your paper should be formatted like these examples (note their sections and refe
 
 ## Presentation
 
-Prepare a 10-minute presentation summarizing your paper, which you will submit along with your report and present to the class.  Here are some example academic paper presentations to guide your design:
+Prepare a 10-minute presentation summarizing your paper, which you will submit along with your report and present to the class. Here are some example academic paper presentations to guide your design:
 
 - [Fusion Learning on Multiple-Tag RFID Measurements for Respiratory Rate Monitoring](https://www.billmongan.com/publication/bibe2020)
 - [An Adaptively Parameterized Algorithm Estimating Respiratory Rate from a Passive Wearable RFID Smart Garment](https://www.billmongan.com/publication/compsac2021)
@@ -232,3 +235,16 @@ Submit through Canvas, once, as one upload (a zip file) or as a link to your rep
 - Your 10-minute presentation (slides as a PDF or the slide file), submitted along with the report.
 - The first draft is submitted separately by its own due date; keep it out of the final submission.
 - Do not include: LaTeX build files (`.aux`, `.log`, `.out`), IDE or operating system files, old copies of the draft, or downloaded papers.
+
+## How It Is Graded
+
+The rubric at the bottom of this page has a row for each part of the paper, the presentation, and the standard rows for submitting. The first-draft rubric scores your thesis, papers and draft sections on their own. The Proficient column describes full credit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- The report has an abstract, an introduction with your thesis, background, one subsection per paper, a synthesis, future work and a conclusion.
+- At least 5 academic references are cited from a BibTeX file.
+- The LaTeX source builds the PDF, and the 10-minute presentation is included.
+- Files are named by one convention, and the first draft is not in the final submission.
