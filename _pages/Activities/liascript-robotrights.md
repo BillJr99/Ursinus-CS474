@@ -18,27 +18,7 @@ Should robots have rights? Today we look at the argument and at the human welfar
 - Describe the principles of robot rights
 - Balance robot rights with human welfare
 
-<details><summary>Speaker notes</summary>
-
-This is a debate day. The reading argues we should talk about human welfare instead, so decide what you think before you read it.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Rights | Say who a right would protect |
-| Interference | Decide what happens to someone who gets in the way of a robot |
-| Dignity | Weigh independence against what devices take from us |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Robot Rights
 
@@ -47,8 +27,6 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 **Discuss:** Why do robots need rights to protect them?
 
 **Discuss:** What should be the consequences of interfering with a robot performing a critical task?
-
-**Do:** Write who is protected in each case: the robot, its owner or the people who rely on it.
 
 <details><summary>Speaker notes</summary>
 
@@ -59,14 +37,6 @@ The picture is a hospital delivery robot that has priority at the elevators. Ask
 ## Autonomy and Dignity
 
 **Discuss:** How do otherwise beneficial devices degrade our autonomy or dignity, and to what extent should this be balanced with our desire to live independently?
-
-**Do:** Choose one device and write one benefit and one cost for the person using it.
-
-<details><summary>Speaker notes</summary>
-
-This returns to last class's care robots. Ask who gets to decide what the right balance is.
-
-</details>
 
 ## Explore Further
 
@@ -80,9 +50,3 @@ These readings take opposing sides. Read at least two.
 Readings behind today's discussion:
 
 - [Robot Rights? Let's Talk about Human Welfare Instead](https://arxiv.org/abs/2001.05046v1)
-
-<details><summary>Speaker notes</summary>
-
-Compare Bryson with the main reading. Then watch the video and notice your own reaction.
-
-</details>
