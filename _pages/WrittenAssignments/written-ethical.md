@@ -6,6 +6,7 @@ title: "CS474: Human Computer Interaction - Ethical Considerations"
 
 info:
   coursenum: CS474
+  purpose: "Software often reaches into areas where its builders are not experts. In this assignment your team works through a real case, explains what each person in it owed to the others, and leads the class in a discussion of it."
   points: 100
   goals:
     - To reflect upon ethical considerations within HCI
@@ -58,11 +59,11 @@ info:
       progressing: "The reflection says how you took part, with one of preparation or contribution to learning missing."
       proficient: "A paragraph, as a comment on the submission page, says how you brought yourself to the discussion, how prepared you felt, and how you contributed to the class's learning."
     - weight: 5
-      description: "Submitted on time"
-      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
-      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
-      progressing: "Submitted 1 day late, so one 10% late penalty applies."
-      proficient: "Submitted on or before the due date and time."
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
+      progressing: "Submitted up to one day late. One late penalty applies."
+      proficient: "Submitted on Canvas by the due date and time."
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
@@ -70,7 +71,7 @@ info:
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
       proficient: "Submitted once, in the place the directions give: the writeup uploaded once with every team member named, and the reflection as a comment on the submission page. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 4
-      description: "Documentation: sources and attributions"
+      description: "Documented: sources and attributions"
       preemerging: "Claims from the case or elsewhere are not attributed."
       beginning: "The case is named but quotations or facts are not tied to it."
       progressing: "The case and sources are named, with one missing attribution."
@@ -88,28 +89,30 @@ info:
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 4
-      description: "Organization"
+      description: "Well organized"
       preemerging: "The writeup has no sections."
       beginning: "Parts appear in an order that makes them hard to find."
       progressing: "Parts are in order, with uneven formatting."
       proficient: "Sections appear in order (summary, answers, moderating questions) with consistent formatting."
     - weight: 3
-      description: "Naming"
-      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
-      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
-      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
-      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
+      description: "Properly named"
+      preemerging: "The file name gives no clue what it holds, such as Document1.docx."
+      beginning: "The file name gives your name or the assignment, but not both."
+      progressing: "The file name gives your name and the assignment, but it does not follow the convention you use for your other CS474 files."
+      proficient: "The file name says whose work it is and which assignment it answers (for example, Lastname-MOAD.pdf), and it follows the same convention you use for all your CS474 files."
 
 tags:
   - ethics
   
 ---
 
-In this assignment, you will work with a group to discuss and report out on an ethical case study.  Your group will be assigned a particular case study, but you should read all of them, as we will discuss them together in class.
+In this assignment you work with a group to discuss and report out on an ethical case study. Your group is assigned one case, but you should read all of them, because we discuss them together in class.
 
-An important consideration is that we are often called to develop software for areas outside of our expertise.  Nevertheless, we must be mindful of appropriate use of data, and we must be able to educate users about the potential ramifications of software misuse or misunderstanding.
+We are often asked to build software in areas outside our expertise. We must still use data appropriately, and we must be able to tell users what could happen if the software is misused or misunderstood.
 
-Here are the cases \[[^1]\] (you may also, with instructor approval, choose one or more of the articles we considered during the class):
+## The Cases
+
+You may also, with instructor approval, choose one or more of the articles we considered in class. The cases \[[^1]\] are:
 
 - [Sensitive Health Data and Privacy](../../files/asmt-ethics/Sensitive Health Data and Privacy.pdf)
 - [Bringing a Product to Market](../../files/asmt-ethics/Taking a Product to Market.pdf)
@@ -118,11 +121,37 @@ Here are the cases \[[^1]\] (you may also, with instructor approval, choose one 
 - [Data Validity as an Ethical Issue](../../files/asmt-ethics/Data Validity as an Ethical Issue.pdf)
 - [Choosing Between Detection Speed and Accuracy](../../files/asmt-ethics/ChoosingBetweenDetectionSpeedandAccuracy.pdf)
 
-This assignment does not have a programming component; instead, you should develop a brief (5-10 minute) discussion summarizing your case study and your thoughts on the professional responsibilities held by the characters involved.  Answer the questions from the case study, but don't reveal them in your presentation; instead, you will help moderate the class discussion on all of these cases.
+## What to Do
+
+There is no programming in this assignment.
+
+1. Read your assigned case, then skim the others.
+2. Answer the questions that come with your case. Do not reveal the answers in your presentation. Your classmates will discuss them.
+3. Write a summary of the case, and your thoughts on the professional responsibilities of the people in it.
+4. Prepare a brief discussion of 5 to 10 minutes that covers the summary and your thoughts on those responsibilities.
+5. Write at least three moderating questions or topics to start and guide the class discussion, with your initial thoughts on each.
+6. Moderate the class discussion on all the cases.
+7. After the discussion, write a one-paragraph reflection on your engagement. How did you bring yourself to the discussion? How well prepared did you feel to contribute and to start new points? How did you contribute to the class's learning?
 
 ## What to Turn In
-Submit through Canvas, once per team, with every team member named. Your writeup should summarize your assigned case(s) and answer the questions within the case.  Also prepare moderating questions to help start and guide a class discussion: these bullet questions and topics (at least 3), and your initial thoughts on each, should be included in your writeup at the end.
 
-Following the group discussion, please submit a paragraph reflection (as a comment on the submission page) in which you discuss your engagement with the class in the discussion.  Specifically, how did you bring yourself to the discussion, and how well prepared did you feel to contribute to conversations and to start new discussion points?  How did you contribute to the class' learning?
+Submit through Canvas, once per team, with every team member named.
+
+- A writeup that summarizes your case, answers the case questions and ends with your moderating questions and your initial thoughts on each.
+- Your reflection, as a comment on the submission page, after the group discussion. Each person writes their own.
+
+## How It Is Graded
+
+The rubric at the bottom of this page has a row for the summary, the case answers, the responsibilities of the characters, your presentation, your moderating questions, how you moderated, and your reflection. It also has rows for turning the work in on time, attributing sources, including everything, leaving out anything extra, organizing it and naming it. If your work matches every entry in the Proficient column, you have full credit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- Your summary is clear to someone who has not read the case.
+- Every question that came with the case is answered in the writeup.
+- You wrote at least three moderating questions, each with your initial thoughts.
+- Every team member is named.
+- Your reflection is posted as a comment.
 
 [^1]: These cases/scenarios were developed with support of NSF award #1338205 Ethics of Algorithms (from NSF's ESEE program). The Principal investigators, Kelly Joyce and Kris Unsworth, conducted fieldwork and interviews with computer scientists and engineers to identify the ethical challenges they face when working with algorithms. Kendall Darfler, Dalton George, and Jason Ludwig were research assistants on the project and used the data to develop the cases. The research team tested the case in multiple classrooms and revised the case based on instructor and student feedback.  Bill Mongan served as a technical consultant on the project, reviewing the case studies for technical clarity.
