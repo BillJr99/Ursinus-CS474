@@ -169,26 +169,27 @@ tags:
 ---
 ## Purpose, Task, and Criteria
 
-**Purpose.**  This assignment gives you hands-on experience with a noisy, calibration-sensitive input modality.  You will practice designing feedback loops (how does the user know the system sees their gaze?), choosing and tuning thresholds, and - as with every assignment in this course - testing your design on real people and documenting what you learn.  Gaze interfaces are also a genuine assistive technology, so this is accessibility engineering, not just a demo.
+**Purpose.** Eye tracking is noisy and sensitive to calibration, and that makes it a good teacher. You will design feedback loops, so the user can tell the system sees their gaze. You will choose and tune thresholds. And you will test your design on real people and write down what you learn, as in every assignment this term. Gaze interfaces are also real assistive technology, so this is accessibility engineering, not a demo.
 
-**Task.**  Choose one of the two problems below and implement it in Python using the OpenCV/dlib eye tracking example from the class activity, operated by eye movement alone (no keyboard or mouse), with a LaTeX design report documenting your design and stakeholder testing.
+**Task.** Pick one of the two problems below and build it in Python with the OpenCV and dlib eye tracking example from the class activity. It runs on eye movement alone, with no keyboard or mouse, and comes with a LaTeX design report on your design and your stakeholder testing.
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission lets a first-time user make selections with their eyes, shows them clearly when a selection is registering, tolerates misdetections without derailing, and documents a tester's session.  The milestones at the end of this page describe what should be working at each checkpoint.
+**Criteria.** The rubric above lists every item. In short: a first-time user can make selections with their eyes, the interface shows clearly when a selection is registering, it survives a misdetection without falling apart, and your report documents a tester's session.
 
+Start from [the Eye Tracking]({{ site.baseurl }}/Activities/EyeTracking) program we explored in class. Then solve one of these:
 
-In this assignment, you will incorporate [the Eye Tracking]({{ site.baseurl }}/Activities/EyeTracking) program we explored in class into a user application.  Specifically, you will write a program to solve one of two problems:
+- **Message dictation.** Show words on the screen and let the user pick one by looking at it for a moment. From the word they pick, use a dictionary to choose words that could follow it. When they look at a punctuation mark, such as a period, the sentence ends and is read aloud.
+- **A color-word game.** Show words that name colors, each printed in a different color than its text (the word RED in blue, for example), with one exception where they match. Award points inversely to how long the user took to fixate on the matching word.
 
-- Message Dictation with Eye Tracking: display words on the screen and allow a user to select one by looking at it for some period of time.  Based on the word selected, use a dictionary structure to select a number of appropriate words that could follow that word.  When the user looks at a punctuation mark (for example, a period), the sentence is ended and read aloud via text to speech.
-- A game in which words that represent colors are displayed on-screen.  Each word is displayed in a color other than the text of the word (for example, the word RED would appear in blue), except for one word which will match.  Give the user points inversely proportional to the time it took to fixate on the word that correctly matches its color.
+Your solution runs on eye tracking alone. Do not use the keyboard or mouse, but you may show information on the screen.
 
-Your solution should utilize only eye tracking.  In other words, the keyboard and mouse should not be utilized; however, you can display information on the screen.  Careful consideration should be given to the workflow of the use case: I suggest creating a flowchart prior to implementing your solution that describes what, how, and when you will obtain feedback from the user at each step in your program.  The goal is to create a seamless experience for the user without requiring a keyboard or mouse.  Specifically, there are a few considerations that you should keep in mind and document:
+Draw a flowchart before you write code. It should show what, how, and when you get feedback from the user at each step. The goal is a smooth experience with no keyboard or mouse. Keep these questions in mind and answer them in your report:
 
-- How will you indicate to the user that you are ready for some kind of response?  What clear, consise prompts would you give to the user at particular points in the program?
-- How will you indicate correctness or incorrectness to the user?  How will you verify their actions?
+- How do you tell the user you are ready for a response? What clear, short prompts will you give at each point?
+- How do you show that a choice was right or wrong? How do you confirm their action?
 
-I strongly recommend running your program with your classmates to obtain feedback.  Pay particular attention to the way in which they use the program, and look for "mistakes" that they make along the way.  Don't tell them anything, but consider instead that these "mistakes" may be ambiguities in your program that you can address.  Obtain feedback from them at the end, and document and consider it in any revisions you might make.
+Run the program with classmates before you polish it. Watch how they use it. When they stumble, do not rescue them: the stumble is often an ambiguity in your design, and it is the best feedback you will get. Ask what they thought at the end, and fold it into your revisions.
 
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward.
 
 ## Analyzing Eye Movements
 
