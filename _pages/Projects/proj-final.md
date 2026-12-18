@@ -45,7 +45,7 @@ info:
       - description: "Files and naming"
         one: "The proposal is not a text document, or it is unreadable."
         two: "The document has a title and member names, with a file name that does not say what it holds."
-        three: "A text document with a title and all member names, and a clear file name."
+        three: "A text document with a title and all member names, and a file name that says what it holds."
   rubric:
     - weight: 5
       description: "Group of 2 to 3 and approved proposal"
@@ -118,13 +118,13 @@ info:
       preemerging: "Fewer than half of the members speak."
       beginning: "Most members speak."
       progressing: "Every member speaks, but one briefly."
-      proficient: "Every member has a clear speaking role in the live presentation."
+      proficient: "Every member has a speaking part of their own in the live presentation."
     - weight: 5
       description: "Presentation quality"
       preemerging: "No live presentation is given."
       beginning: "The presentation lacks the problem or the design."
       progressing: "The presentation covers the problem, design and demo, with timing or clarity problems."
-      proficient: "A live presentation covers the problem, design process, stakeholder evidence and demo clearly and on time."
+      proficient: "A live presentation covers the problem, design process, stakeholder evidence and demo, and finishes on time."
     - weight: 5
       description: "LaTeX design report"
       preemerging: "No design report is included."
@@ -140,14 +140,14 @@ info:
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the place the directions give (the shared repository link and the report, presentation and code files), with all members named; every link opens without a login request; the author (or every team member) is named."
+      proficient: "Submitted once, in the place the directions give (the shared repository link and the report, presentation and code files), with all members named. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
       description: "Documentation"
       preemerging: "No README and few or no comments in the code."
       beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
-      progressing: "The documentation covers the project's purpose, how to install and run it, each member's role, and the project's contributors with one gap, and comments or explanations are present at most non-obvious points."
+      progressing: "The documentation covers the project's purpose, how to install and run it, each member's role, and the project's contributors with one gap, and comments or explanations explain most non-obvious points."
       proficient: "The documentation covers the project's purpose, how to install and run it, each member's role, and the project's contributors; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
     - weight: 4
       description: "All required files included"
@@ -158,21 +158,21 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes build output, caches or virtual environments, large downloaded data, API keys or other credentials, or several old copies."
-      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      beginning: "Three or more unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 4
       description: "Organization"
-      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
-      beginning: "Some structure, but source code, wireframes, report, slides and README are mixed together, or the layout and formatting change from file to file."
-      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
-      proficient: "A clear layout (source code, wireframes, report, slides and README each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+      preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
+      beginning: "Folders exist, but source code, wireframes, report, slides and README are mixed together, or formatting differs from file to file."
+      progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
+      proficient: "source code, wireframes, report, slides and README each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
 
 tags:
   - project
@@ -216,5 +216,5 @@ Submit the project once per team, through Canvas, as a link to your shared repos
 - Your design report as a PDF and its LaTeX source (`.tex` and any figures), in academic journal format: your initial design, rationale, stakeholder evaluation, and revisions.
 - Your design plan (a LaTeX document) with the link to your Figma or Lucidchart wireframe.
 - Your presentation slides (a PDF or the slide file), for the live presentation where every member speaks.
-- The proposal and the design plan are submitted earlier, by their own due dates, as described above. The proposal is a text document sent by e-mail, and the design plan is submitted through Canvas.
+- You submit the proposal and the design plan earlier, by their own due dates, as described above: send the proposal as a text document by e-mail, and submit the design plan through Canvas.
 - Do not include: compiled files, caches, virtual environments, IDE or operating system files, large downloaded data, old copies, or API keys and other secrets. Add a `.gitignore` file that excludes these.

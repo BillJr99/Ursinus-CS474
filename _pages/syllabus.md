@@ -119,13 +119,13 @@ goals:
 
 grade_breakdown:
 - category: "Homework Assignments"
-  weight: "36%"
+  weight: "35%"
 - category: "Reading Reflective Journals"
-  weight: "18%"
+  weight: "15%"
 - category: "Final Project"
-  weight: "18%"
+  weight: "20%"
 - category: "Research Report"
-  weight: "18%"
+  weight: "20%"
 - category: "On-Time Submissions"
   weight: "10%"
 

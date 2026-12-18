@@ -27,7 +27,7 @@ info:
       preemerging: "Not discussed."
       beginning: "Terms are used without examples."
       progressing: "Affordances and signifiers are identified for some interactions."
-      proficient: "Affordances and signifiers are identified for each main interaction and explain what tells the user what to do."
+      proficient: "Each main interaction has its affordances and signifiers identified, and the plan says what tells the user what to do."
     - weight: 7
       description: "Modalities"
       preemerging: "Not discussed."
@@ -48,10 +48,10 @@ info:
       proficient: "A Figma or Lucidchart wireframe covers every main screen, and its link opens."
     - weight: 10
       description: "Prototype shown to a stakeholder, with feedback"
-      preemerging: "No prototype was shown."
-      beginning: "A prototype was shown but no feedback was recorded."
-      progressing: "Feedback from a stakeholder is recorded with few details."
-      proficient: "The wireframe and prototype were shown to a stakeholder, and their feedback is documented in detail."
+      preemerging: "You did not show a prototype to a stakeholder."
+      beginning: "You showed a prototype but recorded no feedback."
+      progressing: "You recorded a stakeholder's feedback, with few details."
+      proficient: "You showed the wireframe and prototype to a stakeholder and documented their feedback in detail."
     - weight: 8
       description: "Revisions based on feedback"
       preemerging: "No revisions are reported."
@@ -67,9 +67,9 @@ info:
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, or the wrong file type."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, or the wrong file type."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login."
-      proficient: "Submitted once through Canvas as a PDF with its LaTeX source, with the wireframe link in the document; every link opens without a login request; every team member is named."
+      proficient: "Submitted once through Canvas as a PDF with its LaTeX source, with the wireframe link in the document. Every link opens without a login request, and the plan names every team member."
     - weight: 5
       description: "Documentation"
       preemerging: "The plan has no explanation of its sections."
@@ -85,21 +85,21 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes build output, large downloaded files, credentials, or several old copies."
-      beginning: "Several unneeded items: LaTeX build files, IDE or operating system files, or old versions."
+      beginning: "Three or more unneeded items: LaTeX build files, IDE or operating system files, or old versions."
       progressing: "One or two stray items, such as a .DS_Store file or a leftover draft."
       proficient: "Only the required items are included: no build files, IDE or operating system files, old copies, or secrets."
     - weight: 4
       description: "Organization"
-      preemerging: "Everything is in one unlabeled pile."
-      beginning: "Some structure, but the sections are out of order or formatting changes throughout."
-      progressing: "A clear layout with one or two inconsistencies."
+      preemerging: "All content is in one block with no section headings."
+      beginning: "Sections exist but are out of order, or formatting differs from section to section."
+      progressing: "Sections follow the order requirements, workflow, affordances and signifiers, modalities, testing, feedback and revisions, with one or two slips in formatting."
       proficient: "The plan follows the order requirements, workflow, affordances and signifiers, modalities, testing, feedback and revisions, with consistent formatting."
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
 
 tags:
   - project

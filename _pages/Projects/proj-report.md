@@ -91,7 +91,7 @@ info:
       preemerging: "No synthesis."
       beginning: "Papers are summarized one after another, with no common thread."
       progressing: "Papers are connected to the thesis in places."
-      proficient: "A section synthesizes the papers into a cohesive message that supports the thesis, with agreements and conflicts noted."
+      proficient: "A section synthesizes the papers into one message that supports the thesis, and notes where the papers agree and conflict."
     - weight: 7
       description: "State of the art"
       preemerging: "No summary of the field."
@@ -102,7 +102,7 @@ info:
       description: "Future work"
       preemerging: "No future work."
       beginning: "Future work is a list of generic ideas."
-      progressing: "A vision for the field is given, but is weakly tied to the references."
+      progressing: "A vision for the field is given, but it connects to the references in only one or two places."
       proficient: "A Future Work section states your vision for the field and what the papers leave open."
     - weight: 3
       description: "Conclusion"
@@ -118,7 +118,7 @@ info:
       proficient: "A BibTeX bibliography is used and every reference is cited in the text with complete entries."
     - weight: 3
       description: "LaTeX academic format"
-      preemerging: "Not in LaTeX or in a journal format."
+      preemerging: "Not in LaTeX, and not in a journal format."
       beginning: "In LaTeX but without journal structure."
       progressing: "Mostly follows the example papers, with formatting problems."
       proficient: "In LaTeX academic format with the sections of the example papers."
@@ -127,7 +127,7 @@ info:
       preemerging: "No presentation is submitted or given."
       beginning: "The presentation does not summarize the paper, or exceeds time greatly."
       progressing: "A presentation summarizes the paper, with timing or clarity problems."
-      proficient: "A 10-minute presentation summarizing the paper was submitted with the report and presented to the class."
+      proficient: "You submitted a 10-minute presentation that summarizes the paper, along with the report, and presented it to the class."
     - weight: 4
       description: "Submitted on time"
       preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
@@ -137,14 +137,14 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the place the directions give: the report PDF with its LaTeX source, and the presentation, submitted together; every link opens without a login request; the author (or every team member) is named."
+      proficient: "Submitted once, in the place the directions give: the report PDF with its LaTeX source, and the presentation, submitted together. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
       description: "Documentation"
       preemerging: "No bibliography and no attributions."
       beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
-      progressing: "The documentation covers your references with complete BibTeX entries, instructions to build the paper from its source, and attributions for figures taken from other sources with one gap, and comments or explanations are present at most non-obvious points."
+      progressing: "The documentation covers your references with complete BibTeX entries, instructions to build the paper from its source, and attributions for figures taken from other sources with one gap, and comments or explanations explain most non-obvious points."
       proficient: "The documentation covers your references with complete BibTeX entries, instructions to build the paper from its source, and attributions for figures taken from other sources; comments and explanations say why, not just what; a grader can run or follow the work from the documentation alone."
     - weight: 3
       description: "All required files included"
@@ -155,21 +155,21 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes LaTeX build files (.aux, .log), a copy of each paper, large downloaded data, API keys or other credentials, or several old copies."
-      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      beginning: "Three or more unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
       description: "Organization"
-      preemerging: "Everything is in one unlabeled pile, with no folder structure and no way to tell one part of the work from another."
-      beginning: "Some structure, but report, source, bibliography and slides are mixed together, or the layout and formatting change from file to file."
-      progressing: "A clear layout with one or two inconsistencies in folder structure or formatting."
-      proficient: "A clear layout (report, source, bibliography and slides each in an obvious place), the parts appear in a logical order, and formatting is consistent."
+      preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
+      beginning: "Folders exist, but report, source, bibliography and slides are mixed together, or formatting differs from file to file."
+      progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
+      proficient: "report, source, bibliography and slides each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

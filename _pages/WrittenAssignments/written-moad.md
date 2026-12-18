@@ -48,7 +48,7 @@ info:
       preemerging: "No specifics from the video appear."
       beginning: "Answers are general and could be written without watching the video."
       progressing: "Answers cite a few specifics from the video."
-      proficient: "Answers cite specific moments or features from the video and are thoughtful enough to prepare you for class discussion."
+      proficient: "Answers cite specific moments or features from the video and give reasons, not only facts."
     - weight: 6
       description: "Submitted on time"
       preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
@@ -58,9 +58,9 @@ info:
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, as a document or PDF through the place the directions give; no README is required; every link opens without a login request; the author (or every team member) is named."
+      proficient: "Submitted once, as a document or PDF through the place the directions give; no README is required. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
       description: "Documentation: sources and attributions"
       preemerging: "Quotes or ideas from other sources are not attributed."
@@ -76,7 +76,7 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes a draft copy or notes file, large downloaded data, API keys or other credentials, or several old copies."
-      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      beginning: "Three or more unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 4
@@ -87,10 +87,10 @@ info:
       proficient: "Each answer is labeled with its question number, in order, in complete sentences and consistent formatting."
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
 
 tags:
   - interfaces

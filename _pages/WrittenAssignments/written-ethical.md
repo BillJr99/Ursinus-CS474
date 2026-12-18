@@ -32,7 +32,7 @@ info:
       preemerging: "Responsibilities are not discussed."
       beginning: "Responsibilities are named without a link to the case."
       progressing: "The responsibilities of most characters are discussed, with limited reasons."
-      proficient: "The professional responsibilities of each character are discussed and tied to specific choices in the case, including appropriate use of data."
+      proficient: "The professional responsibilities of each character are discussed and tied to specific choices in the case, including what use of the data is acceptable."
     - weight: 8
       description: "Presentation of 5 to 10 minutes"
       preemerging: "No presentation is given, or it is under 3 minutes."
@@ -66,9 +66,9 @@ info:
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
-      beginning: "Submitted in the right place, but the grader had to work around a problem: a broken link, a second copy, the wrong file type, or the wrong folder."
+      beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the place the directions give: the writeup uploaded once with every team member named, and the reflection as a comment on the submission page; every link opens without a login request; the author (or every team member) is named."
+      proficient: "Submitted once, in the place the directions give: the writeup uploaded once with every team member named, and the reflection as a comment on the submission page. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 4
       description: "Documentation: sources and attributions"
       preemerging: "Claims from the case or elsewhere are not attributed."
@@ -84,7 +84,7 @@ info:
     - weight: 3
       description: "Nothing extraneous"
       preemerging: "The submission includes a draft copy or case PDF, large downloaded data, API keys or other credentials, or several old copies."
-      beginning: "Several unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
+      beginning: "Three or more unneeded items: compiled files, cache folders, IDE or operating system files, or duplicate and old versions."
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 4
@@ -95,10 +95,10 @@ info:
       proficient: "Sections appear in order (summary, answers, moderating questions) with consistent formatting."
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not say what they hold, and any names the assignment specifies are ignored."
-      beginning: "Some names follow what the assignment specifies, but many others do not say what they hold, or no convention is visible."
-      progressing: "Names the assignment specifies are used; all other names follow a reasonable convention, with a few lapses."
-      proficient: "Names the assignment specifies are used exactly; all other names follow a reasonable convention of your choosing, applied consistently, and say what each item is."
+      preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
+      beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
+      progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
+      proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
 
 tags:
   - ethics
@@ -121,7 +121,7 @@ Here are the cases \[[^1]\] (you may also, with instructor approval, choose one 
 This assignment does not have a programming component; instead, you should develop a brief (5-10 minute) discussion summarizing your case study and your thoughts on the professional responsibilities held by the characters involved.  Answer the questions from the case study, but don't reveal them in your presentation; instead, you will help moderate the class discussion on all of these cases.
 
 ## What to Turn In
-Submit through Canvas, once per team, with every team member named. You should submit your writeup of your ethical case that summarizes your assigned case(s) and that answers the questions within the case.  In addition, you should prepare moderating questions to help start and guide a class discussion: these bullet questions and topics (at least 3), and your initial thoughts on each, should be included in your writeup at the end.
+Submit through Canvas, once per team, with every team member named. Your writeup should summarize your assigned case(s) and answer the questions within the case.  Also prepare moderating questions to help start and guide a class discussion: these bullet questions and topics (at least 3), and your initial thoughts on each, should be included in your writeup at the end.
 
 Following the group discussion, please submit a paragraph reflection (as a comment on the submission page) in which you discuss your engagement with the class in the discussion.  Specifically, how did you bring yourself to the discussion, and how well prepared did you feel to contribute to conversations and to start new discussion points?  How did you contribute to the class' learning?
 
