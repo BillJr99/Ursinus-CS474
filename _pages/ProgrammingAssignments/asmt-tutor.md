@@ -136,47 +136,46 @@ tags:
 ---
 ## Purpose, Task, and Criteria
 
-**Purpose.**  This assignment asks you to *apply* the psychology we have been studying - triggers, action, variable reward, and investment from Eyal's Hooked model - to a system whose engagement loop serves the user's own goals (learning) rather than exploiting them.  You will practice designing an engagement loop deliberately, measuring engagement empirically, and reflecting on the ethical line between motivating and manipulating.
+**Purpose.** We have spent weeks on the psychology of engagement: triggers, action, variable reward, and the investment that brings a user back. This assignment asks you to put that psychology to work for the user's own goal. You will build a tutor that keeps a learner going because the learner wants to, not because the app nags them.
 
-**Task.**  Build an online tutoring system in the subject of your choice, structured around the Hooked model, and measure how long test users stay engaged.  Accompany the program with a LaTeX design report documenting your strategic use of each psychological mechanism, your stakeholder testing, and your revisions.
+**Task.** Build an online tutoring system for a subject you choose, shaped around the Hooked model, and measure how long test users stay with it. Write a LaTeX design report that explains where each psychological mechanism lives in your system, what your testers did, and what you changed as a result.
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission has an identifiable trigger-action-reward-investment loop you can point to in the running program, a first-time user who reaches an early success without coaching, and timed test sessions documented in the report.  The milestones at the end of this page describe what should be working at each checkpoint.
+**Criteria.** The rubric above lists every item. In short: a strong submission has a trigger-action-reward-investment loop you can point to in the running program, a first-time user who reaches an early success without coaching, and timed test sessions documented in the report.
 
+Pick one subject. These are examples, not a menu you must copy:
 
-In this assignment, you will develop a habit-leveraging online tutoring system.  You may choose your tutoring subject from this non-exhaustive list of possibilities:
+- A tutor for students in an introductory Java course.
+- A video game that teaches without text-based signifier instructions.
+- Learning another language.
 
-- A tutor for Introduction to Java students
-- A video game that does not feature text-based signifier instructions
-- Learning another language
+Use the triggers from Nir Eyal's *Hooked* and say in your report which one each feature implements. Test the program with classmates and time how long they keep going.
 
-Utilize the psychological triggers in the Nir Eyal book Hooked to develop your system, and document your strategic approach.  Test your program with classmates and time how long they are incentivized to remain in the system.
+Run it with classmates before you polish anything. Watch how they use it. When they get stuck, do not help them out of it: that stumble is often an ambiguity in your design, and it is the most useful feedback you will get. Ask for their thoughts at the end and fold what they say into your revisions.
 
-I strongly recommend running your program with your classmates to obtain feedback.  Pay particular attention to the way in which they use the program, and look for "mistakes" that they make along the way.  Don't tell them anything, but consider instead that these "mistakes" may be ambiguities in your program that you can address.  Obtain feedback from them at the end, and document and consider it in any revisions you might make.
-
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward.
 
 ## Getting Started
 
-Design the psychology first; the code follows from it:
+Design the psychology first, then write the code:
 
-1. **Map the Hooked loop on paper.**  For your chosen subject, write one sentence for each stage: What *trigger* brings the learner back (and is it external or internal)?  What is the smallest *action* they take?  What is *variably rewarding* about the feedback (vary the reward, not just the schedule - consider rewards of the tribe, the hunt, and the self)?  What *investment* do they make that improves the next session?  This table goes straight into your design report.
-2. **Build a content bank.**  A dozen questions/exercises with answers, difficulty levels, and encouraging feedback messages - a simple list of dictionaries or a JSON file is fine.  Design so adding content is trivial.
-3. **Build the plain loop first.**  Present an exercise, accept an answer, give feedback, repeat.  No psychology yet - just a working tutor with a clear, friendly interface (this is also your Human-Centric Design foundation).
-4. **Layer in the mechanisms one at a time.**  Add streaks or progress that persists between runs (investment), variable praise/bonus challenges (variable reward), and a session-start hook that references the user's past progress (trigger).  Adding them one at a time lets you say in your report what each one changed.
-5. **Time your testers.**  Recruit classmates, start a timer when they begin, and note when (and why) they choose to stop.  Their engagement duration is your primary measurement; their confusion is your primary design feedback.
+1. **Map the Hooked loop on paper.** For your subject, write one sentence per stage. What trigger brings the learner back, and is it external or internal? What is the smallest action they take? What is variably rewarding about the feedback? Vary the reward itself, not just the schedule: consider rewards of the tribe, the hunt, and the self. What investment do they make that makes the next session better? This table goes straight into your report.
+2. **Build a content bank.** A dozen exercises with answers, difficulty levels, and encouraging feedback messages. A list of dictionaries or a JSON file is fine. Make adding content trivial.
+3. **Build the plain loop first.** Present an exercise, take an answer, give feedback, repeat. No psychology yet. You want a working tutor with a clear, friendly interface, and this is also your human-centric design foundation.
+4. **Layer in the mechanisms one at a time.** Add streaks or progress that survives between runs (investment), variable praise or bonus challenges (variable reward), and a session-start hook that references the learner's past progress (trigger). One at a time, so your report can say what each one changed.
+5. **Time your testers.** Recruit classmates, start a timer when they begin, and note when they stop and why. Their engagement time is your main measurement. Their confusion is your main design feedback.
 
 ## Milestones
 
-- **Checkpoint 1 (end of the first few days): the design exists.**  Subject chosen, Hooked-loop table written, content bank drafted, and interface sketched.  You can explain to a classmate exactly which feature will implement which psychological mechanism.
-- **Checkpoint 2 (roughly halfway): the plain tutor works.**  A user can complete a full practice session - exercises presented, answers checked, feedback given - and their progress persists between runs.
-- **Checkpoint 3 (several days before the deadline): the engagement loop works.**  Triggers, variable rewards, and investment are all implemented and observable in a session.  You have timed at least two classmates using the system, documented and acted on their feedback, and drafted the design report including your ethical reflection on where motivation would shade into manipulation.
+- **Checkpoint 1 (end of the first few days): the design exists.** Subject chosen, Hooked-loop table written, content bank drafted, interface sketched. You can explain to a classmate which feature implements which mechanism.
+- **Checkpoint 2 (about halfway): the plain tutor works.** A user can finish a full practice session, with exercises presented, answers checked, and feedback given, and their progress persists between runs.
+- **Checkpoint 3 (several days before the deadline): the loop works.** Trigger, variable reward, and investment are all in place and visible in a session. You have timed at least two classmates, documented what they did, and drafted the report, including your ethical reflection on where motivation would shade into manipulation.
 
 ## What to Turn In
 
-- Naming: name files clearly and use the same convention throughout.
+- Name files clearly and use the same convention throughout. This assignment does not require fixed file names; a convention of your own, applied consistently, is fine.
 - Your program's source code (`.py` files), with comments that explain why, not just what.
-- Your content bank file (the exercises, answers and feedback messages).
-- `README.md`: your chosen subject, how to install and run the tutor, and how to add content to the content bank.
-- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your Hooked-loop table, the strategic use of each psychological mechanism, your timed tester sessions, revisions, and your ethical reflection on where motivation shades into manipulation.
-- Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
-- Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+- Your content bank: the exercises, answers, and feedback messages.
+- `README.md`: your subject, how to install and run the tutor, and how to add content.
+- Your design report as a PDF and its LaTeX source (`.tex` and any figures): the Hooked-loop table, where each mechanism lives, your timed sessions, your revisions, and your ethical reflection.
+- Do not include: compiled files, `__pycache__` folders, virtual environments, IDE or operating system files (`.idea`, `.vscode`, `.DS_Store`), large downloads, old copies, or API keys and other secrets. For a repository submission, add a `.gitignore` that excludes them.
+- Submit through Canvas, as a link to your GitHub repository (check that it opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
