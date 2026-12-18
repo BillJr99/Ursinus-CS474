@@ -7,6 +7,7 @@ title: "CS474: Human Computer Interaction - Eye Tracking"
 info:
   coursenum: CS474
   points: 100
+  purpose: "Eye tracking is noisy and sensitive to calibration, and that makes it a good teacher. You will design feedback loops, so the user can tell the system sees their gaze. You will choose and tune thresholds. And you will test your design on real people and write down what you learn, as in every assignment this term. Gaze interfaces are also real assistive technology, so this is accessibility engineering, not a demo."
   goals:
     - To write a program that uses eye tracking for engagement
     - To consider the affordances and signifiers necessary to implement a voice system
@@ -26,7 +27,7 @@ info:
         one: "No questions or notes."
         two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
+      - description: "On time"
         one: "Submitted after the draft deadline closed, or not submitted."
         two: "Submitted 1 or more days late, so the late penalty applies."
         three: "Submitted on or before the due date and time."
@@ -106,10 +107,10 @@ info:
       progressing: "Code is split into functions whose names say what they do, and it mostly follows the style guide, with a few lapses."
       proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
-      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
-      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
+      progressing: "Submitted up to one day late. One late penalty applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"
@@ -118,7 +119,7 @@ info:
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
       proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
-      description: "Documentation"
+      description: "Documented"
       preemerging: "No README and few or no comments in the code."
       beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
       progressing: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks with one gap, and comments or explanations explain most non-obvious points."
@@ -136,13 +137,13 @@ info:
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
-      description: "Organization"
+      description: "Well organized"
       preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
       beginning: "Folders exist, but source code, data, report and README are mixed together, or formatting differs from file to file."
       progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
       proficient: "source code, data, report and README each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 3
-      description: "Naming"
+      description: "Properly named"
       preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
       beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
       progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
@@ -167,28 +168,25 @@ tags:
   - eyetracking
   
 ---
-## Purpose, Task, and Criteria
+## What to Do
 
-**Purpose.**  This assignment gives you hands-on experience with a noisy, calibration-sensitive input modality.  You will practice designing feedback loops (how does the user know the system sees their gaze?), choosing and tuning thresholds, and - as with every assignment in this course - testing your design on real people and documenting what you learn.  Gaze interfaces are also a genuine assistive technology, so this is accessibility engineering, not just a demo.
+Pick one of the two problems below and build it in Python with the OpenCV and dlib eye tracking example from the class activity. It runs on eye movement alone, with no keyboard or mouse, and comes with a LaTeX design report on your design and your stakeholder testing.
 
-**Task.**  Choose one of the two problems below and implement it in Python using the OpenCV/dlib eye tracking example from the class activity, operated by eye movement alone (no keyboard or mouse), with a LaTeX design report documenting your design and stakeholder testing.
+Start from [the Eye Tracking]({{ site.baseurl }}/Activities/EyeTracking) program we explored in class. Then solve one of these:
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission lets a first-time user make selections with their eyes, shows them clearly when a selection is registering, tolerates misdetections without derailing, and documents a tester's session.  The milestones at the end of this page describe what should be working at each checkpoint.
+- **Message dictation.** Show words on the screen and let the user pick one by looking at it for a moment. From the word they pick, use a dictionary to choose words that could follow it. When they look at a punctuation mark, such as a period, the sentence ends and is read aloud.
+- **A color-word game.** Show words that name colors, each printed in a different color than its text (the word RED in blue, for example), with one exception where they match. Award points inversely to how long the user took to fixate on the matching word.
 
+Your solution runs on eye tracking alone. Do not use the keyboard or mouse, but you may show information on the screen.
 
-In this assignment, you will incorporate [the Eye Tracking]({{ site.baseurl }}/Activities/EyeTracking) program we explored in class into a user application.  Specifically, you will write a program to solve one of two problems:
+Draw a flowchart before you write code. It should show what, how, and when you get feedback from the user at each step. The goal is a smooth experience with no keyboard or mouse. Keep these questions in mind and answer them in your report:
 
-- Message Dictation with Eye Tracking: display words on the screen and allow a user to select one by looking at it for some period of time.  Based on the word selected, use a dictionary structure to select a number of appropriate words that could follow that word.  When the user looks at a punctuation mark (for example, a period), the sentence is ended and read aloud via text to speech.
-- A game in which words that represent colors are displayed on-screen.  Each word is displayed in a color other than the text of the word (for example, the word RED would appear in blue), except for one word which will match.  Give the user points inversely proportional to the time it took to fixate on the word that correctly matches its color.
+- How do you tell the user you are ready for a response? What clear, short prompts will you give at each point?
+- How do you show that a choice was right or wrong? How do you confirm their action?
 
-Your solution should utilize only eye tracking.  In other words, the keyboard and mouse should not be utilized; however, you can display information on the screen.  Careful consideration should be given to the workflow of the use case: I suggest creating a flowchart prior to implementing your solution that describes what, how, and when you will obtain feedback from the user at each step in your program.  The goal is to create a seamless experience for the user without requiring a keyboard or mouse.  Specifically, there are a few considerations that you should keep in mind and document:
+Run the program with classmates before you polish it. Watch how they use it. When they stumble, do not rescue them: the stumble is often an ambiguity in your design, and it is the best feedback you will get. Ask what they thought at the end, and fold it into your revisions.
 
-- How will you indicate to the user that you are ready for some kind of response?  What clear, consise prompts would you give to the user at particular points in the program?
-- How will you indicate correctness or incorrectness to the user?  How will you verify their actions?
-
-I strongly recommend running your program with your classmates to obtain feedback.  Pay particular attention to the way in which they use the program, and look for "mistakes" that they make along the way.  Don't tell them anything, but consider instead that these "mistakes" may be ambiguities in your program that you can address.  Obtain feedback from them at the end, and document and consider it in any revisions you might make.
-
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward.
 
 ## Analyzing Eye Movements
 
@@ -417,3 +415,17 @@ Eye tracking has more moving parts than the voice assignment, so stage your work
 - Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design and flowchart, rationale, stakeholder evaluation (including your tester's session), and revisions.
 - Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
 - Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+
+## How It Is Graded
+
+The rubric at the bottom of this page lists every item. Each row has four levels, and the Proficient column describes full credit. The first-draft rubric, if there is one, scores the draft on its own. Read the Proficient column before you start, and again before you submit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- The program works with your eyes alone, with each gaze region and threshold tuned on more than one person.
+- A dwell time selects an item, and a visible cue shows the progress.
+- The user is told when to respond and whether the choice was right.
+- The design report has your flowchart, your stakeholder results and what you changed.
+- The files are named by one convention, and nothing extra (build files, secrets) is in the submission.
