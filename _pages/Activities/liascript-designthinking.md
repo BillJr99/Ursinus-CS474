@@ -19,28 +19,7 @@ Some problems have no clean answer and keep changing while you work on them. Tod
 - Apply design thinking to a wicked problem
 - Describe the difference between abductive and deductive reasoning
 
-<details><summary>Speaker notes</summary>
-
-Your final project is a wicked problem, whether or not you thought of it that way. Today we name the problem and the process, and then match both to your own work.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| VUCA | Name problems that fit the description |
-| Wicked problems | List their traits and what process they need |
-| Reasoning | Compare abductive and deductive reasoning |
-| The process | Match the five stages to your project |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## VUCA Environments
 
@@ -48,37 +27,19 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 
 **Discuss:** What kinds of problems represent VUCA environments?
 
-**Do:** Write two problems from the news or from your own life that fit.
-
-<details><summary>Speaker notes</summary>
-
-The letters stand for volatile, uncertain, complex and ambiguous. Have teams find a problem that fits each letter.
-
-</details>
-
 ## Wicked Problems
 
 <img src="https://miro.medium.com/max/700/1*jiu-XyGQth179jSKR1XW8A.png" alt="Wicked problems description from CMU Transition Design, Irwin and Kossoff, based on Rittle and Webber, 1973, via https://medium.com/age-of-awareness/facing-complexity-wicked-design-problems-ee8c71618966">
 
 **Discuss:** What are some characteristics of wicked problems, and how do these characteristics inform the types of design processes one should employ in these innovative and multidisciplinary environments?
 
-**Do:** Pick the three traits that matter most for your final project.
-
-<details><summary>Speaker notes</summary>
-
-Walk the list on the slide. Ask which traits mean you cannot solve the problem once and be done.
-
-</details>
-
 ## Abductive Reasoning
 
 **Discuss:** What is the difference between abductive reasoning and deductive reasoning? What constraints does it relax? How might abductive reasoning be helpful when forced to innovate in unknown areas?
 
-**Do:** Write one example of each from something you reasoned about this week.
-
 <details><summary>Speaker notes</summary>
 
-Deduction starts with a rule and a case. Abduction starts with a surprise and asks for the best explanation. The two readings on abduction go deeper.
+Listen for what each kind of reasoning starts from.
 
 </details>
 
@@ -89,14 +50,6 @@ Deduction starts with a rule and a case. Abduction starts with a surprise and as
 **Discuss:** What are the 5 stages in the design thinking process?
 
 **Discuss:** How have you been incorporating these throughout your project work in this class?
-
-**Do:** For each stage, write one thing your team has done or still needs to do.
-
-<details><summary>Speaker notes</summary>
-
-Your stakeholder feedback sessions are coming. Ask which stage they belong to.
-
-</details>
 
 ## Explore Further
 
@@ -114,9 +67,3 @@ Readings behind today's discussion:
 - [The Everyday Innovator Podcast Episode 135](https://productmasterynow.com/blog/tei-135-a-product-innovation-process-based-on-design-thinking-with-gordon-stannis/)
 - [Designing a 1000 Floor Elevator Interface](https://tarunchakravorty.medium.com/how-would-you-design-an-interface-for-a-1000-floor-elevator-31fbe5be6470)
 - Norman, D. - The Design of Everyday Things, Chapter 6
-
-<details><summary>Speaker notes</summary>
-
-The elevator article is a good small example of a design problem with no right answer. Read it with your team.
-
-</details>
