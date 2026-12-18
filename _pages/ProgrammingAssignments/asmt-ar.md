@@ -7,6 +7,7 @@ title: "CS474: Human Computer Interaction - Augmented Reality"
 info:
   coursenum: CS474
   points: 100
+  purpose: "Augmented reality has one defining constraint: the information appears in the user's view of the world, and it must not block that view. You will compose the computer vision building blocks (marker detection, homography, image overlay), generate visual content from live data, and check legibility and unobtrusiveness with real users."
   goals:
     - To write a program that uses augmented reality to display dynamic educational material
     - To use opencv to create a dynamic image and display it as an AR overlay
@@ -25,7 +26,7 @@ info:
         one: "No questions or notes."
         two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
+      - description: "On time"
         one: "Submitted after the draft deadline closed, or not submitted."
         two: "Submitted 1 or more days late, so the late penalty applies."
         three: "Submitted on or before the due date and time."
@@ -99,10 +100,10 @@ info:
       progressing: "Code is split into functions whose names say what they do, and it mostly follows the style guide, with a few lapses."
       proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
-      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
-      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
+      progressing: "Submitted up to one day late. One late penalty applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"
@@ -111,7 +112,7 @@ info:
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
       proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
-      description: "Documentation"
+      description: "Documented"
       preemerging: "No README and few or no comments in the code."
       beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
       progressing: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks with one gap, and comments or explanations explain most non-obvious points."
@@ -129,13 +130,13 @@ info:
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
-      description: "Organization"
+      description: "Well organized"
       preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
       beginning: "Folders exist, but source code, data, report and README are mixed together, or formatting differs from file to file."
       progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
       proficient: "source code, data, report and README each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 3
-      description: "Naming"
+      description: "Properly named"
       preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
       beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
       progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
@@ -162,23 +163,18 @@ tags:
   - eyetracking
   
 ---
-## Purpose, Task, and Criteria
+## What to Do
 
-**Purpose.**  This assignment explores the design constraint that defines augmented reality: information must be presented *in* the user's view of the world without obstructing it.  You will practice composing computer vision building blocks (marker detection, homography, image overlay), generating dynamic visual content from live data, and evaluating legibility and unobtrusiveness with real users.
+Pick one of the two problems below and build it in Python with OpenCV. Detect a marker or use a fixed anchor region, generate a dynamic information image, and warp it into the live webcam view. Write a LaTeX design report on your design rationale and your stakeholder testing.
 
-**Task.**  Choose one of the two problems below and implement it in Python with OpenCV: detect a marker (or use a fixed anchor region), generate a dynamic informational image, and warp it into the live webcam view.  Accompany the program with a LaTeX design report documenting your design rationale and stakeholder testing.
+Start from [the augmented reality](../../Activities/AugmentedReality) program we explored in class, and solve one of these:
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission overlays information that a first-time user can actually read and use, keeps tracking the marker through moderate camera motion, and documents how stakeholder feedback shaped the overlay's content and placement.  The milestones at the end of this page describe what should be working at each checkpoint.
+- Wireless hotspot locations and their relative signal strengths.
+- A scavenger hunt or capture the flag game on campus, with clues and hot and cold markers.
 
+Detect a marker on the screen. You may use a marker outside the default ArUCo dictionary, or drop the marker and overlay your information on the whole screen. Then generate a dynamic image with the information you want to show.
 
-In this assignment, you will incorporate [the augmented reality](../../Activities/AugmentedReality) program we explored in class into a user application.  Specifically, you will write a program to solve one of two problems:
-
-- Wireless hotspot locations and relative signal strengths
-- A scavanger hunt / capture the flag game on campus using clues and hot/cold markers to inform the user
-
-For your application, detect a particular marker on the screen (if you like, you can use a marker other than the default ArUCo dictionary, or overlay your information over the entire screen without a marker), and create a dynamic image to display meaningful information on the webcam overlay.
-
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward.
 
 ## Example Code for ArUCo Card Detection and Image Overlay
 
@@ -434,26 +430,34 @@ print(get_current_location())
 
 ## Getting Started
 
-Build this in three independently-testable layers:
+Build this in layers you can test on their own:
 
-1. **Run the marker detection example unmodified.**  Print your ArUCo cards (or display them on your phone), run the detection loop, and confirm the marker outlines render on the live video.  Camera, lighting, and library-version issues live here - flush them out first.
-2. **Generate your information image by itself.**  Before any AR, write the function that draws your dynamic content (WiFi signal readings, or scavenger-hunt clues and hot/cold cues) into a plain numpy/OpenCV image, and show it in its own window.  Iterate on its layout and legibility separately - text that is hard to read in a flat window will be impossible once warped onto a marker.
-3. **Wire up your data source.**  Test the WiFi signal-strength or GPS example code from this page on your machine in isolation (these are platform-dependent); fake the data with a stub if you need to keep moving.
-4. **Combine: warp your image onto the marker.**  Replace the example's static source image with your dynamically generated one.  Start with the marker flat on a desk before walking around campus.
-5. **Then walk.**  Test in real conditions - moving camera, changing light - and watch where tracking or legibility breaks down.  Those observations belong in your design report.
-
-## Milestones
-
-- **Checkpoint 1 (end of the first few days): detection works.**  The unmodified example detects your markers in live video on your machine.  You have chosen your problem and sketched what the overlay will show and where.
-- **Checkpoint 2 (roughly halfway): the pieces work separately.**  Your dynamic information image renders correctly in its own window from real (or realistically stubbed) data, and the overlay pipeline warps a static image onto the marker stably.
-- **Checkpoint 3 (several days before the deadline): the system works end-to-end.**  Your live data appears overlaid in the webcam view and updates as conditions change; a first-time user has tried it and could interpret the display; the design report is drafted.  Save the final days for tuning legibility and writing, not integration.
+1. **Run the marker detection example unmodified.** Print your ArUCo cards or show them on your phone, run the detection loop, and confirm the marker outlines appear on the live video. Camera, lighting and library version problems live here, so flush them out first.
+2. **Generate your information image by itself.** Before any AR, write the function that draws your dynamic content, such as WiFi signal readings or scavenger hunt clues with hot and cold cues, into a plain numpy/OpenCV image, and show it in its own window. Work on its layout and legibility here. Text that is hard to read in a flat window will be unreadable once it is warped onto a marker.
+3. **Wire up your data source.** Run the WiFi signal strength or GPS example from this page on your machine in isolation, since it is platform-dependent. Stub the data if you need to keep moving.
+4. **Warp your image onto the marker.** Replace the example's static source image with your generated one. Start with the marker flat on a desk before you walk around.
+5. **Then walk.** Test in real conditions with a moving camera and changing light, and watch where tracking or legibility breaks. Those observations belong in your design report.
 
 ## What to Turn In
 
-- Naming: name files clearly and use the same convention throughout.
+- Name files clearly and use the same convention throughout. This assignment does not require fixed file names; a convention of your own, applied consistently, is fine.
 - Your program's source code (`.py` files), with comments that explain why, not just what.
 - Any small file your program needs, such as the marker image you printed or a stub data file. Do not include large data.
 - `README.md`: the problem you chose (WiFi signal strength or scavenger hunt), how to install the dependencies, the exact command to run the program, and where the data comes from.
-- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design, rationale, stakeholder evaluation, and revisions.
-- Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
-- Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design, your rationale, your stakeholder evaluation, and your revisions.
+- Do not include: compiled files, `__pycache__` folders, virtual environments, IDE or operating system files (`.idea`, `.vscode`, `.DS_Store`), large downloads, old copies, or API keys and other secrets. For a repository submission, add a `.gitignore` that excludes them.
+- Submit through Canvas, as a link to your GitHub repository (check that it opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+
+## How It Is Graded
+
+The rubric at the bottom of this page lists every item. Each row has four levels, and the Proficient column describes full credit. The first-draft rubric, if there is one, scores the draft on its own. Read the Proficient column before you start, and again before you submit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- The marker is detected and tracked steadily through moderate camera motion.
+- The overlay is generated from live data, warped onto the video, and readable without blocking the view.
+- You tested in real conditions, such as a moving camera and changing light.
+- The design report has your initial design, your stakeholder results and what you changed.
+- The files are named by one convention, and nothing extra (build files, secrets) is in the submission.
