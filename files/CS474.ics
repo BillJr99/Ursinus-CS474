@@ -120,7 +120,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-044f9e04280a
 DTSTAMP:20240213T000000Z
 DTSTART;VALUE=DATE:20240213
-SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: First Notebook and Discussion Board Check Handed Out
+SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: First Check Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-044f9e04280c
 DTSTAMP:20240220T000000Z
 DTSTART;VALUE=DATE:20240220
-SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: First Notebook and Discussion Board Check Due
+SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: First Check Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -237,7 +237,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-044f9e042817
 DTSTAMP:20240402T000000Z
 DTSTART;VALUE=DATE:20240402
-SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: Second Notebook and Discussion Board Check Handed Out
+SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: Second Check Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -282,7 +282,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-044f9e04281c
 DTSTAMP:20240423T000000Z
 DTSTART;VALUE=DATE:20240423
-SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: Second Notebook and Discussion Board Check Due
+SUMMARY:CS474 Human Computer Interaction: Reading Reflective Journal: Second Check Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
