@@ -7,6 +7,7 @@ title: "CS474: Human Computer Interaction - Voice Prompts"
 info:
   coursenum: CS474
   points: 100
+  purpose: "This assignment builds three skills you will reuse all semester. You will design for a modality with no visual signifiers, so every affordance must be carried by sound and timing. You will handle the errors a probabilistic input channel produces. And you will run and document stakeholder tests of your own design. Your final project's design report is graded on these same skills."
   goals:
     - To write a program that uses voice prompts for engagement
     - To consider the affordances and signifiers necessary to implement a voice system
@@ -26,7 +27,7 @@ info:
         one: "No questions or notes."
         two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
+      - description: "On time"
         one: "Submitted after the draft deadline closed, or not submitted."
         two: "Submitted 1 or more days late, so the late penalty applies."
         three: "Submitted on or before the due date and time."
@@ -106,10 +107,10 @@ info:
       progressing: "Code is split into functions whose names say what they do, and it mostly follows the style guide, with a few lapses."
       proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
-      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
-      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
+      progressing: "Submitted up to one day late. One late penalty applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"
@@ -118,7 +119,7 @@ info:
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
       proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 5
-      description: "Documentation"
+      description: "Documented"
       preemerging: "No README and few or no comments in the code."
       beginning: "A README or write-up exists but leaves out how to install and run the work, or the comments only restate the code."
       progressing: "The documentation covers the problem you chose, how to install the dependencies, the exact command to run the program, and answers to every question the assignment asks with one gap, and comments or explanations explain most non-obvious points."
@@ -136,13 +137,13 @@ info:
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
-      description: "Organization"
+      description: "Well organized"
       preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
       beginning: "Folders exist, but source code, data, report and README are mixed together, or formatting differs from file to file."
       progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
       proficient: "source code, data, report and README each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 3
-      description: "Naming"
+      description: "Properly named"
       preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
       beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
       progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
@@ -164,30 +165,27 @@ tags:
   - voiceprompt
   
 ---
-## Purpose, Task, and Criteria
+## What to Do
 
-**Purpose.**  This assignment builds three skills you will reuse all semester: designing for a modality with *no visual signifiers* (every affordance must be communicated in sound and timing), handling the inevitable errors of a probabilistic input channel gracefully, and running and documenting stakeholder tests of your own design.  These are the same skills your final project's design report will be graded on.
+Pick one of the two problems below and build it as a voice-only Python application, starting from the speech recognition and text-to-speech example in the class activity. Write a LaTeX design report that explains your design rationale and your stakeholder testing.
 
-**Task.**  Choose one of the two problems below and implement it as a voice-only application in Python, using the speech recognition and text-to-speech example from the class activity as your starting point.  Accompany the program with a LaTeX design report documenting your design rationale and stakeholder testing.
+Start from the [Speech Recognition for Voice Prompts](../../Activities/VoicePrompt) program. Use the first version, the one that does not run a background thread, so you can keep talking to the user after each pass of speech. Then solve one of these:
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission is one where a classmate who has never seen your program can complete the task by voice alone, and your report shows how testing changed your design.  The milestones at the end of this page describe what should be working at each checkpoint along the way.
+- Find a common time to meet a group, given a text file of their weekly availabilities.
+- Run a role-playing game in a maze of connected rooms. Use a dictionary or hash table for the rooms; let players fight conflicts and collect treasure.
 
+Your solution speaks only. Text on screen is allowed if the user does not need it to operate the program.
 
-In this assignment [[^1]], you will incorporate the [Speech Recognition for Voice Prompts](../../Activities/VoicePrompt) program we explored in class into a user application.  **Be sure to use the first version of this program, which does not run a thread in the background, so that you can continue interacting with the user after processing one iteration of speech**.  Specifically, you will write a program to solve one of two problems:
+Draw a flowchart before you write code. It should show what, how, and when you get feedback from the user at each step. The goal is a smooth experience with no keyboard, mouse, or visual cues. Keep these questions in mind and answer them in your report:
 
-- Find a common time to meet with a group of people, given a text file containing their weekly availabilities
-- Play a role-playing game in which users explore a maze of connected rooms (use a dictionary or hash table structure to manage your collection of rooms), encounter conflicts, and obtain treasure
+- How do you tell the user you are ready for a response? What prompts are clear and short at each point?
+- How do you handle recognition errors? The library gives a probabilistic translation, so use it to resolve ambiguity, and re-prompt to confirm at each step, especially when confidence is low.
+- The recognizer can hear your own prompts. How do you stop that?
+- How long do you let the user speak, given what you expect them to say? Set the library's delays to match.
 
-Your solution should utilize only a voice modality.  In other words, no text should be displayed to the screen (or, if it is, it should not be relied upon by the user to operate the program).  Careful consideration should be given to the workflow of the use case: I suggest creating a flowchart prior to implementing your solution that describes what, how, and when you will obtain feedback from the user at each step in your program.  The goal is to create a seamless experience for the user without requiring a keyboard, mouse, or visual cues.  Specifically, there are a few considerations that you should keep in mind and document:
+Run the program with classmates before you polish it. Watch how they use it. When they stumble, do not rescue them: the stumble is often an ambiguity in your design, and it is the best feedback you will get. Ask what they thought at the end, and fold it into your revisions.
 
-- How will you indicate to the user that you are ready for some kind of response?  What clear, consise prompts would you give to the user at particular points in the program?
-- How will you handle speech recognition errors?  The library we are using allows for probabilistic translation, which you should use to try to automatically resolve ambiguities, but it would be good to re-prompt the user and verify information at each step (especially if the translation has a low confidence).
-- The speech recognition software might pick up its own prompts during recognition: how might you address this?
-- How should you configure the speech recognition library with appropriate delays to pick up your user's responses, given your expectation of the duration of their input?
-
-I strongly recommend running your program with your classmates to obtain feedback.  Pay particular attention to the way in which they use the program, and look for "mistakes" that they make along the way.  Don't tell them anything, but consider instead that these "mistakes" may be ambiguities in your program that you can address.  Obtain feedback from them at the end, and document and consider it in any revisions you might make.
-
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward.
 
 ## Scrutinizing the Code Example
 
@@ -279,3 +277,17 @@ Pace yourself against these checkpoints; each is an observable state of your pro
 - Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design and conversation flowchart, rationale, stakeholder evaluation, and revisions.
 - Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
 - Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+
+## How It Is Graded
+
+The rubric at the bottom of this page lists every item. Each row has four levels, and the Proficient column describes full credit. The first-draft rubric, if there is one, scores the draft on its own. Read the Proficient column before you start, and again before you submit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- The program runs end to end by voice alone, with no keyboard, mouse or screen needed.
+- Every prompt tells the user it is their turn, and a mumbled answer gets a re-prompt and a confirmation.
+- The `ask` and `confirm` helpers are used for every input, and your own prompts are not heard as answers.
+- The design report has your flowchart, your stakeholder results and what you changed.
+- The files are named by one convention, and nothing extra (build files, secrets) is in the submission.
