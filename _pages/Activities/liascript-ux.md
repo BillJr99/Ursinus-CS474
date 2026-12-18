@@ -19,28 +19,7 @@ User experience is everything a person feels and does while using a product. Tod
 - Use a storyboard to show an interaction frame by frame
 - Choose what to measure when you observe usability
 
-<details><summary>Speaker notes</summary>
-
-This is where the course moves from analyzing other people's designs to making our own. Storyboards are our first tool, because they cost nothing and let you find mistakes early.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Storyboards | Read two example storyboards |
-| Motivation | Apply the Fogg model to a notification |
-| Measuring | Pick things to measure when you watch someone use a design |
-| Mockups | Decide how a mockup could become a test |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## User Experience and Storyboarding
 
@@ -52,7 +31,7 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 
 <details><summary>Speaker notes</summary>
 
-The first picture is a finished storyboard for shopping, the second is a blank template. Draw it by hand. Stick figures are fine.
+The first picture is a finished storyboard, the second a blank template. Stick figures are fine.
 
 </details>
 
@@ -62,12 +41,6 @@ The first picture is a finished storyboard for shopping, the second is a blank t
 
 **Do:** Take one notification you received today and name its trigger, the motivation behind acting and the ability needed.
 
-<details><summary>Speaker notes</summary>
-
-We study the Fogg model properly in a few weeks. For now, treat it as three questions about any prompt.
-
-</details>
-
 ## What Would You Measure?
 
 **Discuss:** What elements (both qualitative and quantitative) might you measure if you were to observe usability?
@@ -76,7 +49,7 @@ We study the Fogg model properly in a few weeks. For now, treat it as three ques
 
 <details><summary>Speaker notes</summary>
 
-Push for both kinds. Time to finish a task is easy to count. Frustration is not, but you can still ask about it.
+Listen for both qualitative and quantitative measures.
 
 </details>
 
@@ -85,12 +58,6 @@ Push for both kinds. Time to finish a task is easy to count. Frustration is not,
 **Discuss:** How might a mockup allow one to create unit tests prior to implementing a software system?
 
 **Do:** Pick one screen from your storyboard and write one check that a finished version must pass.
-
-<details><summary>Speaker notes</summary>
-
-This ties UX to what you already know from software engineering. A mockup says what should happen, and that is enough to write the test.
-
-</details>
 
 ## Explore Further
 
@@ -104,9 +71,3 @@ Readings behind today's discussion:
 - [Intro to UX: the Norman door](https://uxdesign.cc/intro-to-ux-the-norman-door-61f8120b6086)
 - [The Formula for Phone Addiction Might Double As a Cure](https://www.wired.com/story/phone-addiction-formula/)
 - [Katiyar, S. - Storyboarding and User Interface Design](https://uxplanet.org/storyboarding-and-user-interface-design-1786723aa605)
-
-<details><summary>Speaker notes</summary>
-
-If you read one extra, make it the honeycomb. It gives you a checklist for your final project.
-
-</details>
