@@ -19,27 +19,7 @@ Good designs follow principles that people have collected over decades. Today we
 - Explain visual hierarchy and proximity
 - Use a usability heuristic to find and fix a problem in a real system
 
-<details><summary>Speaker notes</summary>
-
-We have seen many ways to go wrong. Today is the checklist of how to go right. Keep Nielsen's ten heuristics open all day.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Universal elements | Find shared design elements across systems |
-| Hierarchy and proximity | Define both terms in your own words |
-| Heuristics | Critique a system you use and fix it |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Design Principles
 
@@ -51,37 +31,13 @@ Keep the heuristics open: [Nielsen's ten usability heuristics (summary PDF)](htt
 
 **Discuss:** What universal design elements do you see in software or hardware systems?
 
-**Do:** List three elements that you expect to find in every app you use.
-
-<details><summary>Speaker notes</summary>
-
-Universal does not mean identical. It means a person who has seen one can use the next. Ask what would break if one of them moved.
-
-</details>
-
 ## Hierarchy and Proximity
 
 **Discuss:** What is meant by the term "visual hierarchy" and "proximity"?
 
-**Do:** Pick a page or screen and point to one thing that shows each.
-
-<details><summary>Speaker notes</summary>
-
-Ask for definitions in their own words, then ask them to prove it on a real screen.
-
-</details>
-
 ## Apply a Heuristic
 
 **Discuss:** Choose one of Jakob's Ten Usability Heuristics and identify a deficiency in a system you interact with regularly. Describe how to improve that system according to the heuristic(s).
-
-**Do:** Write the heuristic, the problem, and a one-sentence fix.
-
-<details><summary>Speaker notes</summary>
-
-Make sure each team picks a system they use, so they can describe it from memory. This is the skill that the design plan asks of you.
-
-</details>
 
 ## Explore Further
 
@@ -96,9 +52,3 @@ Readings behind today's discussion:
 - [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/)
 - [Evil by Design](https://evilbydesign.info/)
 - Norman, D. - The Design of Everyday Things, Chapter 3
-
-<details><summary>Speaker notes</summary>
-
-The two design systems are worth comparing when you pick the look of your final project.
-
-</details>
