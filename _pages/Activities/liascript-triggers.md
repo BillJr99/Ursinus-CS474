@@ -39,8 +39,6 @@ Work in teams. Answer each question on your own first, then compare, and choose 
 
 <img src="https://www.nirandfar.com/wp-content/uploads/2012/03/hook-model-home-1080x675.png" alt="The Hooked Model from Nir Eyal's book Hooked">
 
-<img src="https://img.ifunny.co/images/85eeee1ebb7847ba58ea9b64ff0f1f8b3019ccd9be7600a3ebed41f5bf6b3f3c_1.webp" alt="A satirical commentary on game ads in which you observe an example player failing on an easily identifiable task">
-
 **Discuss:** Why might video game companies feature ads of gameplay in which the player fails in a way that the viewer can easily identify? What is the call to action or hook in this scenario?
 
 **Discuss:** When do "freemium" applications tend to ask for microtransactions? If the user declines, what might happen instead (hint: the user can typically continue playing for free anyway)? Why is this a strategic choice?

@@ -39,11 +39,7 @@ Place Bush in time first. The picture is his memex.
 
 ## The Mother of All Demos
 
-<img src="https://blogs.commons.georgetown.edu/cctp-797-fall2013/files/2013/12/programming-the-ENIAC.jpg" alt="Two operators working on the ENIAC">
-
 <a title="SRI International, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:SRI_Computer_Mouse.jpg"><img width="512" alt="SRI Computer Mouse" src="https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/SRI_Computer_Mouse.jpg"></a>
-
-<img src="https://blogs.commons.georgetown.edu/cctp-797-fall2013/files/2013/12/Brad-Myers-HCI-Timeline.png" alt="A Timeline of University and Corporate Research Since 1965">
 
 The Mother of All Demos represented a shift from mainframe computing to personal computing directly at the terminal.
 
