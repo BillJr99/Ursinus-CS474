@@ -19,27 +19,7 @@ An interface feels intuitive when the person already knows what to do. Today we 
 - Explain how a game teaches a rule without telling you
 - Describe how practice makes an action automatic
 
-<details><summary>Speaker notes</summary>
-
-Until now we have looked at how habits are used to keep people engaged. Today we use the same tools for a good purpose.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Case study | Look at how World 1-1 teaches a player |
-| Design | Plan a platform that introduces ideas one at a time |
-| Try It | Fit a learning curve in a notebook |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Case Study: Building Intuitive Habits
 
@@ -51,7 +31,7 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 
 <details><summary>Speaker notes</summary>
 
-We met this level earlier in the term as a signifier lesson. Now it is a habit lesson: each obstacle asks for one new action, and the next obstacle asks for it again.
+We met this level earlier in the term as a signifier lesson. Now look at it as a habit lesson.
 
 </details>
 
@@ -67,12 +47,6 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 **Do:** Run the notebook and compare the curve before and after the redesign.
 
-<details><summary>Speaker notes</summary>
-
-Fast improvement early, slow improvement later. Then ask what a redesign costs people who already built the habit.
-
-</details>
-
 ## Explore Further
 
 - [Laws of UX - Jakob's Law](https://lawsofux.com/jakobs-law/) - "users spend most of their time on other sites," so matching existing habits makes a design feel intuitive.
@@ -81,9 +55,3 @@ Fast improvement early, slow improvement later. Then ask what a redesign costs p
 Readings behind today's discussion:
 
 - [What Ethics Should Guide the Use of Robots in Policing?](https://www.nytimes.com/roomfordebate/2016/07/14/what-ethics-should-guide-the-use-of-robots-in-policing)
-
-<details><summary>Speaker notes</summary>
-
-The video is the best twelve minutes on teaching by level design.
-
-</details>
