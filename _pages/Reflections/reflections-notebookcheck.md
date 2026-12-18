@@ -7,6 +7,7 @@ title: "CS474: Human Computer Interaction - Reading Reflection Notebook Check"
 info:
   coursenum: CS474
   points: 10
+  purpose: "Writing a short reflection on each reading, and answering your classmates, helps you notice what you think and hear other views."
   goals:
     - To identify the systems and devices that shaped the way that humans engage with modern technology
     - To motivate the application of human-computer interaction to our collective humanity thorugh the systems to augment the development of augmentation systems
@@ -56,10 +57,10 @@ info:
       progressing: "Some papers have notebook reflections."
       proficient: "Notebook pages for the readings add ideas that are not in your discussion posts."
     - weight: 6
-      description: "Submitted on time"
-      preemerging: "Submitted 5 or more days late, or not accepted because the deadline closed 10 days after the due date."
-      beginning: "Submitted 2 to 4 days late, so the 10% per day late penalty applies for each day."
-      progressing: "Submitted 1 day late, so one 10% late penalty applies."
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
+      progressing: "Submitted up to one day late. One late penalty applies."
       proficient: "Submitted on or before the date of the check."
     - weight: 5
       description: "Submission logistics"
@@ -68,7 +69,7 @@ info:
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
       proficient: "Submitted once, in the discussion board and the shared notebook the course uses, in the correct thread for each reading, and shown at the check. Every link opens without a login request, and the work names its author (or every team member)."
     - weight: 4
-      description: "Documentation: reading named"
+      description: "Documented: reading named"
       preemerging: "Posts do not say which reading they discuss."
       beginning: "Some posts name the reading."
       progressing: "Most posts name the reading."
@@ -86,13 +87,13 @@ info:
       progressing: "One or two stray items, such as a .DS_Store file, a __pycache__ folder, or a leftover test file."
       proficient: "Only the required items are included: no compiled files, caches, IDE or operating system files, virtual environments, large data, old copies, or secrets such as API keys."
     - weight: 3
-      description: "Organization"
+      description: "Well organized"
       preemerging: "All files are in one folder, and the grader cannot tell which file is which part of the work."
       beginning: "Folders exist, but one thread per reading, replies under the post they answer, and notebook pages in order are mixed together, or formatting differs from file to file."
       progressing: "Each part has its own place, with one or two slips in folder structure or formatting."
       proficient: "one thread per reading, replies under the post they answer, and notebook pages in order each have their own folder or file, the README says where each one is, and formatting is the same throughout."
     - weight: 4
-      description: "Naming"
+      description: "Properly named"
       preemerging: "Names do not say what they hold, and the names the assignment specifies are ignored."
       beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
       progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
@@ -103,7 +104,9 @@ tags:
   
 ---
 
-On the discussion threads, write a brief reflection on each reading assigned in the course.  If you are the first to post a reflection, give the thread a title that matches the title of the reading article.  You should also continue the discussion by responding in a thoughtful and respectful way to posts that others have made.  Raise points of agreement and feel free to present differing perspectives: remember that it is the diversity of stakeholder inputs that enables a comprehensive human experience.
+## What to Do
+
+On the discussion threads, write a brief reflection on each reading assigned in the course. If you are the first to post a reflection, give the thread a title that matches the title of the reading article. You should also continue the discussion by responding in a thoughtful and respectful way to posts that others have made. Raise points of agreement and feel free to present differing perspectives: remember that it is the diversity of stakeholder inputs that enables a comprehensive human experience.
 
 You may include any private reflections in your notebook.
 
@@ -113,3 +116,15 @@ There are no files to upload. You are checked on your work in two places:
 
 - Your posts on the course discussion board: one thread for each assigned reading, with a reflection, and replies to your classmates. If you are the first to post for a reading, give the thread a title that matches the title of the article.
 - Your class notebook pages, which you show at the check in class. Your private reflections stay in the notebook.
+
+## How It Is Graded
+
+The rubric at the bottom of this page scores your posts, your replies, your tone and your notebook, plus the standard rows for submitting. The Proficient column describes full credit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- You posted a reflection on every assigned reading, with a title that matches the article if you posted first.
+- You replied to classmates with respect and with your own view.
+- Your notebook pages are ready to show at the check in class.
