@@ -19,28 +19,7 @@ Every designer has blind spots. Today we look at where they come from, how to me
 - Name methods to reduce those blind spots
 - Compute basic fairness measures on a dataset
 
-<details><summary>Speaker notes</summary>
-
-Bias is easy to agree with in the abstract and hard to see in our own work. We begin with a puzzle that shows how a reasonable mind can miss the obvious.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Unconscious bias | Work the surgeon puzzle and discuss where bias comes from |
-| AI and groups | Think about what a trained system learns about people |
-| Mitigation | Plan what to do about blind spots you cannot name |
-| Try It | Measure bias in a notebook |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Unconscious Bias
 
@@ -48,11 +27,9 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 
 **Discuss:** Can you think of examples of unconscious bias that are beneficial from an evolutionary perspective?
 
-**Do:** Read the slide and write down your first reaction before you discuss it.
-
 <details><summary>Speaker notes</summary>
 
-Give people a moment with the slide before anyone says anything. Then ask what assumption they made and where it came from. The BBC link has the story.
+Give people a moment with the slide before anyone speaks. Then ask what they assumed and where it came from.
 
 </details>
 
@@ -60,23 +37,13 @@ Give people a moment with the slide before anyone says anything. Then ask what a
 
 **Discuss:** How might AI be trained to recognize certain groups of people, and what real-world consequences can you think of?
 
-**Do:** List one group a system could be trained on poorly, and one consequence.
-
-<details><summary>Speaker notes</summary>
-
-A model learns from the examples it is given. Ask who is missing from the examples, and who pays for the gap.
-
-</details>
-
 ## Reducing Blind Spots
 
 **Discuss:** What can we do to mitigate our unconscious bias, given that we can't necessarily identify them all specifically?
 
-**Do:** Write three habits a design team could adopt, such as a step in their process.
-
 <details><summary>Speaker notes</summary>
 
-You cannot fix a bias you cannot name, so look for methods that work without naming it: different people reviewing, testing with many users and checking outcomes by group.
+Listen for methods that work without naming the bias.
 
 </details>
 
@@ -92,12 +59,6 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 **Do:** Run the notebook and find the group with the lower selection rate.
 
-<details><summary>Speaker notes</summary>
-
-Numbers do not settle the argument, but they give it something to stand on. Notice that removing the group column does not remove the problem.
-
-</details>
-
 ## Explore Further
 
 - [ProPublica - Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing) - an investigation of the COMPAS risk tool, where two fairness definitions in the notebook mathematically conflict.
@@ -108,9 +69,3 @@ Readings behind today's discussion:
 
 - [The Bias Blind Spot and Unconscious Bias in Design](https://www.interaction-design.org/literature/article/the-bias-blind-spot-and-unconscious-bias-in-design)
 - [Color blind? Artificial intelligence could improve the treatment of breast cancer, but there are worries it might worsen disparities](https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=96716b03-dbbf-43e2-988d-5905d1a1167c&appid=1165)
-
-<details><summary>Speaker notes</summary>
-
-Start with Gender Shades. It is short, visual and hard to argue with.
-
-</details>
