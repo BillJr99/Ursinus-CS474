@@ -164,21 +164,20 @@ tags:
 ---
 ## Purpose, Task, and Criteria
 
-**Purpose.**  This assignment explores the design constraint that defines augmented reality: information must be presented *in* the user's view of the world without obstructing it.  You will practice composing computer vision building blocks (marker detection, homography, image overlay), generating dynamic visual content from live data, and evaluating legibility and unobtrusiveness with real users.
+**Purpose.** Augmented reality has one defining constraint: the information appears in the user's view of the world, and it must not block that view. You will compose the computer vision building blocks (marker detection, homography, image overlay), generate visual content from live data, and check legibility and unobtrusiveness with real users.
 
-**Task.**  Choose one of the two problems below and implement it in Python with OpenCV: detect a marker (or use a fixed anchor region), generate a dynamic informational image, and warp it into the live webcam view.  Accompany the program with a LaTeX design report documenting your design rationale and stakeholder testing.
+**Task.** Pick one of the two problems below and build it in Python with OpenCV. Detect a marker or use a fixed anchor region, generate a dynamic information image, and warp it into the live webcam view. Write a LaTeX design report on your design rationale and your stakeholder testing.
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission overlays information that a first-time user can actually read and use, keeps tracking the marker through moderate camera motion, and documents how stakeholder feedback shaped the overlay's content and placement.  The milestones at the end of this page describe what should be working at each checkpoint.
+**Criteria.** The rubric above lists every item. In short: a strong submission overlays information a first-time user can read and use, keeps tracking the marker through moderate camera motion, and documents how stakeholder feedback shaped the overlay's content and placement.
 
+Start from [the augmented reality](../../Activities/AugmentedReality) program we explored in class, and solve one of these:
 
-In this assignment, you will incorporate [the augmented reality](../../Activities/AugmentedReality) program we explored in class into a user application.  Specifically, you will write a program to solve one of two problems:
+- Wireless hotspot locations and their relative signal strengths.
+- A scavenger hunt or capture the flag game on campus, with clues and hot and cold markers.
 
-- Wireless hotspot locations and relative signal strengths
-- A scavanger hunt / capture the flag game on campus using clues and hot/cold markers to inform the user
+Detect a marker on the screen. You may use a marker outside the default ArUCo dictionary, or drop the marker and overlay your information on the whole screen. Then generate a dynamic image with the information you want to show.
 
-For your application, detect a particular marker on the screen (if you like, you can use a marker other than the default ArUCo dictionary, or overlay your information over the entire screen without a marker), and create a dynamic image to display meaningful information on the webcam overlay.
-
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward.
 
 ## Example Code for ArUCo Card Detection and Image Overlay
 
@@ -434,19 +433,13 @@ print(get_current_location())
 
 ## Getting Started
 
-Build this in three independently-testable layers:
+Build this in layers you can test on their own:
 
-1. **Run the marker detection example unmodified.**  Print your ArUCo cards (or display them on your phone), run the detection loop, and confirm the marker outlines render on the live video.  Camera, lighting, and library-version issues live here - flush them out first.
-2. **Generate your information image by itself.**  Before any AR, write the function that draws your dynamic content (WiFi signal readings, or scavenger-hunt clues and hot/cold cues) into a plain numpy/OpenCV image, and show it in its own window.  Iterate on its layout and legibility separately - text that is hard to read in a flat window will be impossible once warped onto a marker.
-3. **Wire up your data source.**  Test the WiFi signal-strength or GPS example code from this page on your machine in isolation (these are platform-dependent); fake the data with a stub if you need to keep moving.
-4. **Combine: warp your image onto the marker.**  Replace the example's static source image with your dynamically generated one.  Start with the marker flat on a desk before walking around campus.
-5. **Then walk.**  Test in real conditions - moving camera, changing light - and watch where tracking or legibility breaks down.  Those observations belong in your design report.
-
-## Milestones
-
-- **Checkpoint 1 (end of the first few days): detection works.**  The unmodified example detects your markers in live video on your machine.  You have chosen your problem and sketched what the overlay will show and where.
-- **Checkpoint 2 (roughly halfway): the pieces work separately.**  Your dynamic information image renders correctly in its own window from real (or realistically stubbed) data, and the overlay pipeline warps a static image onto the marker stably.
-- **Checkpoint 3 (several days before the deadline): the system works end-to-end.**  Your live data appears overlaid in the webcam view and updates as conditions change; a first-time user has tried it and could interpret the display; the design report is drafted.  Save the final days for tuning legibility and writing, not integration.
+1. **Run the marker detection example unmodified.** Print your ArUCo cards or show them on your phone, run the detection loop, and confirm the marker outlines appear on the live video. Camera, lighting and library version problems live here, so flush them out first.
+2. **Generate your information image by itself.** Before any AR, write the function that draws your dynamic content, such as WiFi signal readings or scavenger hunt clues with hot and cold cues, into a plain numpy/OpenCV image, and show it in its own window. Work on its layout and legibility here. Text that is hard to read in a flat window will be unreadable once it is warped onto a marker.
+3. **Wire up your data source.** Run the WiFi signal strength or GPS example from this page on your machine in isolation, since it is platform-dependent. Stub the data if you need to keep moving.
+4. **Warp your image onto the marker.** Replace the example's static source image with your generated one. Start with the marker flat on a desk before you walk around.
+5. **Then walk.** Test in real conditions with a moving camera and changing light, and watch where tracking or legibility breaks. Those observations belong in your design report.
 
 ## What to Turn In
 
@@ -457,3 +450,12 @@ Build this in three independently-testable layers:
 - Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design, rationale, stakeholder evaluation, and revisions.
 - Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
 - Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+## What to Turn In
+
+- Name files clearly and use the same convention throughout. This assignment does not require fixed file names; a convention of your own, applied consistently, is fine.
+- Your program's source code (`.py` files), with comments that explain why, not just what.
+- Any small file your program needs, such as the marker image you printed or a stub data file. Do not include large data.
+- `README.md`: the problem you chose (WiFi signal strength or scavenger hunt), how to install the dependencies, the exact command to run the program, and where the data comes from.
+- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design, your rationale, your stakeholder evaluation, and your revisions.
+- Do not include: compiled files, `__pycache__` folders, virtual environments, IDE or operating system files (`.idea`, `.vscode`, `.DS_Store`), large downloads, old copies, or API keys and other secrets. For a repository submission, add a `.gitignore` that excludes them.
+- Submit through Canvas, as a link to your GitHub repository (check that it opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
