@@ -81,6 +81,7 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 ## Explore Further
 
+- [How to Use Eye Control on a PC Running Windows 10](https://www.youtube.com/watch?v=4Bqs9JkMcCA) - a short video of eye control as an everyday input method.
 - [WebGazer.js](https://webgazer.cs.brown.edu/) - real-time eye tracking with an ordinary webcam, in the browser. Try the live demo and notice how much calibration quality affects accuracy.
 - [Salvucci and Goldberg - Identifying Fixations and Saccades in Eye-Tracking Protocols (ETRA 2000)](https://dl.acm.org/doi/10.1145/355017.355028) - the short paper that defines the I-DT algorithm and compares it to velocity-based methods.
 - [Nielsen Norman Group - F-Shaped Pattern of Reading on the Web](https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/) - an eye tracking finding, with heatmaps like the one you build.
