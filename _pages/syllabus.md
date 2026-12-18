@@ -170,7 +170,8 @@ schedule:
   - week: "1"
     date: "0"
     title: "An Example Modality - Voice Prompts"
-    link: "Activities/VoicePrompt"
+    link: "Activities/liascript-voiceprompt.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: The Mother of All Demos Handed Out"
         dlink: "Assignments/Written/MOAD"
@@ -178,30 +179,30 @@ schedule:
         rubricpath: "_pages/WrittenAssignments/written-moad.md"
         submission_types: "written"
     readings:
-      - rtitle: "Bush, V. - As We May Think"
+      - rtitle: "Bush - As We May Think"
         rlink: "https://csis.pace.edu/~marchese/CS835/Lec3/bush.pdf"
-      - rtitle: "Schalk, Z. - Humans in Control: Thoughts on the Past, Present, and Future of HCI"
+      - rtitle: "Schalk - Humans in Control"
         rlink: "https://blogs.commons.georgetown.edu/cctp-797-fall2013/archives/807"
-      - rtitle: "How Eye Control Empowers People with Disabilities"
+      - rtitle: "How Eye Control Empowers People"
         rlink: "https://www.youtube.com/watch?v=NXOzDf26FnU"
-      - rtitle: "How to Use Eye Control on a PC Running Windows 10"
-        rlink: "https://www.youtube.com/watch?v=4Bqs9JkMcCA"
   - week: "1"
     date: "1"
     title: "An Example Modality - Eye Tracking"
-    link: "Activities/EyeTracking"
+    link: "Activities/liascript-eyetracking.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: Warmup Due"
         dlink: "Assignments/Written/Warmup"
         points: 15
         rubricpath: "_pages/WrittenAssignments/written-warmup.md"
     readings:
-      - rtitle: "50 Years Later, We Still Don't Grasp the Mother of All Demos"
+      - rtitle: "50 Years Later: The Mother of All Demos"
         rlink: "https://www.wired.com/story/50-years-later-we-still-dont-grasp-the-mother-of-all-demos/"
   - week: "2"
     date: "0"
     title: "The Way We Interact - Affordances and Signifiers"
-    link: "Activities/Interactions"
+    link: "Activities/liascript-interactions.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: The Mother of All Demos Due"
         dlink: "Assignments/Written/MOAD"
@@ -218,39 +219,33 @@ schedule:
         rubricpath: "_pages/ProgrammingAssignments/asmt-voiceprompt.md"
         rubricsection: first_draft
     readings:
-      - rtitle: "Haubursin, C. - It's not you.  Phones are designed to be addicting."
+      - rtitle: "Haubursin - Phones Are Designed to Be Addicting"
         rlink: "https://www.vox.com/2018/02/27/17053758/phone-addictive-design-google-apple"
       - rtitle: "Norman Ch. 1"
         rlink: false
-      - rtitle: "EU mulls five-year ban on facial recognition tech in public areas"
-        rlink: "https://www.reuters.com/article/us-eu-ai/eu-mulls-five-year-ban-on-facial-recognition-tech-in-public-areas-idUSKBN1ZF2QL"
       - rtitle: "What are Affordances?"
         rlink: "https://www.interaction-design.org/literature/topics/affordances"
-      - rtitle: "What are Signifiers?"
-        rlink: "https://www.interaction-design.org/literature/topics/signifiers"
   - week: "2"
     date: "1"
     title: "Psychopathology of Dark Patterns"
-    link: "Activities/DarkPatterns"
+    link: "Activities/liascript-darkpatterns.md"
+    liapage: true
     readings:
-      - rtitle: "Fresh Cambridge Analytica leak 'shows global manipulation is out of control'"
+      - rtitle: "Cambridge Analytica Leak"
         rlink: "https://www.theguardian.com/uk-news/2020/jan/04/cambridge-analytica-data-leak-global-election-manipulation"
       - rtitle: "Eyal Ch. 1"
         rlink: false
   - week: "3"
     date: "0"
     title: "Psychology of HCI - Human Factors"
-    link: "Activities/HumanFactors"
+    link: "Activities/liascript-humanfactors.md"
+    liapage: true
     readings:
-      - rtitle: "Types of Dark Patterns"
-        rlink: "https://web.archive.org/web/20220321120422/https://www.darkpatterns.org/types-of-dark-pattern"
-      - rtitle: "Dark Patterns - the Worst Counterexamples of User Experience Design"
-        rlink: "https://medium.com/@maud.im.marechal/darkpatterns-c938502cee49"
-      - rtitle: "A cartoon Mark Zuckerberg toured hurricane-struck Puerto Rico in virtual reality"
+      - rtitle: "Zuckerberg Tours Puerto Rico in VR"
         rlink: "https://www.theverge.com/2017/10/09/16450346/zuckerberg-facebook-spaces-puerto-rico-virtual-reality-hurricane"
-      - rtitle: "Shepard Tones - The Sound Illusion that Makes Dunkirk so Intense"
+      - rtitle: "Shepard Tones and Dunkirk"
         rlink: "https://www.youtube.com/watch?v=LVWTQcZbLgY"
-      - rtitle: "Adobe - 6 Ways to Reduce Cognitive Load"
+      - rtitle: "Adobe - Reduce Cognitive Load"
         rlink: "https://xd.adobe.com/ideas/process/information-architecture/6-ways-to-reduce-cognitive-load-for-a-better-ui/"
   - week: "3"
     date: "1"
@@ -272,9 +267,10 @@ schedule:
   - week: "4"
     date: "0"
     title: "Psychological Triggers"
-    link: "Activities/Triggers"
+    link: "Activities/liascript-triggers.md"
+    liapage: true
     deliverables:
-      - dtitle: "Reading Reflective Journal: First Notebook and Discussion Board Check Handed Out"
+      - dtitle: "Reading Reflective Journal: First Check Handed Out"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
         rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
@@ -285,27 +281,29 @@ schedule:
         rubricpath: "_pages/ProgrammingAssignments/asmt-eyetracking.md"
         rubricsection: first_draft
     readings:
-      - rtitle: "ICE Is Using Location Data From Games and Apps to Track and Arrest Immigrants, Report Says"
+      - rtitle: "ICE Uses Location Data From Games and Apps"
         rlink: "https://www.vice.com/en/article/v7479m/ice-is-using-location-data-from-games-and-apps-to-track-and-arrest-immigrants-report-says"
-      - rtitle: "Gourville, J. - The Curse of Innovation: A Theory of Why Innovative New Products Fail in the Marketplace"
+      - rtitle: "Gourville - The Curse of Innovation"
         rlink: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=777644"
       - rtitle: "Eyal Ch. 2"
         rlink: false
   - week: "4"
     date: "1"
     title: "Designing the User Experience (UX)"
-    link: "Activities/UX"
+    link: "Activities/liascript-ux.md"
+    liapage: true
     readings:
       - rtitle: "Intro to UX: the Norman door"
         rlink: "https://uxdesign.cc/intro-to-ux-the-norman-door-61f8120b6086"
       - rtitle: "The Formula for Phone Addiction Might Double As a Cure"
         rlink: "https://www.wired.com/story/phone-addiction-formula/"
-      - rtitle: "Katiyar, S. - Storyboarding and User Interface Design"
+      - rtitle: "Katiyar - Storyboarding and UI Design"
         rlink: "https://uxplanet.org/storyboarding-and-user-interface-design-1786723aa605"
   - week: "4"
     date: "2"
     title: "Motivating Action"
-    link: "Activities/Motivating"
+    link: "Activities/liascript-motivating.md"
+    liapage: true
     readings:
       - rtitle: "The US military is trying to read minds"
         rlink: "https://www.technologyreview.com/2019/10/16/132269/us-military-super-soldiers-control-drones-brain-computer-interfaces/"
@@ -316,20 +314,22 @@ schedule:
   - week: "5"
     date: "0"
     title: "Augmented Reality"
-    link: "Activities/AugmentedReality"
+    link: "Activities/liascript-augmentedreality.md"
+    liapage: true
     deliverables:
-      - dtitle: "Reading Reflective Journal: First Notebook and Discussion Board Check Due"
+      - dtitle: "Reading Reflective Journal: First Check Due"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
         rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
         submission_types: "onpaper"
     readings:
-      - rtitle: "Stanford Seminar - Augmented Reality and Accessibility"
+      - rtitle: "Stanford Seminar - AR and Accessibility"
         rlink: "https://www.youtube.com/watch?v=lBq-WjXmTDo"
   - week: "5"
     date: "1"
     title: "Accessibility"
-    link: "Activities/Accessibility"
+    link: "Activities/liascript-accessibility.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: Eye Tracking Due"
         dlink: "Assignments/Programming/EyeTracking"
@@ -349,32 +349,33 @@ schedule:
         rlink: "https://www.nngroup.com/articles/accessible-design-for-users-with-disabilities/"
       - rtitle: "Eyal Ch. 4"
         rlink: false
-      - rtitle: "How Technology is Hijacking Your Mind — from a Magician and Google Design Ethicist"
+      - rtitle: "Harris - How Technology Hijacks Your Mind"
         rlink: "https://medium.com/thrive-global/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3"
   - week: "6"
     date: "0"
     title: "Bias in Design"
-    link: "Activities/Bias"
+    link: "Activities/liascript-bias.md"
+    liapage: true
     readings:
-      - rtitle: "The Bias Blind Spot and Unconscious Bias in Design"
+      - rtitle: "The Bias Blind Spot in Design"
         rlink: "https://www.interaction-design.org/literature/article/the-bias-blind-spot-and-unconscious-bias-in-design"
   - week: "6"
     date: "1"
     title: "Variable Reward"
-    link: "Activities/VariableReward"
+    link: "Activities/liascript-variablereward.md"
+    liapage: true
     readings:
-      - rtitle: "A Code of Ethics for the Human-Robot Interaction Profession"
+      - rtitle: "Riek and Howard - HRI Code of Ethics"
         rlink: "https://robots.law.miami.edu/2014/wp-content/uploads/2013/06/a-code-of-ethics-for-the-human-robot-interaction-profession-riek-howard.pdf"
-      - rtitle: "Meppe, J. - Why are instagram, facebook, and twitter so damn addicting?"
+      - rtitle: "Meppe - Why Social Apps Are Addicting"
         rlink: "https://www.janmeppe.com/blog/addicting-tech/"
       - rtitle: "Norman Ch. 2"
         rlink: false
-      - rtitle: "Color blind?  Artificial intelligence could improve the treatment of breast cancer, but there are worries it might worsen disparities"
-        rlink: "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=96716b03-dbbf-43e2-988d-5905d1a1167c&appid=1165"
   - week: "8"
     date: "0"
     title: "Leveraging Habits for Intuition"
-    link: "Activities/Intuition"
+    link: "Activities/liascript-intuition.md"
+    liapage: true
     deliverables:
       - dtitle: "Final Project: Project and Presentation Handed Out"
         dlink: "Projects/Final"
@@ -386,7 +387,8 @@ schedule:
   - week: "8"
     date: "1"
     title: "Design Principles"
-    link: "Activities/DesignPrinciples"
+    link: "Activities/liascript-designprinciples.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: Augmented Reality Due"
         dlink: "Assignments/Programming/AugmentedReality"
@@ -406,32 +408,33 @@ schedule:
         rlink: "https://evilbydesign.info/"
       - rtitle: "Norman Ch. 3"
         rlink: false
-      - rtitle: "Types of Design Principles"
-        rlink: "https://www.interaction-design.org/literature/topics/design-principles"
       - rtitle: "10 Usability Heuristics for User Interface Design"
         rlink: "https://www.nngroup.com/articles/ten-usability-heuristics/"
   - week: "9"
     date: "0"
     title: "Collective Memory"
-    link: "Activities/CollectiveMemory"
+    link: "Activities/liascript-collectivememory.md"
+    liapage: true
     readings:
-      - rtitle: "You Snooze, You Lose: Insurers Make The Old Adage Literally True"
+      - rtitle: "You Snooze, You Lose"
         rlink: "https://www.propublica.org/article/you-snooze-you-lose-insurers-make-the-old-adage-literally-true"
-      - rtitle: "Mair, A. - The Role of Memory in HCI"
+      - rtitle: "Mair - Memory in HCI"
         rlink: "https://medium.com/@avimair/the-role-of-memory-in-hci-f92204a6980d"
   - week: "9"
     date: "1"
-    title: "Affordances and Signifiers in Constrained Environments"
-    link: "Activities/ConstrainedApplications"
+    title: "Signifiers in Constrained Environments"
+    link: "Activities/liascript-constrainedapplications.md"
+    liapage: true
     readings:
-      - rtitle: "How US Tech Giants are Helping to Build China's Surveillance State"
+      - rtitle: "US Tech and China's Surveillance State"
         rlink: "https://theintercept.com/2019/07/11/china-surveillance-google-ibm-semptian/"
       - rtitle: "Norman Ch. 4"
         rlink: false
   - week: "9"
     date: "2"
     title: "Front End Development with Bootstrap"
-    link: "Activities/FrontEnd"
+    link: "Activities/liascript-frontend.md"
+    liapage: true
     readings:
       - rtitle: "MDN - Structuring content with HTML"
         rlink: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
@@ -439,12 +442,11 @@ schedule:
         rlink: "https://getbootstrap.com/docs/5.3/getting-started/introduction/"
       - rtitle: "CSS-Tricks - A Complete Guide to Flexbox"
         rlink: "https://css-tricks.com/snippets/css/a-guide-to-flexbox/"
-      - rtitle: "WebAIM - WCAG 2 Overview"
-        rlink: "https://webaim.org/standards/wcag/"
   - week: "10"
     date: "0"
     title: "Informing Design by Observing Human Error"
-    link: "Activities/ExperimentalObservation"
+    link: "Activities/liascript-experimentalobservation.md"
+    liapage: true
     deliverables:
       - dtitle: "Final Project: Proposal Due"
         dlink: "Projects/Final"
@@ -458,16 +460,17 @@ schedule:
         rubricpath: "_pages/ProgrammingAssignments/asmt-autogenai.md"
         rubricsection: first_draft
     readings:
-      - rtitle: "Boeing 737 Max Safety System Was Vetoed, Engineer Says"
+      - rtitle: "Boeing 737 Max Safety System Vetoed"
         rlink: "https://www.nytimes.com/2019/10/02/business/boeing-737-max-crashes.html"
       - rtitle: "Norman Ch. 5"
         rlink: false
-      - rtitle: "Norman and Nielson - Gestural Interfaces: A Step Backward In Usability"
+      - rtitle: "Norman and Nielsen - Gestural Interfaces"
         rlink: "https://web.archive.org/web/20240607035239/http://manoa.hawaii.edu/hci/readings/interactions2010_norman_nielsen.pdf"
   - week: "10"
     date: "1"
     title: "Ethical Considerations"
-    link: "Activities/EthicalConsiderations"
+    link: "Activities/liascript-ethicalconsiderations.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: Ethical Case Studies Handed Out"
         dlink: "Assignments/Written/EthicalConsiderations"
@@ -475,27 +478,29 @@ schedule:
         rubricpath: "_pages/WrittenAssignments/written-ethical.md"
         submission_types: "written"
     readings:
-      - rtitle: "How Robot Carers could be the Future for Lonely Elderly People"
+      - rtitle: "Robot Carers for Lonely Elderly People"
         rlink: "https://www.independent.co.uk/life-style/gadgets-and-tech/features/robot-carer-elderly-people-loneliness-ageing-population-care-homes-a8659801.html"
-      - rtitle: "The US Military Is Working on Tech That Could Turn Soldiers Into Cyborgs"
+      - rtitle: "US Military Tech for Cyborg Soldiers"
         rlink: "https://www.sciencealert.com/the-us-military-is-working-on-neural-interfaces-to-connect-humans-to-the-digital-world"
   - week: "11"
     date: "0"
     title: "Robot Rights"
-    link: "Activities/RobotRights"
+    link: "Activities/liascript-robotrights.md"
+    liapage: true
     deliverables:
-      - dtitle: "Reading Reflective Journal: Second Notebook and Discussion Board Check Handed Out"
+      - dtitle: "Reading Reflective Journal: Second Check Handed Out"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
         rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
         submission_types: "onpaper"
     readings:
-      - rtitle: "Robot Rights? Let's Talk about Human Welfare Instead"
+      - rtitle: "Robot Rights? Human Welfare Instead"
         rlink: "https://arxiv.org/abs/2001.05046v1"
   - week: "11"
     date: "1"
     title: "Design Thinking"
-    link: "Activities/DesignThinking"
+    link: "Activities/liascript-designthinking.md"
+    liapage: true
     deliverables:
       - dtitle: "Final Project: Design Plan Due"
         dlink: "Projects/Final"
@@ -503,21 +508,17 @@ schedule:
         rubricpath: "_pages/Projects/proj-final-designplan.md"
         submission_types: "written"
     readings:
-      - rtitle: "Toward a Sociology of Artificial Intelligence: A Call for Research on Inequalities and Structural Change"
-        rlink: "https://journals.sagepub.com/doi/full/10.1177/2378023121999581"
-      - rtitle: "Chathurika, H. - Principles of Design Thinking - Part 1"
+      - rtitle: "Chathurika - Principles of Design Thinking"
         rlink: "https://uxplanet.org/principles-of-design-thinking-stages-of-design-thinking-b2cc219063ac"
       - rtitle: "5 Stages in the Design Thinking Process"
         rlink: "https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process"
-      - rtitle: "Reference Man - Everything is designed for this man, even drugs"
-        rlink: "https://www.youtube.com/watch?v=CVdn-2KE2bs"
       - rtitle: "Norman Ch. 6"
         rlink: false
   - week: "12"
     date: "0"
     title: "Final Project Stakeholder Feedback Session"
     readings:
-      - rtitle: "About the Paper that Forced Timnit Gerbu out of Google"
+      - rtitle: "The Paper That Forced Timnit Gebru Out"
         rlink: "https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/"
   - week: "12"
     date: "1"
@@ -530,9 +531,9 @@ schedule:
     readings:
       - rtitle: "Microsoft AI Principles"
         rlink: "https://www.microsoft.com/en-us/ai/responsible-ai?activetab=pivot1:primaryr6"
-      - rtitle: "A Health Care Algorithm Offered Less Care to Black Patients"
+      - rtitle: "Health Care Algorithm and Bias"
         rlink: "https://www.wired.com/story/how-algorithm-favored-whites-over-blacks-health-care/"
-      - rtitle: "Dissecting racial bias in an algorithm used to manage the health of populations"
+      - rtitle: "Dissecting Racial Bias in an Algorithm"
         rlink: "https://www.science.org/doi/10.1126/science.aax2342"
   - week: "13"
     date: "0"
@@ -545,7 +546,7 @@ schedule:
         rubricsection: first_draft
         submission_types: "written"
     readings:
-      - rtitle: "Ackerman, E. - My Fight With a Sidewalk Robot"
+      - rtitle: "Ackerman - My Fight With a Sidewalk Robot"
         rlink: "https://www.bloomberg.com/news/articles/2019-11-19/why-tech-needs-more-designers-with-disabilities"
   - week: "13"
     date: "1"
@@ -557,13 +558,13 @@ schedule:
         rubricpath: "_pages/WrittenAssignments/written-ethical.md"
         submission_types: "written"
     readings:
-      - rtitle: "Gonzales-Cameron, A. - Hello, My Name is Error"
+      - rtitle: "Gonzales-Cameron - Hello, My Name is Error"
         rlink: "https://alistapart.com/article/hello-my-name-is-error/"
   - week: "14"
     date: "0"
     title: "Ethical Case Studies Presentations"
     deliverables:
-      - dtitle: "Reading Reflective Journal: Second Notebook and Discussion Board Check Due"
+      - dtitle: "Reading Reflective Journal: Second Check Due"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
         rubricpath: "_pages/Reflections/reflections-notebookcheck.md"

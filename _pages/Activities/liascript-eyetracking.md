@@ -122,6 +122,8 @@ A fixation is where the eye rests long enough to take something in. The threshol
 
 Supplemental reading for the assignment:
 
+- [How to Use Eye Control on a PC Running Windows 10](https://www.youtube.com/watch?v=4Bqs9JkMcCA) (video)
+
 - [Filonov, S. - Tracking your eyes with Python](https://medium.com/@stepanfilonov/tracking-your-eyes-with-python-3952e66194a6)
 - [Argawal, V. - Real-time eye tracking using OpenCV and Dlib](https://towardsdatascience.com/real-time-eye-tracking-using-opencv-and-dlib-b504ca724ac6)
 - [Haar Cascade training data](https://github.com/opencv/opencv/tree/master/data/haarcascades)
