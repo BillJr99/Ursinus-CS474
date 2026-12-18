@@ -19,28 +19,7 @@ A dark pattern is an interface built to trick a person into something they did n
 - Sort dark patterns into the common categories
 - Say how you would avoid building one
 
-<details><summary>Speaker notes</summary>
-
-Last week we talked about what good signifiers do. Today we look at what happens when the same tools are pointed against the user. Keep your own experiences in mind as we go.
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Facial recognition | Look at how software finds a face and where it can go wrong |
-| Manipulating behavior | Find the human habit each example exploits |
-| Dark patterns | Name real examples for each type |
-| A case study | Analyze the USPS records portal |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Facial Recognition Software
 
@@ -49,14 +28,6 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 **Discuss:** What are some examples in which we use facial recognition software today? What's wrong with this picture?
 
 **Discuss:** The faces recognized in this screenshot were found using the `opencv` library. Given what you know about eye tracking applications, how do you think faces are recognized by software? What can you hypothesize about the manner in which this software was trained to recognize faces?
-
-**Do:** Write down who might be missed or misidentified, and why.
-
-<details><summary>Speaker notes</summary>
-
-Look at the picture first and let teams find what is wrong before I say anything. Then connect it to last week: a detector is only as good as the examples it learned from.
-
-</details>
 
 ## Manipulating Human Behavior
 
@@ -70,14 +41,6 @@ Look at the picture first and let teams find what is wrong before I say anything
 
 **Discuss:** How do people exploit human behaviors and needs?
 
-**Do:** For each of the four pictures, write the habit or need it relies on.
-
-<details><summary>Speaker notes</summary>
-
-We have a fake news post, a clickjacking overlay, a phishing page and a fake unsubscribe link. Ask each team to take one and say what the victim was relying on.
-
-</details>
-
 ## Types of Dark Patterns
 
 [Types of Dark Patterns](https://web.archive.org/web/20220321120422/https://www.darkpatterns.org/types-of-dark-pattern)
@@ -86,17 +49,9 @@ We have a fake news post, a clickjacking overlay, a phishing page and a fake uns
 
 **Discuss:** For each of the types of dark patterns discussed, identify some real examples that exemplify each from your own personal experience.
 
-**Do:** Make a table with one row per type and one real example in each.
-
-<details><summary>Speaker notes</summary>
-
-Have the catalog open as a reference. The point is practice naming: if you can name the pattern, you are more likely to notice it and to avoid building it.
-
-</details>
-
 ## Case Study: The USPS Records Portal
 
-<img src="https://billjr99.github.io/Ursinus-CS474/images/usps-dark-pattern/USPS-foia-portal-404.gif" alt="Screencast of the USPS FOIA portal with links to required documents that lead to 404 not found pages">
+<img src="https://raw.githubusercontent.com/BillJr99/Ursinus-CS474/gh-pages/images/usps-dark-pattern/USPS-foia-portal-404.gif" alt="Screencast of the USPS FOIA portal with links to required documents that lead to 404 not found pages">
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/lJUW0iZzAaQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -105,14 +60,6 @@ Have the catalog open as a reference. The point is practice naming: if you can n
 **Discuss:** What incentive might the USPS have in requiring forms that cannot be accessed? Is an account required to submit this form (and why or why not)?
 
 **Discuss:** What protocols might you put into place to enable accessible reporting of issues such as these?
-
-**Do:** Write a three-step process that would let a person report the broken links.
-
-<details><summary>Speaker notes</summary>
-
-Watch the screencast together. Ask who is hurt when a required document cannot be opened, and who gains. This is the question we will keep asking all semester: whose interests does the design serve?
-
-</details>
 
 ## Explore Further
 
@@ -127,9 +74,3 @@ Readings behind today's discussion:
 - [Fresh Cambridge Analytica leak 'shows global manipulation is out of control'](https://medium.com/@maud.im.marechal/darkpatterns-c938502cee49)
 - [Dark Patterns - the Worst Counterexamples of User Experience Design](https://www.theguardian.com/uk-news/2020/jan/04/cambridge-analytica-data-leak-global-election-manipulation)
 - [Types of Dark Patterns](https://web.archive.org/web/20220321120422/https://www.darkpatterns.org/types-of-dark-pattern)
-
-<details><summary>Speaker notes</summary>
-
-The first link is the one to bookmark. The research paper is optional, but it shows how a practice becomes a measurable thing.
-
-</details>
