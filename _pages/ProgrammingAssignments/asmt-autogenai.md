@@ -210,14 +210,13 @@ tags:
 ---
 ## Purpose, Task, and Criteria
 
-**Purpose.**  This assignment develops your ability to build *conversational agent systems* - the fastest-growing interaction modality in modern software - and to evaluate them as HCI artifacts, not just as code.  You will practice composing agents, skills, and knowledge bases; applying engagement psychology to a conversational interface; and reflecting on the ethics of automating a human role.
+**Purpose.** Agents are the fastest-growing interaction modality in modern software, and this assignment builds two skills at once: composing conversational agent systems, and evaluating them as HCI artifacts rather than as code. You will compose agents, skills, and knowledge bases; apply engagement psychology to a conversational interface; and reflect on the ethics of automating a human role.
 
-**Task.**  Work through the AutoGen tutorial in Part 1 (Studio, programmatic agents, custom skills, RAG, and multi-agent group chat), then design and build your own personalized agent solution in Part 2, testing it with classmates and documenting the work in a LaTeX design report plus a re-creation tutorial and ethics reflection.
+**Task.** Work through the AutoGen tutorial in Part 1: Studio, programmatic agents, custom skills, RAG, and multi-agent group chat. Then design and build your own personalized agent solution in Part 2. Test it with classmates and document the work in a LaTeX design report, plus a re-creation tutorial and an ethics reflection.
 
-**Criteria.**  Your work is assessed with the rubric above.  Concretely, a strong submission demonstrates custom skills and agent personas that your application actually invokes during a session, a first-time user accomplishing a real task through your agent, and a report that ties design decisions to stakeholder feedback and to the Hooked psychological framework.  The milestones at the end of this page describe what should be working at each checkpoint.
+**Criteria.** The rubric above lists every item. In short: a strong submission has custom skills and agent personas that your application really invokes during a session, a first-time user who completes a real task through your agent, and a report that ties each design decision to stakeholder feedback and to the Hooked framework.
 
-
-In recent years, AI has transformed from an estimator/predictor to a creator with the advent of generative AI.  With the progression of agent systems, AI has become a "doer" capable of engaging multiple personas (or "agents") in conversatios oriented around problem solving.  In this assignment, we will explore the creation of custom AI agents, and develop our own personalized AI solution. 
+AI moved from predictor to creator with generative AI, and agents have now made it a doer: several personas that talk to each other toward a solution. In this assignment we build custom AI agents and then our own personalized AI solution.
 
 ## Part 1 - Introduction to AutoGen
 
@@ -593,21 +592,21 @@ user_proxy.initiate_chat(
 
 ## Part 2 - Developing Your own AI Solution
 
-Using the AutoGen AI Studio or the AutoGen library, create a custom agent with skills for a personalized solution (for example, a "virtual academic advisor," or a programming tutor, etc.).  
+Use AutoGen Studio or the AutoGen library to build a custom agent with skills for a personalized solution, such as a virtual academic advisor or a programming tutor.
 
-You may select from this non-exhaustive list of possibilities:
+These are examples, not a menu you must copy:
 
-- A tutor for Introduction to Java students
-- A video game that does not feature text-based signifier instructions
-- Learning another language
+- A tutor for students in an introductory Java course.
+- A video game that teaches without text-based signifier instructions.
+- Learning another language.
 
-Utilize the psychological triggers in the Nir Eyal book Hooked to develop your system, and document your strategic approach.  Test your program with classmates and time how long they are incentivized to remain in the system.
+Use the triggers from Nir Eyal's *Hooked* and say in your report which one each feature implements. Test the program with classmates and time how long they keep going.
 
-I strongly recommend running your program with your classmates to obtain feedback.  Pay particular attention to the way in which they use the program, and look for "mistakes" that they make along the way.  Don't tell them anything, but consider instead that these "mistakes" may be ambiguities in your program that you can address.  Obtain feedback from them at the end, and document and consider it in any revisions you might make.
+Run it with classmates before you polish anything. Watch how they use it. When they stumble, do not rescue them: the stumble is often an ambiguity in your design, and it is the best feedback you will get. Ask what they thought at the end, and fold it into your revisions.
 
-In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.  Ask another student to execute queries against your chatbot., and record which queries they execute and your responses, and discuss ways in which you could add additional personalization capabilities to your solution.
+Ask another student to run queries against your chatbot. Record which queries they ran and what your agent answered, and note where more personalization would help.
 
-Write up a tutorial to re-create your solution.  In addition, reflect upon the ethical considerations of using your solution.  For example, what could go wrong by replacing a faculty advisor with a virtual one; does this mean one should not use a virtual advising solution at all?
+Your LaTeX report goes in academic journal format; [Overleaf](https://www.overleaf.com/) is fine for writing it. Cover your initial design and why you made each choice, what your stakeholders did and said, and what you revised afterward. Write a tutorial that lets someone else rebuild your solution, and reflect on the ethics of using it. What could go wrong if a faculty advisor were replaced by a virtual one? Does that mean a virtual advising solution should never be used?
 
 ## Getting Started
 
@@ -627,11 +626,11 @@ Part 1 of this page is itself the scaffold - work through it in order rather tha
 
 ## What to Turn In
 
-- Naming: name files clearly and use the same convention throughout.
+- Name files clearly and use the same convention throughout. This assignment does not require fixed file names; a convention of your own, applied consistently, is fine.
 - Your Part 1 scripts and your Part 2 solution, including your custom skills and agent definitions, with comments that explain why, not just what.
-- The saved transcripts of your tester sessions (these are evidence for your report), and the `docs` folder or its source if your solution uses a knowledge base.
-- `README.md`: how to install AutoGen and AutoGen Studio, the layout of your config file (without your API key), and the exact command to run each part.
-- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your design and rationale, how the Hooked framework shaped the design, stakeholder evaluation, and revisions.
-- A re-creation tutorial that lets someone else rebuild your solution, and your ethics reflection on automating a human role (each as its own file or a clearly labeled section of the report).
-- Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
-- Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+- The saved transcripts of your tester sessions, which are evidence for your report, and the `docs` folder or its source if your solution uses a knowledge base.
+- `README.md`: how to install AutoGen and AutoGen Studio, the layout of your config file (never your API key), and the exact command to run each part.
+- Your design report as a PDF and its LaTeX source (`.tex` and any figures): your design and rationale, how the Hooked framework shaped it, your stakeholder evaluation, and your revisions.
+- A re-creation tutorial that lets someone else rebuild your solution, and your ethics reflection on automating a human role. Each can be its own file or a clearly labeled section of the report.
+- Do not include: compiled files, `__pycache__` folders, virtual environments, IDE or operating system files (`.idea`, `.vscode`, `.DS_Store`), large downloads, old copies, or API keys and other secrets. For a repository submission, add a `.gitignore` that excludes them.
+- Submit through Canvas, as a link to your GitHub repository (check that it opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
