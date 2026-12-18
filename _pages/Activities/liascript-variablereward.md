@@ -19,27 +19,7 @@ When a reward arrives at unpredictable times, we keep checking for it. Today we 
 - Say how variability holds attention and engagement
 - Spot diminishing returns in a reward system
 
-<details><summary>Speaker notes</summary>
-
-This is the third step of the Hooked model. The first two were the trigger and the action. Keep the course question in mind: whose interest does the design serve?
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Rewards in social media | Find variable rewards for you and for the community |
-| Why variability works | Compare variable and predictable rewards |
-| Diminishing returns | Find where the reward stops working |
-
-**Do:** Join your team and choose a Presenter. Answer each question on your own first, then compare.
-
-<details><summary>Speaker notes</summary>
-
-Think alone, then compare. The Presenter reports where the team disagreed.
-
-</details>
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
 
 ## Variable Reward
 
@@ -47,11 +27,9 @@ Think alone, then compare. The Presenter reports where the team disagreed.
 
 **Discuss:** In what ways do social media applications feature variable rewards, both individually and for the community?
 
-**Do:** Open one app and list the things that can show up when you refresh. Mark which one is a surprise.
-
 <details><summary>Speaker notes</summary>
 
-The chart shows a variable schedule: the reward comes after an unpredictable number of tries. Ask where in a phone that behavior is a pull, a scroll or a swipe.
+Ask where in a phone that behavior shows up: a pull, a scroll or a swipe.
 
 </details>
 
@@ -59,25 +37,9 @@ The chart shows a variable schedule: the reward comes after an unpredictable num
 
 **Discuss:** Why do variable reward systems hold our engagement over predictable models?
 
-**Do:** Write one app that gives a predictable reward and one that gives a variable one. Which do you check more?
-
-<details><summary>Speaker notes</summary>
-
-Do not tell them the answer. Let them compare the two apps from their own habits.
-
-</details>
-
 ## Diminishing Returns
 
 **Discuss:** What are some examples of diminishing returns with variable rewards?
-
-**Do:** Think of a game or feed that you got tired of. What changed?
-
-<details><summary>Speaker notes</summary>
-
-Rewards that come too often or too rarely stop working. Ask when a reward stops feeling like a surprise.
-
-</details>
 
 ## Explore Further
 
@@ -92,9 +54,3 @@ Readings behind today's discussion:
 - [Meppe, J. - Why are instagram, facebook, and twitter so damn addicting?](https://www.janmeppe.com/blog/addicting-tech/)
 - Eyal, N. - Hooked, Chapter 4
 - Norman, D. - The Design of Everyday Things, Chapter 2
-
-<details><summary>Speaker notes</summary>
-
-Start with the primer. The rest of the list builds on it.
-
-</details>
