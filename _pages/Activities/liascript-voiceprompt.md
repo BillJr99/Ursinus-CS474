@@ -19,30 +19,9 @@ Most programs talk to us through a keyboard and a screen. A voice interface chan
 - Run a program that listens and speaks
 - Say which signifiers and affordances a voice program has, and which it lacks
 
+Work in teams. Answer each question on your own first, then compare, and choose one person to report back.
+
 Adapted from Dr. Alvin Grissom's 2020 HCI course.
-
-<details><summary>Speaker notes</summary>
-
-Today is our first look at one modality. Eye tracking comes next class, and the programming assignment asks you to build one of these. Keep one question in mind all day: when you cannot see the interface, how do you know what you are allowed to say?
-
-</details>
-
-## How Today Runs
-
-| Part | What your team does |
-|---|---|
-| Read the code | Compare two versions of a listen-and-speak program |
-| Adapt it | Decide how the code would fit a text program you wrote before |
-| Accessibility | List what could go wrong and how to fix it |
-| Try It | Build a voice activity detector in a notebook |
-
-**Do:** Sit with your team and choose a Presenter who will report out to the class. Everyone answers each question alone first, then compares.
-
-<details><summary>Speaker notes</summary>
-
-Think on your own for a minute before you talk. Then compare, and let the Presenter carry the group's answer, including where you disagreed. Disagreements are the interesting part.
-
-</details>
 
 ## Version 1: Listen in a Loop
 
@@ -65,7 +44,6 @@ import sys
 import time
 
 tts = pyttsx3.init() # pass 'dummy' to this constructor if this call fails due to a lack of voice drivers (but will disable speech)
-
 
 def speak(tts, text):
     tts.say(text)
@@ -101,7 +79,6 @@ def main():
 
             sys.stdout.write("\n")
 
-
 if __name__ == "__main__":
     main()
 ```
@@ -112,7 +89,7 @@ if __name__ == "__main__":
 
 <details><summary>Speaker notes</summary>
 
-Walk through the loop with them: listen, convert audio to text, speak it. The comments in the code ask some of the same questions I do, so let teams find them before we discuss.
+Walk through the loop: listen, convert audio to text, speak it. Let teams find the questions in the code comments.
 
 </details>
 
@@ -186,25 +163,15 @@ if __name__ == "__main__":
 
 **Discuss:** What is the difference between the two versions of this program?
 
-**Do:** Write one sentence about which version you would use if the program also had to draw a screen.
-
-<details><summary>Speaker notes</summary>
-
-Let teams find the difference on their own. If they are stuck, ask who is in charge of the waiting in each version.
-
-</details>
-
 ## Adapting the Code
 
 **Discuss:** How might you adapt this code for use in a text-based program you've written in the past?
 
 **Discuss:** How might you indicate to a user that it is time to input a certain value, and indicate what kinds of values are permissible?
 
-**Do:** Pick one program you wrote earlier. Write the prompt your program would speak for its first input.
-
 <details><summary>Speaker notes</summary>
 
-Here is where signifiers come back. On a screen, a text box shows where to type. A voice program has only what it says out loud, so the prompt itself has to tell the user it is their turn and what is allowed.
+Ask what a user would hear if they had no screen to look at.
 
 </details>
 
@@ -216,11 +183,9 @@ Here is where signifiers come back. On a screen, a text box shows where to type.
 
 **Discuss:** What other modalities can you think of?
 
-**Do:** On a sheet of paper, list three modalities and one user each might include or leave out.
-
 <details><summary>Speaker notes</summary>
 
-Voice helps some users and shuts out others, so push the teams to name both. Collect modalities on the board. We will pick up eye tracking next.
+Voice helps some users and shuts out others. Listen for both.
 
 </details>
 
@@ -236,19 +201,7 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 **Do:** Run the notebook and change one threshold. Write down what changed.
 
-<details><summary>Speaker notes</summary>
-
-A threshold is a guess about what counts as speech. Too low and the program hears the room. Too high and it misses a quiet voice. You will face this exact trade-off in the assignment.
-
-</details>
-
 ## Explore Further
 
 - [Amazon - Alexa Design Guide](https://developer.amazon.com/en-US/docs/alexa/alexa-design/get-started.html) - a style guide for voice design. Skim the prompt and error-handling sections and notice how many rules exist to make up for missing visual signifiers.
 - [Nielsen Norman Group - Voice First: Designing Conversations](https://www.nngroup.com/articles/voice-first/) - how usability heuristics carry over to voice-only interfaces, and where they fail.
-
-<details><summary>Speaker notes</summary>
-
-Both are optional. If you read one, read the Alexa guide's error-handling section, because it is the most concrete.
-
-</details>
