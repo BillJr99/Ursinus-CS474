@@ -181,8 +181,7 @@ schedule:
     readings:
       - rtitle: "Bush - As We May Think"
         rlink: "https://csis.pace.edu/~marchese/CS835/Lec3/bush.pdf"
-      - rtitle: "Schalk - Humans in Control"
-        rlink: "https://blogs.commons.georgetown.edu/cctp-797-fall2013/archives/807"
+      - rtitle: "Schalk - Humans in Control (no longer online, not assigned)"
       - rtitle: "How Eye Control Empowers People"
         rlink: "https://www.youtube.com/watch?v=NXOzDf26FnU"
   - week: "1"

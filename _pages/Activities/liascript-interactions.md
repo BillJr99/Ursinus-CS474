@@ -107,6 +107,6 @@ Readings behind today's discussion:
 - [Engelbart - Augmenting Human Intellect](https://www.dougengelbart.org/pubs/papers/scanned/Doug_Engelbart-AugmentingHumanIntellect.pdf)
 - [Haubursin, C. - It's not you. Phones are designed to be addicting.](https://www.vox.com/2018/02/27/17053758/phone-addictive-design-google-apple)
 - [Bush, V. - As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/)
-- [Schalk, Z. - Humans in Control](https://blogs.commons.georgetown.edu/cctp-797-fall2013/archives/807)
+- Schalk, Z. (2013). Humans in Control: Thoughts on the Past, Present, and Future of HCI. Georgetown University, CCTP-797 course blog. This essay is no longer online at its original address, so read the other readings in this list.
 - [What are Affordances?](https://www.interaction-design.org/literature/topics/affordances)
 - [What are Signifiers?](https://www.interaction-design.org/literature/topics/signifiers)

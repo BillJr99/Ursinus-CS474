@@ -8,4 +8,3 @@
 - [ ] Consider proficiency-based grading standards (for example, standards- or specifications-based grading) that reward on-time submissions and consistent, sustained effort across the term. (added 2026-10-29)
 
 
-- [ ] Interactions deck (`_pages/Activities/liascript-interactions.md`): the Schalk, "Humans in Control" link now redirects to the Georgetown course sites home page. Find a new address for it or drop it. The ENIAC photo and the HCI timeline from the same site were removed because they no longer load. (added 2026-12-17)
