@@ -14,15 +14,16 @@ info:
   contract:
     a: 
     - "Each item required for a grade of B is included"
+    - "You present your part of the project in person."
     - "The group consists of at least 2 and no more than 3 members"
     - "The project submitted was substantially consistent with the project proposed to and approved by the Professor"     
     - "The project includes revisions based on user stakeholder feedback of the design and/or prototype, and includes a report of those revisions"
     b:
     - "Each item required for a grade of C is included"
     - "A substantial design report is included in the submission which documents the affordances and signifiers, modalities, design testing and feedback obtained during the project"
+    - "Each member of the group has a speaking role during the presentation"
     c:
     - "Each item required for a grade of D is included"
-    - "Each member of the group has a speaking role during the presentation"
     - "The project implementation is substantially correct and of reasonable human-centric design"
     - "A substantial design plan is included in the submission which documents the requirements, UI/UX workflow, affordances and signifiers, modalities, design testing, based on stakeholder input obtained and documented for the report"    
     d:
@@ -121,7 +122,7 @@ info:
       progressing: "Every member speaks, but one briefly."
       proficient: "Every member has a speaking part of their own in the live presentation."
     - weight: 5
-      description: "Presentation quality"
+      description: "Presentation quality. If you present virtually, your overall project grade cannot exceed a B. If you do not present, it cannot exceed a C."
       preemerging: "No live presentation is given."
       beginning: "The presentation lacks the problem or the design."
       progressing: "The presentation covers the problem, design and demo, with timing or clarity problems."
