@@ -41,7 +41,7 @@ Give teams a few minutes with the old interface. Ask what you had to know about 
 
 ## Human Factors in Action
 
-<img src ="https://xd.adobe.com/ideas/wp-content/uploads/2020/07/06-ways-to-reduce-cognitive-load-for-a-better-ui-3.png.webp" alt="An overloaded website example from Arngren via Adobe">
+[An overloaded website example from Arngren](https://www.arngren.net/)
 
 <img src="https://compote.slate.com/images/204dd9d9-d585-4aa1-92f0-b6588a688d3f.jpeg?width=840&rect=1560x1040&offset=0x0" alt="A large smart phone being supported by the pinky finger by Jonathan L. Fischer on Slate">
 
