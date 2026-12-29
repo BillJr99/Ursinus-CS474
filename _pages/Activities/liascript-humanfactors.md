@@ -76,7 +76,7 @@ Start the clock when you finish speaking the choices. Real data is noisy.
 - [Miller, G. A. (1956) - The Magical Number Seven, Plus or Minus Two](https://psychclassics.yorku.ca/Miller/) - a classic paper on the limits of working memory. Read the introduction and conclusion and think about what "channel capacity" means for interface complexity.
 - [Laws of UX - Hick's Law](https://lawsofux.com/hicks-law/) - decision time grows with the number and complexity of choices.
 - [Nielsen Norman Group - Minimize Cognitive Load to Maximize Usability](https://www.nngroup.com/articles/minimize-cognitive-load/) - what spends your users' mental budget and how to spend it wisely.
-- [NASA Task Load Index (NASA-TLX)](https://humansystems.arc.nasa.gov/groups/TLX/) - the standard instrument for measuring subjective workload. You can use it in your final project evaluation.
+- [NASA Task Load Index (NASA-TLX)](https://ntrs.nasa.gov/citations/20000021488) - the standard instrument for measuring subjective workload. You can use it in your final project evaluation.
 
 Readings behind today's discussion:
 
