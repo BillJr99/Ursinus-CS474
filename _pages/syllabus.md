@@ -104,8 +104,8 @@ textbooks:
   authors: "Shoshana Zuboff"
   edition: "1st Edition"
   isbn: "978-1610395694"
-  link: https://smile.amazon.com/Age-Surveillance-Capitalism-Future-Frontier/dp/1610395697
-  image: https://images-na.ssl-images-amazon.com/images/I/41TGOadjwHL._SX316_BO1,204,203,200_.jpg
+  link: https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/
+  image: https://m.media-amazon.com/images/I/41TGOadjwHL.jpg
   
 objectives:
 - objective: "To methodically evaluate the interface design elements for effective human-computer interaction"
