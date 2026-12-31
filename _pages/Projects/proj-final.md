@@ -50,7 +50,7 @@ info:
         three: "A text document with a title and all member names, and a file name that says what it holds."
   rubric:
     - weight: 5
-      description: "Group of 2 to 3 and approved proposal"
+      description: "Group of 2 to 3 and approved proposal (first draft)"
       preemerging: "The group does not meet the size limit, or no approved proposal exists."
       beginning: "A proposal exists, but approval or roles are unclear."
       progressing: "A group of 2 to 3 with an approved proposal that names responsibilities, and the project differs from it in some ways."
