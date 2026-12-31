@@ -5,6 +5,9 @@ title: "CS474: Human Computer Interaction - Warmup"
 
 
 info:
+  goals:
+    - Find course materials and contact information.
+    - Use the syllabus to explain how deadlines and grading work.
   coursenum: CS474
   officehourspoll: "https://www.when2meet.com/?23019667-NDA7c"
   class_notebook: "https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS474%20Spring%202024"

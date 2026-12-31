@@ -9,7 +9,7 @@ info:
   - section: "A"
   course_title: "Human Computer Interaction"
   credit_hours: "4 Semester Hours"
-  course_homepage: "https://www.billmongan.com/Ursinus-CS474-Spring2024/"
+  course_homepage: "https://www.billmongan.com/Ursinus-CS474/"
   class_notebook: https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS474%20Spring%202024
   ical: files/CS474.ics
   teamshelproom: "https://teams.microsoft.com/l/team/19%3AcIjNWDHJlNvR3ljJ-mWs_IkFXR0CIjBvAh2csMbBEko1%40thread.tacv2/conversations?groupId=a4e281ab-a76a-4316-90f0-687f0c1f0066&tenantId=921f1c03-8689-4e60-a722-f5ea581e00fe"
@@ -502,7 +502,7 @@ schedule:
     liapage: true
     deliverables:
       - dtitle: "Final Project: Design Plan Due"
-        dlink: "Projects/Final"
+        dlink: "Projects/FinalDesignPlan"
         points: 10
         rubricpath: "_pages/Projects/proj-final-designplan.md"
         submission_types: "written"
