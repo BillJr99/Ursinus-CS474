@@ -244,15 +244,6 @@ schedule:
   - week: "3"
     date: "1"
     title: "Psychology of HCI - Human Factors"
-    deliverables:
-      - dtitle: "Homework Assignment: Voice Prompts Due"
-        dlink: "Assignments/Programming/VoicePrompt"
-        points: 100
-        rubricpath: "_pages/ProgrammingAssignments/asmt-voiceprompt.md"
-      - dtitle: "Homework Assignment: Eye Tracking Handed Out"
-        dlink: "Assignments/Programming/EyeTracking"
-        points: 100
-        rubricpath: "_pages/ProgrammingAssignments/asmt-eyetracking.md"
     readings:
       - rtitle: "Mind-Controlled VR Game Really Works"
         rlink: "https://www.technologyreview.com/2017/08/09/68005/mind-controlled-vr-game-really-works/"
@@ -264,16 +255,19 @@ schedule:
     link: "Activities/liascript-triggers.md"
     liapage: true
     deliverables:
+      - dtitle: "Homework Assignment: Voice Prompts Due"
+        dlink: "Assignments/Programming/VoicePrompt"
+        points: 100
+        rubricpath: "_pages/ProgrammingAssignments/asmt-voiceprompt.md"
       - dtitle: "Reading Reflective Journal: First Check Handed Out"
         dlink: "Assignments/Reflections/NotebookCheck"
         points: 10
         rubricpath: "_pages/Reflections/reflections-notebookcheck.md"
         submission_types: "onpaper"
-      - dtitle: "Homework Assignment: Eye Tracking First Draft Due"
+      - dtitle: "Homework Assignment: Eye Tracking Handed Out"
         dlink: "Assignments/Programming/EyeTracking"
-        points: 9
+        points: 100
         rubricpath: "_pages/ProgrammingAssignments/asmt-eyetracking.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "ICE Uses Location Data From Games and Apps"
         rlink: "https://www.vice.com/en/article/v7479m/ice-is-using-location-data-from-games-and-apps-to-track-and-arrest-immigrants-report-says"
@@ -325,14 +319,11 @@ schedule:
     link: "Activities/liascript-accessibility.md"
     liapage: true
     deliverables:
-      - dtitle: "Homework Assignment: Eye Tracking Due"
+      - dtitle: "Homework Assignment: Eye Tracking First Draft Due"
         dlink: "Assignments/Programming/EyeTracking"
-        points: 100
+        points: 9
         rubricpath: "_pages/ProgrammingAssignments/asmt-eyetracking.md"
-      - dtitle: "Homework Assignment: Augmented Reality Handed Out"
-        dlink: "Assignments/Programming/AugmentedReality"
-        points: 100
-        rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Accessible Design for Users With Disabilities"
         rlink: "https://www.nngroup.com/articles/accessible-design-for-users-with-disabilities/"
@@ -354,11 +345,14 @@ schedule:
     link: "Activities/liascript-variablereward.md"
     liapage: true
     deliverables:
-      - dtitle: "Homework Assignment: Augmented Reality First Draft Due"
+      - dtitle: "Homework Assignment: Eye Tracking Due"
+        dlink: "Assignments/Programming/EyeTracking"
+        points: 100
+        rubricpath: "_pages/ProgrammingAssignments/asmt-eyetracking.md"
+      - dtitle: "Homework Assignment: Augmented Reality Handed Out"
         dlink: "Assignments/Programming/AugmentedReality"
-        points: 9
+        points: 100
         rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "Riek and Howard - HRI Code of Ethics"
         rlink: "https://robots.law.miami.edu/2014/wp-content/uploads/2013/06/a-code-of-ethics-for-the-human-robot-interaction-profession-riek-howard.pdf"
@@ -385,14 +379,11 @@ schedule:
     link: "Activities/liascript-designprinciples.md"
     liapage: true
     deliverables:
-      - dtitle: "Homework Assignment: Augmented Reality Due"
+      - dtitle: "Homework Assignment: Augmented Reality First Draft Due"
         dlink: "Assignments/Programming/AugmentedReality"
-        points: 100
+        points: 9
         rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
-      - dtitle: "Homework Assignment: AutoGen AI Agents Handed Out"
-        dlink: "Assignments/Programming/AutoGenAI"
-        points: 100
-        rubricpath: "_pages/ProgrammingAssignments/asmt-autogenai.md"
+        rubricsection: first_draft
       - dtitle: "Research Report: Research Report Handed Out"
         dlink: "Projects/Report"
         points: 100
@@ -420,6 +411,11 @@ schedule:
     title: "Signifiers in Constrained Environments"
     link: "Activities/liascript-constrainedapplications.md"
     liapage: true
+    deliverables:
+      - dtitle: "Homework Assignment: Augmented Reality Due"
+        dlink: "Assignments/Programming/AugmentedReality"
+        points: 100
+        rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
     readings:
       - rtitle: "US Tech and China's Surveillance State"
         rlink: "https://theintercept.com/2019/07/11/china-surveillance-google-ibm-semptian/"
@@ -449,11 +445,6 @@ schedule:
         rubricpath: "_pages/Projects/proj-final.md"
         rubricsection: first_draft
         submission_types: "written"
-      - dtitle: "Homework Assignment: AutoGen AI Agents First Draft Due"
-        dlink: "Assignments/Programming/AutoGenAI"
-        points: 9
-        rubricpath: "_pages/ProgrammingAssignments/asmt-autogenai.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "Boeing 737 Max Safety System Vetoed"
         rlink: "https://www.nytimes.com/2019/10/02/business/boeing-737-max-crashes.html"
@@ -519,10 +510,12 @@ schedule:
     date: "1"
     title: "Final Project Stakeholder Feedback Session"
     deliverables:
-      - dtitle: "Homework Assignment: AutoGen AI Agents Due"
-        dlink: "Assignments/Programming/AutoGenAI"
-        points: 100
-        rubricpath: "_pages/ProgrammingAssignments/asmt-autogenai.md"
+      - dtitle: "Research Report: Research Report First Draft Due"
+        dlink: "Projects/Report"
+        points: 25
+        rubricpath: "_pages/Projects/proj-report.md"
+        rubricsection: first_draft
+        submission_types: "written"
     readings:
       - rtitle: "Microsoft AI Principles"
         rlink: "https://www.microsoft.com/en-us/ai/responsible-ai?activetab=pivot1:primaryr6"
@@ -533,13 +526,6 @@ schedule:
   - week: "13"
     date: "0"
     title: "Final Project Workshop"
-    deliverables:
-      - dtitle: "Research Report: Research Report First Draft Due"
-        dlink: "Projects/Report"
-        points: 25
-        rubricpath: "_pages/Projects/proj-report.md"
-        rubricsection: first_draft
-        submission_types: "written"
     readings:
       - rtitle: "Ackerman - My Fight With a Sidewalk Robot"
         rlink: "https://www.bloomberg.com/news/articles/2019-11-19/why-tech-needs-more-designers-with-disabilities"
