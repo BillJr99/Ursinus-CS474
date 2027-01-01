@@ -34,7 +34,7 @@ This program records from the microphone, turns speech into text, and speaks the
 # on mac: brew install portaudio
 # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
 # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
-# pip3 install pyaudio speechrecognition disutils setuptools
+# pip3 install pyaudio speechrecognition setuptools
 # alternatively: pip3 install pipwin pypiwin32 && python -m pipwin install pyaudio
 # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/downloads/
 
@@ -104,7 +104,7 @@ This version hands the audio to a function (a callback) whenever someone speaks,
 # on mac: brew install portaudio
 # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
 # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
-# pip3 install pyaudio speechrecognition disutils setuptools
+# pip3 install pyaudio speechrecognition setuptools
 # alternatively: pip3 install pipwin pypiwin32 && python -m pipwin install pyaudio
 # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/downloads/
 
