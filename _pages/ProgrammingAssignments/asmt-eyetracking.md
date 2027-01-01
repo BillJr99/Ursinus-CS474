@@ -159,7 +159,7 @@ info:
       rlink: "../../Activities/EyeTracking"
     - rlink: "https://medium.com/@stepanfilonov/tracking-your-eyes-with-python-3952e66194a6"
       rtitle: "Filonov, S. - Tracking your eyes with Python"
-    - rlink: "https://towardsdatascience.com/real-time-eye-tracking-using-opencv-and-dlib-b504ca724ac6"
+    - rlink: "https://web.archive.org/web/20230618225803/https://towardsdatascience.com/real-time-eye-tracking-using-opencv-and-dlib-b504ca724ac6"
       rtitle: "Argawal, V. - Real-time eye tracking using OpenCV and Dlib"
     - rtitle: "What is eye tracking"
       rlink: "https://us.tobiidynavox.com/pages/what-is-eye-tracking"
