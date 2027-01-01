@@ -178,7 +178,7 @@ Your LaTeX report goes in academic journal format; [Overleaf](https://www.overle
 
 ## Example Code for ArUCo Card Detection and Image Overlay
 
-Here is an example for how to detect the ArUCo Pantone Color Cards:
+Here is an example for how to detect the ArUCo Pantone Color Cards.  It needs a webcam and a printed ArUco card.
 
 ```bash
 pip install opencv-contrib-python imutils
@@ -297,7 +297,7 @@ while True:
 
 ### Replacing the Stock Image with a Custom OpenCV Canvas
 
-You can create your own objects and display them instead of a static image, if you like.  OpenCV creates a `canvas` object to represent these graphic panes, including images loaded from files.  So, you could remove the `source = cv2.imread(args["source"])` line (and the `argparse` code above it, which parses your command line arguments to obtain the file path of this source image), and replace it with something like `source = create_canvas()`, which is a function you can create.  Here's a demo function:
+You can create your own objects and display them instead of a static image, if you like.  OpenCV creates a `canvas` object to represent these graphic panes, including images loaded from files.  So, you could remove the `source = cv2.imread(args["source"])` line (and the `argparse` code above it, which parses your command line arguments to obtain the file path of this source image), and replace it with something like `source = create_canvas()`, which is a function you can create.  Here's a demo function (an excerpt: it assumes `np` and `cv2` are already imported):
 
 ```python
 def create_canvas(width=640, height=480):
@@ -326,7 +326,7 @@ def create_canvas(width=640, height=480):
 
 ## Example Code for Measuring WiFi Signal Strength
 
-Below is starter code to return a dictionary of WiFi names (SSID's) and their signal strengths:
+Below is starter code to return a dictionary of WiFi names (SSID's) and their signal strengths.  On Linux it runs `nmcli`, on macOS `airport`, and on Windows `netsh`, so it needs that wireless tool installed.
 
 ```python
 import subprocess

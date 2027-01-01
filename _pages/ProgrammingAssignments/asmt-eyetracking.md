@@ -192,6 +192,8 @@ Your LaTeX report goes in academic journal format; [Overleaf](https://www.overle
 
 There are a few possible approaches to detecting eye movements using the example we considered in class (reproduced below from [https://gist.githubusercontent.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c/raw/7505fedc8cfaefbc8f26d8b6f506e2c66e2873ec/eye_tracking.py](https://gist.githubusercontent.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c/raw/7505fedc8cfaefbc8f26d8b6f506e2c66e2873ec/eye_tracking.py)):
 
+The example needs a webcam and the `shape_68.dat` landmark model.
+
 ```python
 import cv2
 import dlib
@@ -281,7 +283,7 @@ cv2.destroyAllWindows()
 
 ### Tracing Eye Center Movement over Time
 
-You can call the function below from your processing loop, which will return an array of numbers representing the x and y coordinate of the detected center of the eye gaze.  This gaze is defined as the mean of the predicted left and right eye positions.
+You can call the function below (an excerpt) from your processing loop, which will return an array of numbers representing the x and y coordinate of the detected center of the eye gaze.  This gaze is defined as the mean of the predicted left and right eye positions.
 
 You could store this value in each iteration, and compare it to the value you observed in the prior iteration.  If the x or y coordinate has increased or decreased, you can infer that the eye gaze has moved up or down the screen.  You might play with the thresholds by which these values have changed: for example, you wouldn't want to decide that the eye has moved up the screen if the pixel value changed by 1 or 2.  You can experiment with a threshold value for this purpose.
 
@@ -301,7 +303,7 @@ def get_eye_center(shape, left, right):
 
 ### Measuring Relative Eye Contour Brightness
 
-Another approach is to compare the detected eye brightness on the left side of the eye versus the right side (and the top versus the bottom).  The briger portion of the eye indicates that more of that part of the eye was detected and visible, and thus you are looking in the opposite direction.  Here is a function you can call from your loop to do this:
+Another approach is to compare the detected eye brightness on the left side of the eye versus the right side (and the top versus the bottom).  The briger portion of the eye indicates that more of that part of the eye was detected and visible, and thus you are looking in the opposite direction.  Here is a function (an excerpt) you can call from your loop to do this:
 
 ```python
 def analyze_gaze_direction(eye_region):
@@ -335,7 +337,7 @@ You can pass `eyes` or `eyes_grey` to this function for the color or greyscale c
 
 ## Mirroring your Webcam
 
-If (and only if) you need to mirror your webcam horizontally using OpenCV, you can add this line:
+If (and only if) you need to mirror your webcam horizontally using OpenCV, you can add this line (an excerpt):
 
 ```python
 img = cv2.flip(img, 1) # 1 = flip horizontally
@@ -355,7 +357,7 @@ The second parameter to `flip` indicates how to flip:
 
 ## Printing Words to the Screen
 
-You can display words on the screen using OpenCV with the following code.  You can make this into a function and call it from your processing loop (perhaps before you check the eye position):
+You can display words on the screen using OpenCV with the following code (an excerpt).  You can make this into a function and call it from your processing loop (perhaps before you check the eye position):
 
 ```python
 #texts = ["BLUE", "RED"]
