@@ -503,9 +503,6 @@ schedule:
   - week: "12"
     date: "0"
     title: "Final Project Stakeholder Feedback Session"
-    readings:
-      - rtitle: "The Paper That Forced Timnit Gebru Out"
-        rlink: "https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/"
   - week: "12"
     date: "1"
     title: "Final Project Stakeholder Feedback Session"
@@ -516,13 +513,6 @@ schedule:
         rubricpath: "_pages/Projects/proj-report.md"
         rubricsection: first_draft
         submission_types: "written"
-    readings:
-      - rtitle: "Microsoft AI Principles"
-        rlink: "https://www.microsoft.com/en-us/ai/responsible-ai?activetab=pivot1:primaryr6"
-      - rtitle: "Health Care Algorithm and Bias"
-        rlink: "https://www.wired.com/story/how-algorithm-favored-whites-over-blacks-health-care/"
-      - rtitle: "Dissecting Racial Bias in an Algorithm"
-        rlink: "https://www.science.org/doi/10.1126/science.aax2342"
   - week: "13"
     date: "0"
     title: "Final Project Workshop"
