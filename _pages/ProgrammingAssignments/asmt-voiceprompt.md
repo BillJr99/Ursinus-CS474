@@ -12,59 +12,32 @@ info:
     - To write a program that uses voice prompts for engagement
     - To consider the affordances and signifiers necessary to implement a voice system
     - To consider and mitigate the accessibility challenges when combining voice and text interaction    
-  first_draft:
-    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
-    rubric:
-      - description: "Plan: conversation flowchart"
-        one: "No flowchart or plan yet."
-        two: "A flowchart with prompts but without the error paths, or a plan with no tests described."
-        three: "A flowchart with every prompt, expected answer and recovery path, and the problem you chose."
-      - description: "Working start: pipeline"
-        one: "The class example does not run on your machine."
-        two: "The class example runs, or your logic runs with the keyboard stub, but not both."
-        three: "The unmodified class example hears and repeats you, and your core logic runs on a simple case."
-      - description: "Questions for feedback"
-        one: "No questions or notes."
-        two: "A question is asked, but not what you tried."
-        three: "Specific questions about what is hard, with what you already tried."
-      - description: "On time"
-        one: "Submitted after the draft deadline closed, or not submitted."
-        two: "Submitted 1 or more days late, so the late penalty applies."
-        three: "Submitted on or before the due date and time."
-      - description: "Documentation and submission logistics"
-        one: "No README or notes, or the draft is not where the directions say to put it."
-        two: "Notes are included but do not say how to run what exists so far, or one link or file does not open."
-        three: "A README or note says how to run what exists so far; the draft is submitted once, in the right place, and opens."
-      - description: "Files, organization and naming"
-        one: "Files are missing or unlabeled, or the folder holds build output, caches or secrets."
-        two: "Files are present but some are extra, hard to find, or named so that no one can tell what they hold."
-        three: "Only the needed files are included, with each part in its own folder or file, and with the names the assignment specifies or otherwise one convention of your choosing."
   rubric:
-    - weight: 6
+    - weight: 8
       description: "Voice-only interaction"
       preemerging: "The program requires the keyboard, mouse or screen to operate, or it does not run."
       beginning: "The program mostly works by voice, but the user must read the screen or type at one or more steps."
       progressing: "The task can be finished by voice, but the user is helped by on-screen text at one step."
       proficient: "The full task is finished by speech alone: no text on screen is needed to operate the program, and the finished program does not use the keyboard stub."
-    - weight: 6
+    - weight: 8
       description: "Ready cues and concise prompts"
       preemerging: "The user cannot tell when to speak or what to say."
       beginning: "Some prompts exist, but they are long or do not say when the program is listening."
       progressing: "Most prompts say when to speak and what kind of answer is expected; one or two are unclear."
       proficient: "Every prompt is short, says what kind of answer is expected, and an audible cue tells the user when the program is ready for a response."
-    - weight: 7
+    - weight: 9
       description: "Recognition errors and confirmation"
       preemerging: "A recognition failure crashes the program or is silently ignored."
       beginning: "Some of the three recognition exceptions are caught, but the program does not re-prompt or confirm."
       progressing: "Unrecognized speech is caught and re-prompted; confirmation of what was heard is missing at one or more steps."
       proficient: "Unknown speech, request errors and silence are each caught and re-prompted, and the program confirms what it heard (especially at low confidence) before acting."
-    - weight: 5
+    - weight: 7
       description: "Self-prompt pickup and listening delays"
       preemerging: "The program hears its own prompts as user input and no listening settings are chosen."
       beginning: "A delay or setting is used, but it is not explained and the program still misfires on its own speech."
       progressing: "The program avoids hearing its own prompts and sets listening thresholds, with limited explanation of the chosen values."
       proficient: "The program does not respond to its own prompts, the pause threshold and timeout fit the expected answer length, and the report explains how you chose them."
-    - weight: 14
+    - weight: 16
       description: "Algorithm implementation: chosen problem"
       preemerging: "The common-time finder or the room maze fails on the test inputs, or the program does not run."
       beginning: "The chosen problem works for some test inputs but fails on one or more minor cases (for example, no common time, a dead-end room)."
@@ -148,12 +121,6 @@ info:
       beginning: "Some names follow the assignment, but many others do not say what they hold, or a reader cannot see any convention."
       progressing: "You use the names the assignment specifies; other names follow one convention of your choosing, with a few lapses."
       proficient: "You use the names the assignment specifies exactly; every other name follows one convention of your choosing, applied the same way throughout, and says what the item is."
-    - weight: 10
-      description: "Use of first-draft feedback"
-      preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
-      beginning: "The feedback is mentioned, but the revision changes little."
-      progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
-      proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
   readings:
     - rtitle: "Modalities - Voice Prompt Activity"
       rlink: "../../Activities/VoicePrompt"
@@ -280,7 +247,7 @@ Pace yourself against these checkpoints; each is an observable state of your pro
 
 ## How It Is Graded
 
-The rubric at the bottom of this page lists every item. Each row has four levels, and the Proficient column describes full credit. The first-draft rubric, if there is one, scores the draft on its own. Read the Proficient column before you start, and again before you submit.
+The rubric at the bottom of this page lists every item. Each row has four levels, and the Proficient column describes full credit. Read the Proficient column before you start, and again before you submit.
 
 ## Self-Check
 
