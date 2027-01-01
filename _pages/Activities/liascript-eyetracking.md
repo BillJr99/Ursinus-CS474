@@ -89,7 +89,7 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 Supplemental reading for the assignment:
 
 - [Filonov, S. - Tracking your eyes with Python](https://medium.com/@stepanfilonov/tracking-your-eyes-with-python-3952e66194a6)
-- [Argawal, V. - Real-time eye tracking using OpenCV and Dlib](https://towardsdatascience.com/real-time-eye-tracking-using-opencv-and-dlib-b504ca724ac6)
+- [Argawal, V. - Real-time eye tracking using OpenCV and Dlib](https://web.archive.org/web/20230618225803/https://towardsdatascience.com/real-time-eye-tracking-using-opencv-and-dlib-b504ca724ac6)
 - [Haar Cascade training data](https://github.com/opencv/opencv/tree/master/data/haarcascades)
 - [dlib shape68 training files](http://dlib.net/files/)
 - [CMake download](https://cmake.org/download/)
