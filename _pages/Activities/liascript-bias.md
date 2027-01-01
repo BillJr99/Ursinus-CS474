@@ -63,9 +63,7 @@ Click the badge to run the notebook in your browser with Google Colab. You can a
 
 - [ProPublica - Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing) - an investigation of the COMPAS risk tool, where two fairness definitions in the notebook mathematically conflict.
 - [Gender Shades (Buolamwini and Gebru, 2018)](http://gendershades.org/) - an audit that found commercial face-analysis systems performed far worse on darker-skinned women.
-- [Google - People + AI Guidebook](https://pair.withgoogle.com/guidebook/) - patterns for AI interfaces that show model limits and confidence to users.
 
 Readings behind today's discussion:
 
 - [The Bias Blind Spot and Unconscious Bias in Design](https://www.interaction-design.org/literature/article/the-bias-blind-spot-and-unconscious-bias-in-design)
-- [Color blind? Artificial intelligence could improve the treatment of breast cancer, but there are worries it might worsen disparities](https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=96716b03-dbbf-43e2-988d-5905d1a1167c&appid=1165)
