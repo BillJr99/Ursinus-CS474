@@ -212,11 +212,6 @@ schedule:
         dlink: "Assignments/Programming/VoicePrompt"
         points: 100
         rubricpath: "_pages/ProgrammingAssignments/asmt-voiceprompt.md"
-      - dtitle: "Homework Assignment: Voice Prompts First Draft Due"
-        dlink: "Assignments/Programming/VoicePrompt"
-        points: 9
-        rubricpath: "_pages/ProgrammingAssignments/asmt-voiceprompt.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "Haubursin - Phones Are Designed to Be Addicting"
         rlink: "https://www.vox.com/2018/02/27/17053758/phone-addictive-design-google-apple"
@@ -338,11 +333,6 @@ schedule:
         dlink: "Assignments/Programming/AugmentedReality"
         points: 100
         rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
-      - dtitle: "Homework Assignment: Augmented Reality First Draft Due"
-        dlink: "Assignments/Programming/AugmentedReality"
-        points: 9
-        rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "Accessible Design for Users With Disabilities"
         rlink: "https://www.nngroup.com/articles/accessible-design-for-users-with-disabilities/"
@@ -363,6 +353,12 @@ schedule:
     title: "Variable Reward"
     link: "Activities/liascript-variablereward.md"
     liapage: true
+    deliverables:
+      - dtitle: "Homework Assignment: Augmented Reality First Draft Due"
+        dlink: "Assignments/Programming/AugmentedReality"
+        points: 9
+        rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Riek and Howard - HRI Code of Ethics"
         rlink: "https://robots.law.miami.edu/2014/wp-content/uploads/2013/06/a-code-of-ethics-for-the-human-robot-interaction-profession-riek-howard.pdf"
