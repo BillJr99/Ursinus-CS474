@@ -180,9 +180,12 @@ Your LaTeX report goes in academic journal format; [Overleaf](https://www.overle
 
 Here is an example for how to detect the ArUCo Pantone Color Cards:
 
+```bash
+pip install opencv-contrib-python imutils
+```
+
 ```python
 # https://www.pyimagesearch.com/2021/01/04/opencv-augmented-reality-ar/
-# pip install opencv-contrib-python imutils
 
 import numpy as np
 import argparse
@@ -406,8 +409,11 @@ print(wifi_info)
 
 Below is a function that returns your approximate latitude and longitude if geocoding services are available on your device:
 
+```bash
+pip install geocoder
+```
+
 ```python
-# pip install geocoder
 import geocoder
 
 def get_current_location():
