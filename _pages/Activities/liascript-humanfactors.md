@@ -25,7 +25,7 @@ Work in teams. Answer each question on your own first, then compare, and choose 
 
 Open Windows 1.0 in your browser ([full-page link](https://www.pcjs.org/software/pcx86/sys/windows/1.01/)):
 
-<iframe src="https://www.pcjs.org/software/pcx86/sys/windows/1.01/" width="100%" height="800"></iframe>
+<iframe title="Embedded content: www.pcjs.org 1.01" src="https://www.pcjs.org/software/pcx86/sys/windows/1.01/" width="100%" height="800"></iframe>
 
 **Do:** Run two applications in Windows 1.0. How might one copy data between them?
 

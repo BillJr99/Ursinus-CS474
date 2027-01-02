@@ -27,7 +27,7 @@ Work in teams. Answer each question on your own first, then compare, and choose 
 
 Keep the heuristics open: [Nielsen's ten usability heuristics (summary PDF)](https://media.nngroup.com/media/articles/attachments/Heuristic_Summary1_Letter-compressed.pdf)
 
-<iframe src="https://media.nngroup.com/media/articles/attachments/Heuristic_Summary1_Letter-compressed.pdf" width="100%" height="800"></iframe>
+<iframe title="Embedded content: media.nngroup.com Heuristic_Summary1_Letter-compressed.pdf" src="https://media.nngroup.com/media/articles/attachments/Heuristic_Summary1_Letter-compressed.pdf" width="100%" height="800"></iframe>
 
 **Discuss:** What universal design elements do you see in software or hardware systems?
 

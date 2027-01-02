@@ -24,7 +24,7 @@ Work in teams. Answer each question on your own first, then compare, and choose 
 
 Read the tutorial: [Rosebrock, A. - OpenCV Augmented Reality (AR)](https://www.pyimagesearch.com/2021/01/04/opencv-augmented-reality-ar/)
 
-<iframe src="https://www.pyimagesearch.com/2021/01/04/opencv-augmented-reality-ar/" width="100%" height="800"></iframe>
+<iframe title="Embedded content: www.pyimagesearch.com opencv-augmented-reality-ar" src="https://www.pyimagesearch.com/2021/01/04/opencv-augmented-reality-ar/" width="100%" height="800"></iframe>
 
 **Discuss:** What sensors might you detect to display information about your surroundings, such as available wifi signals, or the location of a particular building on campus?
 
