@@ -16,7 +16,7 @@ info:
   course_prerequisites: "CS275 Software Engineering"
   course_start_date: "2024/01/15"
   course_end_date: "2024/05/01"
-  course_description: "The study of human-computer interaction enables system architects to design useful, efficient, and enjoyable computer interfaces. This course teaches the theory, design procedure, and programming practices behind effective human interaction with computers. This course satisfies the College requirement for a capstone experience in the major. Offered in the spring semester of even years. Two and a half hours per week."
+  course_description: "The study of human-computer interaction enables system architects to design useful, efficient, and enjoyable computer interfaces. This course teaches the theory, design procedure, and programming practices behind effective human interaction with computers. This course satisfies the College requirement for a capstone experience in the major. Offered in the spring semester of even years. Three hours per week."
   welcome_message: "Welcome to CS474!  In this course we will examine the scientific methods by which effective interfaces between humans and technology are designed.  We will explore the ways in which human psychology and physiology are leveraged to facilitate seamless human experiences, and how these are sometimes exploited to coerce engagement.  We will study how deficiencies in interface design are identified, and how remedies are determined.  We will apply these principles through the iterative design and development of a stakeholder-based system."
   class_meets_days:
     isM: false
