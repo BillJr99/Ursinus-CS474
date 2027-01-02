@@ -117,7 +117,7 @@ info:
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
       beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens without a login request, and the work names its author (or every team member)."
+      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens (for the repository, check that I am a collaborator, so I can open it), and the work names its author (or every team member)."
     - weight: 5
       description: "Documented"
       preemerging: "No README and few or no comments in the code."
@@ -416,7 +416,7 @@ Eye tracking has more moving parts than the voice assignment, so stage your work
 - `README.md`: the problem you chose, how to install the dependencies (including `dlib`), the exact command to run the program, and your answers to the questions on this page (how you signal readiness for a response and how you indicate correctness).
 - Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design and flowchart, rationale, stakeholder evaluation (including your tester's session), and revisions.
 - Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.
-- Where to submit: submit through Canvas, as a link to your GitHub repository (make sure the link opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+- Where to submit: submit through Canvas, as a link to your GitHub repository (check that I am a collaborator, so I can open it) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
 
 ## How It Is Graded
 

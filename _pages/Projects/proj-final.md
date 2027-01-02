@@ -148,7 +148,7 @@ info:
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
       beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the place the directions give (the shared repository link and the report, presentation and code files), with all members named. Every link opens without a login request, and the work names its author (or every team member)."
+      proficient: "Submitted once, in the place the directions give (the shared repository link and the report, presentation and code files), with all members named. Every link opens (for the repository, check that I am a collaborator, so I can open it), and the work names its author (or every team member)."
     - weight: 5
       description: "Documented"
       preemerging: "No README and few or no comments in the code."
@@ -217,7 +217,7 @@ If your project has a web front end (or a project website), the [Front End Devel
 
 ## What to Turn In
 
-Submit the project once per team, through Canvas, as a link to your shared repository (make sure the link opens without a login request). One team member submits, and every team member's name appears in the submission comment and at the top of the README.
+Submit the project once per team, through Canvas, as a link to your shared repository (check that I am a collaborator, so I can open it). One team member submits, and every team member's name appears in the submission comment and at the top of the README.
 
 - The project's source code, with comments that explain why, not just what, and a commit history that shows every member's contributions.
 - `README.md`: the project's purpose, how to install and run it, each member's role, and its contributors.
@@ -237,6 +237,6 @@ Before you submit, check that:
 
 - Your group of 2 to 3 was approved by e-mail before you started.
 - Every member has commits and a speaking role.
-- The design plan, design report, README, slides and source code are all in the submission, and the repository link opens without a login request.
+- The design plan, design report, README, slides and source code are all in the submission, and I am a collaborator on the repository, so I can open it.
 - Stakeholder feedback shows up as revisions in the report.
 - Nothing extra (build files, secrets) is in the submission.

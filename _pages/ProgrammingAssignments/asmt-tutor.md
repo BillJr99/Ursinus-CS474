@@ -100,7 +100,7 @@ info:
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
       beginning: "Submitted in the right place, but a problem forced extra work: a broken link, a second copy, the wrong file type, or the wrong folder."
       progressing: "Submitted once in the right place and format, with one small slip, such as one link that asks for a login or one file in the wrong format."
-      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens without a login request, and the work names its author (or every team member)."
+      proficient: "Submitted once, in the place and format the directions give (the course repository or Canvas upload), with the code, README and report PDF together. Every link opens (for the repository, check that I am a collaborator, so I can open it), and the work names its author (or every team member)."
     - weight: 5
       description: "Documented"
       preemerging: "No README and few or no comments in the code."
@@ -175,7 +175,7 @@ Design the psychology first, then write the code:
 - `README.md`: your subject, how to install and run the tutor, and how to add content.
 - Your design report as a PDF and its LaTeX source (`.tex` and any figures): the Hooked-loop table, where each mechanism lives, your timed sessions, your revisions, and your ethical reflection.
 - Do not include: compiled files, `__pycache__` folders, virtual environments, IDE or operating system files (`.idea`, `.vscode`, `.DS_Store`), large downloads, old copies, or API keys and other secrets. For a repository submission, add a `.gitignore` that excludes them.
-- Submit through Canvas, as a link to your GitHub repository (check that it opens without a login request) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
+- Submit through Canvas, as a link to your GitHub repository (check that I am a collaborator, so I can open it) or as one zip file. Submit once, and put your name at the top of the README and the report. This is an individual assignment unless your instructor tells you otherwise.
 
 ## How It Is Graded
 

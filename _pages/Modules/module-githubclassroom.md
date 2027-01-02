@@ -2,6 +2,7 @@
 layout: module
 permalink: /Modules/GithubClassroom/Module
 title: "CS474: Human Computer Interaction - Creating Your Own Assignment Repository"
+instructorgithub: BillJr99
 
 info:
   prev: "../Github/Module2"
@@ -25,7 +26,7 @@ For every repository assignment:
 2. **Clone it to your computer.** On the new repository page, click the green **Code** button, copy
    the HTTPS address, and run `git clone <your repository url>`.
 3. **Add me as a collaborator.** On github.com, open your repository, click **Settings**, then
-   **Collaborators**, then **Add people**, and add me (the GitHub name on the syllabus page). I need
+   **Collaborators**, then **Add people**, and add me (`{{ page.instructorgithub }}`). I need
    this to see your work and grade it.
 4. **Work, commit and push.** Run `git add`, `git commit -m "..."` and `git push` early and often.
    Only your latest pushed commit counts, so an early push never hurts you.
