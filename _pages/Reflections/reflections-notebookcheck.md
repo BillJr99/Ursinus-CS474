@@ -26,7 +26,7 @@ info:
     - "At least some papers have meaningful reflections shared both in the notebook and via the discussion threads"
     
   rubric:
-    - weight: 20
+    - weight: 21
       description: "Reflection posted on each assigned reading"
       preemerging: "Fewer than a third of the readings have a reflection."
       beginning: "A third to a half of the readings have a reflection."
@@ -56,12 +56,12 @@ info:
       beginning: "A few notes, without reflection."
       progressing: "Some papers have notebook reflections."
       proficient: "Notebook pages for the readings add ideas that are not in your discussion posts."
-    - weight: 6
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
-      proficient: "Submitted on or before the date of the check."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."

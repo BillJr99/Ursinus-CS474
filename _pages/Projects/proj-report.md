@@ -44,9 +44,9 @@ info:
         one: "Little text is written."
         two: "Some sections are written, such as background and paper summaries, but not synthesis or future work."
         three: "Most sections are drafted, including a synthesis and a Future Work section."
-      - description: "On time"
-        one: "Submitted after the draft deadline closed, or not submitted."
-        two: "Submitted 1 or more days late, so the late penalty applies."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
         three: "Submitted on or before the due date and time."
       - description: "Documented: BibTeX citations"
         one: "No bibliography or in-text citations."
@@ -87,7 +87,7 @@ info:
       beginning: "3 or 4 academic references or some are not academic."
       progressing: "5 academic references, some discussed only briefly."
       proficient: "At least 5 meaningful academic references (not only websites) are each discussed in the report."
-    - weight: 10
+    - weight: 9
       description: "Synthesis around the thesis"
       preemerging: "No synthesis."
       beginning: "Papers are summarized one after another, with no common thread."
@@ -129,11 +129,11 @@ info:
       beginning: "The presentation does not summarize the paper, or exceeds time greatly."
       progressing: "A presentation summarizes the paper, with timing or clarity problems."
       proficient: "You submitted a 10-minute presentation that summarizes the paper, along with the report, and presented it to the class."
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"
@@ -197,7 +197,7 @@ For your given topic, research several recent papers related to the topic. You c
 
 Your goal is to formulate a thesis around your topic, survey the literature and summarize the current state-of-the-art in your chosen space, and then synthesize what you've read into a cohesive message supporting your thesis. You should conclude with "Future Work" in which you summarize your vision for the field. In other words: what do these papers provide that is beneficial, and what do they leave open for someone to use this state-of-the-art as a springboard to build upon?
 
-## First Draft (25 Points)
+## First Draft (18 Points)
 
 Prepare a first draft for feedback, which you will incorporate into your final report
 

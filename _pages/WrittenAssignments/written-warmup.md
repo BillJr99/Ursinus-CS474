@@ -18,7 +18,7 @@ info:
   points: 15
   
   rubric:
-    - weight: 16
+    - weight: 17
       description: "Personal survey answered (items 1 to 11)"
       preemerging: "Fewer than half of the items are answered."
       beginning: "About half to three quarters of the items are answered."
@@ -66,12 +66,12 @@ info:
       beginning: "The quiz is taken, with fewer than half correct."
       progressing: "The quiz is taken, with most questions correct."
       proficient: "The quiz is taken and all four questions (late penalty, when deliverables close, the On-Time Submissions category, work during finals week) are correct."
-    - weight: 6
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
