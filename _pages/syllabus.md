@@ -321,7 +321,7 @@ schedule:
     deliverables:
       - dtitle: "Homework Assignment: Eye Tracking First Draft Due"
         dlink: "Assignments/Programming/EyeTracking"
-        points: 9
+        points: 18
         rubricpath: "_pages/ProgrammingAssignments/asmt-eyetracking.md"
         rubricsection: first_draft
     readings:
@@ -381,7 +381,7 @@ schedule:
     deliverables:
       - dtitle: "Homework Assignment: Augmented Reality First Draft Due"
         dlink: "Assignments/Programming/AugmentedReality"
-        points: 9
+        points: 18
         rubricpath: "_pages/ProgrammingAssignments/asmt-ar.md"
         rubricsection: first_draft
       - dtitle: "Research Report: Research Report Handed Out"
@@ -441,7 +441,7 @@ schedule:
     deliverables:
       - dtitle: "Final Project: Proposal Due"
         dlink: "Projects/Final"
-        points: 10
+        points: 15
         rubricpath: "_pages/Projects/proj-final.md"
         rubricsection: first_draft
         submission_types: "written"
@@ -509,7 +509,7 @@ schedule:
     deliverables:
       - dtitle: "Research Report: Research Report First Draft Due"
         dlink: "Projects/Report"
-        points: 25
+        points: 18
         rubricpath: "_pages/Projects/proj-report.md"
         rubricsection: first_draft
         submission_types: "written"
