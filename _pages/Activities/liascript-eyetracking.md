@@ -93,5 +93,5 @@ Supplemental reading for the assignment:
 - [Filonov, S. - Tracking your eyes with Python](https://medium.com/@stepanfilonov/tracking-your-eyes-with-python-3952e66194a6)
 - [Argawal, V. - Real-time eye tracking using OpenCV and Dlib](https://web.archive.org/web/20230618225803/https://towardsdatascience.com/real-time-eye-tracking-using-opencv-and-dlib-b504ca724ac6)
 - [Haar Cascade training data](https://github.com/opencv/opencv/tree/master/data/haarcascades)
-- [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2) - decompress it and save it as `shape_68.dat`. dlib's [license](http://dlib.net/license.html) is the Boost Software License, which permits course use.
+- [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2) - decompress it and save it as `shape_68.dat`. [dlib's model page](https://github.com/davisking/dlib-models) says it was trained on the iBUG 300-W photos, whose license excludes commercial use, so keep it to course work.
 - [CMake download](https://cmake.org/download/)

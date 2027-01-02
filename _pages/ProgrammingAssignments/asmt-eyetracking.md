@@ -192,7 +192,7 @@ Your LaTeX report goes in academic journal format; [Overleaf](https://www.overle
 
 There are a few possible approaches to detecting eye movements using the example we considered in class (reproduced below from [https://gist.githubusercontent.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c/raw/7505fedc8cfaefbc8f26d8b6f506e2c66e2873ec/eye_tracking.py](https://gist.githubusercontent.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c/raw/7505fedc8cfaefbc8f26d8b6f506e2c66e2873ec/eye_tracking.py)):
 
-The example needs a webcam and the `shape_68.dat` landmark model. Download [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2), decompress it, and save it as `shape_68.dat`. dlib's [license](http://dlib.net/license.html) is the Boost Software License, which permits use, reproduction and distribution for course work.
+The example needs a webcam and the `shape_68.dat` landmark model. Download [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2), decompress it, and save it as `shape_68.dat`. [dlib's model page](https://github.com/davisking/dlib-models) says it was trained on the iBUG 300-W photos, whose license excludes commercial use, so keep it to course work.
 
 ```python
 import cv2
