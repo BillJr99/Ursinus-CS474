@@ -29,6 +29,42 @@ Open these two pages: [High contrast color schemes](https://www.schemecolor.com/
 
 **Do:** Pick one scheme from each page and test it with the [WebAIM contrast checker](https://webaim.org/resources/contrastchecker/).
 
+### A Real Theme, by Hand and in Code
+
+Many GitHub Pages sites use the `jekyll-theme-slate` stylesheet. Two of its colors sit on the `#f2f2f2` content background: body text `#373737` and links `#0F79D0`.
+
+Relative luminance linearizes each channel `c` from 0 to 1: `c / 12.92` when `c <= 0.03928`, otherwise `((c + 0.055) / 1.055) ^ 2.4`. Then `L = 0.2126 R + 0.7152 G + 0.0722 B`, and the ratio is `(Lighter + 0.05) / (Darker + 0.05)`.
+
+By hand for `#373737` on `#f2f2f2`: `55 / 255 = 0.2157`, so `((0.2157 + 0.055) / 1.055) ^ 2.4 = 0.0382` for each channel, and `L = 0.0382`. For `#f2f2f2`: `242 / 255 = 0.9490`, so `((0.9490 + 0.055) / 1.055) ^ 2.4 = 0.8879`, and `L = 0.8879`. The ratio is `(0.8879 + 0.05) / (0.0382 + 0.05) = 10.63`, which passes.
+
+Now the link. Linearizing `#0F79D0` gives channel values `R = 0.0048`, `G = 0.1912`, `B = 0.6308`, so `L = 0.1833`. Against `#f2f2f2` the ratio is `(0.8879 + 0.05) / (0.1833 + 0.05) = 4.02`. That passes large text (3:1) but fails WCAG AA for normal text (4.5:1).
+
+Fix it with a darker blue: `#0B5A9E` has `L = 0.0985`, and the same background gives `(0.8879 + 0.05) / (0.0985 + 0.05) = 6.32`. Add this override after the theme import:
+
+```css
+a, a:visited { color: #0B5A9E; }
+```
+
+Check all three numbers with a few lines of Python:
+
+```python
+def lum(h):
+    h = h.lstrip('#')
+    f = lambda c: (c / 12.92) if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    return .2126 * f(r) + .7152 * f(g) + .0722 * f(b)
+
+def ratio(a, b):
+    la, lb = lum(a), lum(b)
+    return (max(la, lb) + .05) / (min(la, lb) + .05)
+
+for pair in [('#373737', '#f2f2f2'), ('#0F79D0', '#f2f2f2'),
+             ('#0B5A9E', '#f2f2f2')]:
+    print(pair, round(ratio(*pair), 2))
+```
+
+**Do:** Run the snippet and match its three ratios to the ones worked out above. Then pick one failing pair on your own project page, choose a darker color until the ratio reaches at least 4.5, and record the before and after numbers.
+
 ## Design for Persons with Disabilities
 
 > "Clearing a path for people with special needs clears the path for everyone!" From RightsOnWheels (posted by Gerard K. Cohen, April 1, 2016).
