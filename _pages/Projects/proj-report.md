@@ -210,6 +210,7 @@ You should use LaTeX to format your report in academic journal format (you can u
 - A background section motivating the importance of the problem you are investigating
 - A section with subsections describing each of the papers you reviewed
 - A section that synthesizes your findings around your paper's central thesis
+- A future work section
 - A conclusion section
 - A bibliography of at least 5 academic references cited using BibTeX
 
