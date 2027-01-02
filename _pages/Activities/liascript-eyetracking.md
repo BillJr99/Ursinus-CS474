@@ -41,7 +41,7 @@ Two example programs are linked here:
 - [Real-time eye tracking with OpenCV and dlib (gist)](https://gist.github.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c)
 - [Eye-Tracker track.py (No_GUI branch)](https://github.com/stepacool/Eye-Tracker/blob/No_GUI/track.py)
 
-<iframe title="Embedded content: emgithub.com iframe.html" src="https://emgithub.com/iframe.html?target=https%3A%2F%2Fgithub.com%2Fstepacool%2FEye-Tracker%2Fblob%2FNo_GUI%2Ftrack.py&style=github&showBorder=on&showLineNumbers=on&showFileMeta=on&showCopy=on&fetchFromJsDelivr=on" width="100%" height="500" frameborder="0"></iframe>
+<iframe title="Eye-Tracker track.py source code on GitHub" src="https://emgithub.com/iframe.html?target=https%3A%2F%2Fgithub.com%2Fstepacool%2FEye-Tracker%2Fblob%2FNo_GUI%2Ftrack.py&style=github&showBorder=on&showLineNumbers=on&showFileMeta=on&showCopy=on&fetchFromJsDelivr=on" width="100%" height="500" frameborder="0"></iframe>
 
 **Do:** Install one of them, or read its code, and find the line that decides whether an eye is open or looking in a direction.
 

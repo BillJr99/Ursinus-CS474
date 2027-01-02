@@ -118,7 +118,7 @@ In 1968, [Douglas Engelbart](https://en.wikipedia.org/wiki/Douglas_Engelbart) ga
 
 ### Abridged and Annotated Version
 
-<iframe title="Embedded content: dougengelbart.org 374" src="https://dougengelbart.org/content/view/374/" width="100%" height="800"></iframe>
+<iframe title="Douglas Engelbart 1968 Mother of All Demos" src="https://dougengelbart.org/content/view/374/" width="100%" height="800"></iframe>
 
 ## What to Turn In
 
