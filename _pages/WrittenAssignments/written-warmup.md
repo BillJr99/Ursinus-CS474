@@ -167,7 +167,7 @@ The quiz asks about four policies: the late penalty per day, when a deliverable 
 
 Submit through Canvas, once, in the one submission for this assignment.
 
-- Your answers to the personal survey (questions 1 to 11) and the syllabus questions, in one document or in the Canvas text box.
+- Your answers to the personal survey (questions 1 to 11) first, then the syllabus questions, each in order, in one document or in the Canvas text box.
 - Your headshot, attached to the submission.
 - Your introduction post and your reply to a classmate. Post these on the forum; do not upload them.
 - The Syllabus Quiz, taken in Canvas.

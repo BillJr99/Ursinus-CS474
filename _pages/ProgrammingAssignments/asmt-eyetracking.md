@@ -192,7 +192,7 @@ Your LaTeX report goes in academic journal format; [Overleaf](https://www.overle
 
 There are a few possible approaches to detecting eye movements using the example we considered in class (reproduced below from [https://gist.githubusercontent.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c/raw/7505fedc8cfaefbc8f26d8b6f506e2c66e2873ec/eye_tracking.py](https://gist.githubusercontent.com/vardanagarwal/6e0d62f244d9d3280379689499bf990c/raw/7505fedc8cfaefbc8f26d8b6f506e2c66e2873ec/eye_tracking.py)):
 
-The example needs a webcam and the `shape_68.dat` landmark model.
+The example needs a webcam and the `shape_68.dat` landmark model. Download [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2), decompress it, and save it as `shape_68.dat`. [dlib's model page](https://github.com/davisking/dlib-models) says it was trained on the iBUG 300-W photos, whose license excludes commercial use, so keep it to course work.
 
 ```python
 import cv2
@@ -396,7 +396,7 @@ If you are timing eye movements to a certain location, you can use `time.time()`
 
 Eye tracking has more moving parts than the voice assignment, so stage your work deliberately:
 
-1. **Run the class example unmodified.**  Confirm the webcam opens, the 68-point face landmarks are found, and the eye contours render.  You will need the `shape_68.dat` model file and a working `dlib` install (see the activity page for build prerequisites) - solve this before writing any code of your own.
+1. **Run the class example unmodified.**  Confirm the webcam opens, the 68-point face landmarks are found, and the eye contours render.  You will need the `shape_68.dat` model file (download [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2), decompress it and save it as `shape_68.dat`) and a working `dlib` install (see the activity page for build prerequisites) - solve this before writing any code of your own.
 2. **Log before you interpret.**  Print `get_eye_center(...)` values (or the brightness readings from `analyze_gaze_direction`) to the console while you deliberately look left, right, up, and down.  Watch the numbers: how noisy are they?  How big is a *real* gaze shift compared to jitter?  This tells you your thresholds.
 3. **Classify screen regions, not pixels.**  Divide the screen into a small number of regions (2x2 is plenty to start).  Write a function that maps your gaze measurements to a region, and display the currently-detected region on screen so you can see what the system thinks in real time - this display is also the beginning of your user feedback design.
 4. **Add dwell-time selection.**  A selection should require the gaze to stay in a region for a sustained period (say 1-2 seconds), with a visible progress cue, or you will trigger on every stray glance (the "Midas touch" problem).
@@ -412,7 +412,7 @@ Eye tracking has more moving parts than the voice assignment, so stage your work
 
 - Naming: name files clearly and use the same convention throughout.
 - Your program's source code (`.py` files), with comments that explain why, not just what.
-- Any small data file your program needs, such as the word list for the dictation problem. Do not include the large `shape_68.dat` landmark model: say in the README where you downloaded it and where it must be placed.
+- Any small data file your program needs, such as the word list for the dictation problem. Do not include the large `shape_68.dat` landmark model: say in the README that you downloaded `shape_predictor_68_face_landmarks.dat.bz2` from dlib, decompressed it and saved it as `shape_68.dat`.
 - `README.md`: the problem you chose, how to install the dependencies (including `dlib`), the exact command to run the program, and your answers to the questions on this page (how you signal readiness for a response and how you indicate correctness).
 - Your design report as a PDF and its LaTeX source (`.tex` and any figures): your initial design and flowchart, rationale, stakeholder evaluation (including your tester's session), and revisions.
 - Do not include: compiled files or `__pycache__` folders, virtual environments, IDE or operating system files (such as `.idea`, `.vscode` or `.DS_Store`), large downloaded data, old copies of your work, or API keys and other secrets. For a repository submission, add a `.gitignore` file that excludes these.

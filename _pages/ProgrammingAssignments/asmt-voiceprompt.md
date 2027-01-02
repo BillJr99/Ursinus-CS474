@@ -159,9 +159,8 @@ Your LaTeX report goes in academic journal format; [Overleaf](https://www.overle
 The code example to get started is reproduced below; it needs a microphone and the packages named in the comments at the top.  However, it features several protocol issues that you will want to experiment with (among others!).  For example, should certain code be executing where it is to set various thresholds?  Should you be more judicious about catching exceptions so that the program does not quit over a trivial error?  How can you use the return values (and potential return values) of these functions to help determine what the user said?  How might you create a generic function to prompt the user in a natural way, and confirm their response every time?  How will you handle small mistakes in what you hear?  The goal is not to aim for perfection, but rather to experiment with many different ideas, to observe their results, and to document the process.
 
 ```python
-# https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
-# https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
-# on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
+# adapted from Dr. Alvin Grissom's 2020 HCI course
+# on linux: sudo apt install build-essential portaudio19-dev libespeak-dev libespeak1
 # on mac: brew install portaudio
 # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
 # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
