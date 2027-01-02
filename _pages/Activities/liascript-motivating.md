@@ -25,7 +25,7 @@ Work in teams. Answer each question on your own first, then compare, and choose 
 
 Explore the model at [behaviormodel.org](https://behaviormodel.org/):
 
-<iframe src="https://behaviormodel.org/" width="100%" height="800"></iframe>
+<iframe title="Fogg Behavior Model" src="https://behaviormodel.org/" width="100%" height="800"></iframe>
 
 **Discuss:** What are the three elements of the Fogg Behavior Model (hint: the formula is `B = MAT`)? Why do you think the elements are multiplicative?
 

@@ -61,9 +61,9 @@ Connect this to bias: people who share a job tend to share blind spots.
 
 These two examples run a test of proportions and a test of means. Read the code, run it and change the data.
 
-<iframe src="https://www.billmongan.com/Ursinus-CS474/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS474%2Fgh-pages%2Ffiles%2Freplit%2FProportionsHypothesisTest.zip&title=ProportionsHypothesisTest" height="600px" width="100%" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
+<iframe title="ProportionsHypothesisTest" src="https://www.billmongan.com/Ursinus-CS474/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS474%2Fgh-pages%2Ffiles%2Freplit%2FProportionsHypothesisTest.zip&title=ProportionsHypothesisTest" height="600px" width="100%" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
 
-<iframe src="https://www.billmongan.com/Ursinus-CS474/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS474%2Fgh-pages%2Ffiles%2Freplit%2FMeansTTest.zip&title=MeansTTest" height="600px" width="100%" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
+<iframe title="MeansTTest" src="https://www.billmongan.com/Ursinus-CS474/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS474%2Fgh-pages%2Ffiles%2Freplit%2FMeansTTest.zip&title=MeansTTest" height="600px" width="100%" scrolling="yes" frameborder="no" allowfullscreen="true" sandbox="allow-scripts allow-same-origin"></iframe>
 
 **Do:** Change the sample sizes in one example and watch what happens to the result.
 
