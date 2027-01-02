@@ -30,6 +30,8 @@ On Windows, install the [Visual Studio installer](https://visualstudio.microsoft
 pip install cmake wheel dlib opencv-python face_recognition numpy
 ```
 
+On Linux or WSL, if `import cv2` then fails with a missing `libxcb.so.1` (or similar), install the OpenCV system packages and retry: `sudo apt install libgl1 libxcb1 libglib2.0-0`.
+
 If that fails, build dlib from source:
 
 ```bash
@@ -91,5 +93,5 @@ Supplemental reading for the assignment:
 - [Filonov, S. - Tracking your eyes with Python](https://medium.com/@stepanfilonov/tracking-your-eyes-with-python-3952e66194a6)
 - [Argawal, V. - Real-time eye tracking using OpenCV and Dlib](https://web.archive.org/web/20230618225803/https://towardsdatascience.com/real-time-eye-tracking-using-opencv-and-dlib-b504ca724ac6)
 - [Haar Cascade training data](https://github.com/opencv/opencv/tree/master/data/haarcascades)
-- [dlib shape68 training files](http://dlib.net/files/)
+- [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2) - decompress it and save it as `shape_68.dat`. dlib's [license](http://dlib.net/license.html) is the Boost Software License, which permits course use.
 - [CMake download](https://cmake.org/download/)

@@ -28,9 +28,8 @@ Adapted from Dr. Alvin Grissom's 2020 HCI course.
 This program records from the microphone, turns speech into text, and speaks the text back. The setup commands are in the comments at the top.
 
 ```python
-# hw1 voiceui (link no longer available)
-# recognize_speech.py (link no longer available)
-# on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
+# adapted from Dr. Alvin Grissom's 2020 HCI course
+# on linux: sudo apt install build-essential portaudio19-dev libespeak-dev libespeak1
 # on mac: brew install portaudio
 # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
 # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
@@ -98,9 +97,8 @@ Walk through the loop: listen, convert audio to text, speak it. Let teams find t
 This version hands the audio to a function (a callback) whenever someone speaks, so the program is free to do other work.
 
 ```python
-# hw1 voiceui (link no longer available)
-# recognize_speech.py (link no longer available)
-# on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
+# adapted from Dr. Alvin Grissom's 2020 HCI course
+# on linux: sudo apt install build-essential portaudio19-dev libespeak-dev libespeak1
 # on mac: brew install portaudio
 # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
 # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
