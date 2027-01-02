@@ -2,7 +2,7 @@
 layout: module
 permalink: /Modules/Github/Module2
 
-title: "CS474: Human Computer Interaction - Cloning an Assignment with Github Classroom"
+title: "CS474: Human Computer Interaction - Working with Git Repositories"
 
 info:
   next: "../GithubClassroom/Module"

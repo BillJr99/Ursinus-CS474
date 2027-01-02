@@ -44,7 +44,7 @@ Today you set up the tools for the course: LaTeX for the reports, and VirtualBox
 
 - [Overleaf - Learn LaTeX in 30 Minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
 - [Learn Git Branching](https://learngitbranching.js.org/) - an interactive git simulator. The "Introduction Sequence" takes about 30 minutes and goes with our git modules.
-- [GitHub Skills](https://skills.github.com/) - hands-on courses in real repositories, including the pull request workflow we use with GitHub Classroom.
+- [GitHub Skills](https://skills.github.com/) - hands-on courses in real repositories, including the pull request workflow we use in our own repositories.
 - [LaTeX Cheat Sheet (Winston Chang)](https://wch.github.io/latexsheet/) - a two-page reference for environments, math symbols and document commands.
 - [Detexify](https://detexify.kirelabs.org/classify.html) - draw a symbol and get its LaTeX command.
 - [Software Carpentry - The Unix Shell](https://swcarpentry.github.io/shell-novice/) - a gentle introduction to the command line.

@@ -236,6 +236,8 @@ Pace yourself against these checkpoints; each is an observable state of your pro
 
 ## What to Turn In
 
+Create your own private `cs474-<assignment>` repository, add me as a collaborator, and paste the repository link in Canvas; the steps are in [Creating Your Own Assignment Repository](../../Modules/GithubClassroom/Module).
+
 - Naming: name files clearly and use the same convention throughout.
 - Your program's source code (`.py` files), with comments that explain why, not just what.
 - Any data file your program needs, such as the weekly availabilities text file for the scheduling problem.
