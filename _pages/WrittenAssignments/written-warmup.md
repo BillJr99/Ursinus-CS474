@@ -59,7 +59,7 @@ info:
       preemerging: "Fewer than half are answered correctly."
       beginning: "Half are answered correctly."
       progressing: "Most are answered correctly, with one wrong or missing."
-      proficient: "All five answers (help room location, office hours, tutoring link, late penalty per day, extensions and how to request them) are present and correct."
+      proficient: "All five answers (help room location, office hours, tutoring link, late penalty per day, when a late assignment closes) are present and correct."
     - weight: 12
       description: "Syllabus Quiz completed in Canvas"
       preemerging: "The quiz is not taken."
@@ -156,7 +156,7 @@ Answer each question in your Canvas submission, labeled with its number.
 7.  When and where are my office hours?
 8.  What is the link to sign up for one-on-one tutoring with the Institute for Student Success?
 9.  What is the grade reduction per day for late work?
-10.  How many extensions can you request, and how do you go about doing so?
+10.  When does a late assignment close, and does an accommodation move that closing date?
 11.  Extra credit (+2) Send me a selfie of yourself inside of the help room.
 
 ### Syllabus Quiz
