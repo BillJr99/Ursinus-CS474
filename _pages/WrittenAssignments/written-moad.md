@@ -26,7 +26,7 @@ info:
       beginning: "One system or feature is named without detail."
       progressing: "Several systems are named and described, with one missed or unclear."
       proficient: "The main software systems and features shown are named and described, and tied to moments in the demo."
-    - weight: 14
+    - weight: 15
       description: "Q3: Devices or software that did not persist or that evolved"
       preemerging: "The question is not answered."
       beginning: "A device is named with no comparison to modern use."
@@ -50,12 +50,12 @@ info:
       beginning: "Answers are general and could be written without watching the video."
       progressing: "Answers cite a few specifics from the video."
       proficient: "Answers cite specific moments or features from the video and give reasons, not only facts."
-    - weight: 6
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."

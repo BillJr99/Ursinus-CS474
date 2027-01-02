@@ -40,8 +40,12 @@ info:
         one: "No project is described."
         two: "The summary names the problem and users, with no stakeholders."
         three: "The summary names the problem, the users, and the outside stakeholders you plan to engage."
-      - description: "Submitted on time and by every member"
-        one: "Submitted after the 3 day deadline, so no credit is given for the proposal."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
+      - description: "Every member submitted the proposal"
+        one: "Not every member submitted the proposal."
         two: "Every member sent it, but the documents were not identical."
         three: "Every member sent the identical document to the instructor by e-mail within 3 days of the hand-out date."
       - description: "Files and naming"
@@ -97,7 +101,7 @@ info:
       beginning: "A revision is mentioned but not tied to feedback."
       progressing: "Revisions are tied to feedback in the report."
       proficient: "Revisions are tied to specific feedback, and the report says how the project changed."
-    - weight: 12
+    - weight: 13
       description: "Implementation is correct"
       preemerging: "The project does not run."
       beginning: "The project runs but major features fail."
@@ -133,11 +137,11 @@ info:
       beginning: "A report is included that is not in journal format."
       progressing: "A LaTeX journal format report includes the design and rationale, with sections missing."
       proficient: "A LaTeX academic journal format report covers the initial design, rationale, stakeholder evaluation and revisions."
-    - weight: 6
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"
@@ -191,7 +195,7 @@ Finally, prepare as a team a project presentation that you will present live to 
 
 In addition to your implementation, be sure to include a LaTeX design report in academic journal format (you can use [Overleaf](https://www.overleaf.com/) for this purpose) that describes your initial design, rationale, stakeholder evaluation, and any subsequent revisions you made from your stakeholder input.
 
-## Group Formation and Proposal (10 Points)
+## Group Formation and Proposal (15 Points)
 
 To form a group, students should draft a text document including the names of all students in the group, a summary of the proposed project, and a breakdown of each student's responsibilities on the team. **Each student** should send this identical document to me for approval via e-mail. I will respond via e-mail to the **entire** group notifying them that the project has been approved, and which members are on the team. If I add or remove members from the team, I will notify the entire group via e-mail. This shall constitute agreement of the project responsibilities by all members of the team.
 

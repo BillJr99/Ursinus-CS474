@@ -37,7 +37,7 @@ info:
       beginning: "A delay or setting is used, but it is not explained and the program still misfires on its own speech."
       progressing: "The program avoids hearing its own prompts and sets listening thresholds, with limited explanation of the chosen values."
       proficient: "The program does not respond to its own prompts, the pause threshold and timeout fit the expected answer length, and the report explains how you chose them."
-    - weight: 16
+    - weight: 15
       description: "Algorithm implementation: chosen problem"
       preemerging: "The common-time finder or the room maze fails on the test inputs, or the program does not run."
       beginning: "The chosen problem works for some test inputs but fails on one or more minor cases (for example, no common time, a dead-end room)."
@@ -79,11 +79,11 @@ info:
       beginning: "Code is split into a few functions, but it departs from the style guide in places or repeats code."
       progressing: "Code is split into functions whose names say what they do, and it mostly follows the style guide, with a few lapses."
       proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"

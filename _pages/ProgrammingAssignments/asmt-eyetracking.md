@@ -27,9 +27,9 @@ info:
         one: "No questions or notes."
         two: "A question is asked, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
-      - description: "On time"
-        one: "Submitted after the draft deadline closed, or not submitted."
-        two: "Submitted 1 or more days late, so the late penalty applies."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
         three: "Submitted on or before the due date and time."
       - description: "Documentation and submission logistics"
         one: "No README or notes, or the draft is not where the directions say to put it."
@@ -64,7 +64,7 @@ info:
       beginning: "Some prompts exist but the user is not told whether a selection was right or wrong."
       progressing: "Prompts say where to look, and correctness is shown for most selections."
       proficient: "Every step shows where and when to look, and each selection is confirmed as correct or incorrect on screen or by speech."
-    - weight: 13
+    - weight: 12
       description: "Application logic: chosen problem"
       preemerging: "The dictation program or color game fails on the test inputs, or does not run."
       beginning: "The chosen problem works for part of the task but fails on one or more minor cases."
@@ -106,11 +106,11 @@ info:
       beginning: "Code is split into a few functions, but it departs from the style guide in places or repeats code."
       progressing: "Code is split into functions whose names say what they do, and it mostly follows the style guide, with a few lapses."
       proficient: "Code is organized into small functions with one job each, no repeated code, and follows the style guide throughout."
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 3
       description: "Submission logistics"

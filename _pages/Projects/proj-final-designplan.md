@@ -47,7 +47,7 @@ info:
       beginning: "A hand sketch or a partial wireframe with no link."
       progressing: "A Figma or Lucidchart wireframe is linked, with some screens missing."
       proficient: "A Figma or Lucidchart wireframe covers every main screen, and its link opens."
-    - weight: 10
+    - weight: 12
       description: "Prototype shown to a stakeholder, with feedback"
       preemerging: "You did not show a prototype to a stakeholder."
       beginning: "You showed a prototype but recorded no feedback."
@@ -59,11 +59,11 @@ info:
       beginning: "A revision is mentioned but not tied to feedback."
       progressing: "Revisions are tied to feedback, with some left unexplained."
       proficient: "Each revision is tied to specific feedback, and the plan says how the design changed."
-    - weight: 7
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
       proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"

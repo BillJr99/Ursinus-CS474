@@ -59,11 +59,11 @@ info:
       progressing: "The reflection says how you took part, with one of preparation or contribution to learning missing."
       proficient: "A paragraph, as a comment on the submission page, says how you brought yourself to the discussion, how prepared you felt, and how you contributed to the class's learning."
     - weight: 5
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks. The late penalty applies for each day."
-      progressing: "Submitted up to one day late. One late penalty applies."
-      proficient: "Submitted on Canvas by the due date and time."
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"
       preemerging: "Nothing was submitted in the place the directions give, or the link or upload does not open."
